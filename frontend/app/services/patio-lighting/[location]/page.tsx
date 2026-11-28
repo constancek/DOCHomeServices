@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,14 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'patio-lighting',
   serviceName: 'Patio Lighting Installation',
+  localHeadingName: 'Patio Lighting Installation',
   eyebrow: 'Lighting',
   hubLabel: 'Patio Lighting',
   parentCrumb: { label: 'Outdoor Lighting', href: '/services/outdoor-lighting' },
   businessType: 'Electrician',
   schemaServiceType: 'Patio Lighting Installation',
   ctaLine: 'Want to enjoy your {neighborhood} patio after sunset? Call today',
-  heroImage: '/services/patio-hero.jpg',
+  heroImage: '/services/patio-hero.webp',
   introHeading: 'Patio Lighting Installation in {neighborhood}',
   introParagraphs: [
     'The right patio lighting lets a {neighborhood} family use the deck and patio long after sunset — better visibility around seating and steps, and a warm, comfortable feel. {brand} designs and installs outdoor-rated patio and deck lighting for homeowners across {place}, with safe, code-compliant wiring.',
@@ -41,7 +43,7 @@ const config: ServiceLocationConfig = {
     { slug: 'holiday-lighting', title: 'Holiday Lighting' },
     { slug: 'hot-tub-wiring', title: 'Hot Tub Wiring' },
   ],
-  band1Image: '/services/patio-benefits.jpg',
+  band1Image: '/services/patio-benefits.webp',
   band1Heading: 'Signs It Is Time for Patio Lighting in {neighborhood}',
   commonSituations: [
     'A deck or patio you cannot use comfortably after dark',
@@ -53,7 +55,7 @@ const config: ServiceLocationConfig = {
     'A patio that feels disconnected from the rest of the lit yard',
   ],
   trustedBanner: 'Your Local & Trusted Patio Lighting Pros in {neighborhood}',
-  band2Image: '/services/patio-lighting.jpg',
+  band2Image: '/services/patio-lighting.webp',
   band2Heading: 'Our Patio Lighting Process in {neighborhood}',
   band2Paragraphs: [
     'We start by reviewing your outdoor space, talk through how you use it, and explain the flat-rate price before any work begins.',
@@ -66,12 +68,7 @@ const config: ServiceLocationConfig = {
     { title: 'Powering the System Safely', body: 'Many patios lack an outlet or circuit for lighting, and overloading an existing one causes trips and failures. We add or extend power the right way so a {neighborhood} patio lighting system runs steadily without straining the panel.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'shield', title: 'Licensed Electricians', text: 'Experienced pros who handle every outdoor connection safely.' },
-    { icon: 'check', title: 'Code-Compliant Work', text: 'Outdoor-rated wiring tested for safe, reliable operation.' },
-    { icon: 'badge', title: 'Quality Fixtures', text: 'Durable, weather-ready fixtures built for outdoor use.' },
-    { icon: 'house', title: 'Custom Design', text: 'Balanced layouts tailored to how you use your patio.' },
-  ],
+  whyParagraph: 'Our licensed electricians lay out patio lights around how you use the space, so the light stays balanced across the patio. Every circuit we wire in {neighborhood} is tested before we leave, and the fixtures are built for weather.',
   proofQuote:
     'They hung string lights over the patio, added under-rail lights on the steps, and ran a new outdoor circuit so nothing trips. We use the patio every evening now. Clean install and a fair price.',
   sharedFaqs: [
@@ -81,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Do you install hanging patio lights?', a: 'Yes. We install string lights, hanging fixtures, and other decorative patio lighting designed for outdoor use.' },
     { q: 'How do you ensure the lighting system connects to electrical power safely?', a: 'Our licensed electricians install outdoor-rated wiring and test the system to ensure safe operation.' },
   ],
+  steps: {
+    heading: 'What to Expect From Patio Lighting Installation in {neighborhood}',
+    items: [
+      { icon: 'pencilRuler', title: 'We Look at the Patio and the Power', text: 'How you use the space, where light is needed and whether there is an outdoor receptacle to work from.' },
+      { icon: 'fileDollar', title: 'You Approve the Price', text: 'What the job needs, including any new circuit, and a flat-rate price before work begins.' },
+      { icon: 'bulb', title: 'Installed, Wired and Tested', text: 'Outdoor-rated fixtures on GFCI-protected wiring, then tested across the whole patio.' },
+    ],
+  },
   related: [
     { label: 'Patio Lighting (overview)', href: '/services/patio-lighting' },
     { label: 'Outdoor Lighting', href: '/services/outdoor-lighting' },
@@ -103,15 +108,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Patio Lighting Installation in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Patio Lighting Installation in ${loc.neighborhood}, ${loc.state}`,
     description: `Patio lighting installation in ${place} — custom, outdoor-rated deck and patio lighting installed by licensed electricians for safety and atmosphere. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/patio-lighting/${loc.slug}` },
     openGraph: {
       title: `Patio Lighting Installation in ${place} | ${site.name}`,
       description: `Licensed patio lighting installation serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function PatioLightingLocationPage({

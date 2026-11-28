@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,14 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'recessed-lighting',
   serviceName: 'Recessed Lighting Installation',
+  localHeadingName: 'Recessed Lighting Installation',
   eyebrow: 'Lighting',
   hubLabel: 'Recessed Lighting',
   parentCrumb: { label: 'Indoor Lighting', href: '/services/indoor-lighting' },
   businessType: 'Electrician',
   schemaServiceType: 'Recessed Lighting Installation',
   ctaLine: 'Want cleaner, brighter ceilings in your {neighborhood} home? Call today',
-  heroImage: '/services/recessed-hero.jpg',
+  heroImage: '/services/recessed-hero.webp',
   introHeading: 'Recessed Lighting Installation in {neighborhood}',
   introParagraphs: [
     'Recessed lighting brightens a {neighborhood} home without bulky fixtures — the cans sit flush in the ceiling and spread light evenly across kitchens, hallways, and living rooms. {brand} installs recessed lighting for homeowners across {place}, with safe, code-compliant wiring and balanced placement.',
@@ -41,7 +43,7 @@ const config: ServiceLocationConfig = {
     { slug: 'lighting-fixture-installation', title: 'Lighting Fixtures' },
     { slug: 'basement-lighting', title: 'Basement Lighting' },
   ],
-  band1Image: '/services/recessed-signs.jpg',
+  band1Image: '/services/recessed-signs.webp',
   band1Heading: 'Signs You Need Recessed Lighting in {neighborhood}',
   commonSituations: [
     'Dark areas in kitchens, hallways, or living rooms',
@@ -53,7 +55,7 @@ const config: ServiceLocationConfig = {
     'Older fixtures still running inefficient bulbs',
   ],
   trustedBanner: 'Your Local & Trusted Recessed Lighting Pros in {neighborhood}',
-  band2Image: '/services/recessed-lighting.jpg',
+  band2Image: '/services/recessed-lighting.webp',
   band2Heading: 'Our Recessed Lighting Process in {neighborhood}',
   band2Paragraphs: [
     'We review the room and ceiling, plan a layout with proper spacing, and explain the flat-rate price before any work begins.',
@@ -66,12 +68,7 @@ const config: ServiceLocationConfig = {
     { title: 'New Rooms and Finished Ceilings', body: 'Adding cans during a renovation is straightforward with the ceiling open, while a finished {neighborhood} ceiling needs careful access and extra wiring. We evaluate the room first and recommend the right number of fixtures for balanced lighting either way.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'shield', title: 'Licensed Electricians', text: 'Experienced lighting pros handling every connection safely.' },
-    { icon: 'check', title: 'Code-Compliant Work', text: 'Proper spacing, secure cans, and wiring that meets code.' },
-    { icon: 'badge', title: 'Quality Fixtures', text: 'Energy-efficient LED cans built to last for years.' },
-    { icon: 'house', title: 'Balanced Layout', text: 'Placement planned to spread light evenly and remove shadows.' },
-  ],
+  whyParagraph: 'We space each recessed can in your {neighborhood} ceiling so light spreads evenly without shadows. Licensed electricians secure the cans and wire them to code, and the LED fixtures we fit are energy-efficient and built to last for years.',
   proofQuote:
     'They laid out recessed cans across the kitchen and living room, spaced them so there are no dark spots, and switched it all to LED. The whole floor is brighter and the ceiling looks clean. Careful work and a fair price.',
   sharedFaqs: [
@@ -81,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Can recessed lighting increase home value?', a: 'Many homeowners install recessed lighting because it improves brightness and modernizes a room.' },
     { q: 'How long do recessed LED lights last?', a: 'LED recessed lights typically last many years and use less electricity than traditional bulbs.' },
   ],
+  steps: {
+    heading: 'What to Expect From Recessed Lighting Installation in {neighborhood}',
+    items: [
+      { icon: 'pencilRuler', title: 'We Plan the Layout First', text: 'The spacing, what sits above the ceiling and the circuit the lights will run on.' },
+      { icon: 'fileDollar', title: 'You Approve the Price', text: 'What the job needs, and a flat-rate price before any hole is cut.' },
+      { icon: 'bulb', title: 'Installed, Wired and Tested', text: 'Each light set in place, connected to code, then tested at the switch.' },
+    ],
+  },
   related: [
     { label: 'Recessed Lighting (overview)', href: '/services/recessed-lighting' },
     { label: 'Indoor Lighting', href: '/services/indoor-lighting' },
@@ -103,15 +108,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Recessed Lighting Installation in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Recessed Lighting Installation in ${loc.neighborhood}, ${loc.state}`,
     description: `Recessed lighting installation in ${place} — clean, even ceiling lighting for kitchens, hallways, living rooms, and basements by licensed electricians. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/recessed-lighting/${loc.slug}` },
     openGraph: {
       title: `Recessed Lighting Installation in ${place} | ${site.name}`,
       description: `Licensed recessed lighting installation serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function RecessedLightingLocationPage({

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,14 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'lighting-fixture-installation',
   serviceName: 'Light Fixture Installation',
+  localHeadingName: 'Light Fixture Installation',
   eyebrow: 'Lighting',
   hubLabel: 'Light Fixture Installation',
   parentCrumb: { label: 'Lighting', href: '/services/lighting' },
   businessType: 'Electrician',
   schemaServiceType: 'Light Fixture Installation',
   ctaLine: 'Installing or replacing a light fixture in {neighborhood}? Call today',
-  heroImage: '/services/fixture-hero.jpg',
+  heroImage: '/services/fixture-hero.webp',
   introHeading: 'Light Fixture Installation in {neighborhood}',
   introParagraphs: [
     'The right fixture changes how a {neighborhood} room looks and works — better light over the kitchen island, a brighter vanity, a dining fixture that finishes the space. {brand} installs and replaces light fixtures across {place}, from pendants and chandeliers to ceiling and wall-mounted lighting, all wired safely by licensed electricians.',
@@ -41,7 +43,7 @@ const config: ServiceLocationConfig = {
     { slug: 'led-lighting', title: 'LED Lighting' },
     { slug: 'ceiling-fan-installation', title: 'Ceiling Fans' },
   ],
-  band1Image: '/services/fixture-types.jpg',
+  band1Image: '/services/fixture-types.webp',
   band1Heading: 'Fixtures We Install and Replace in {neighborhood}',
   commonSituations: [
     'Replacing an outdated or damaged fixture',
@@ -53,7 +55,7 @@ const config: ServiceLocationConfig = {
     'A heavy fixture that needs a properly rated box',
   ],
   trustedBanner: 'Your Local & Trusted Light Fixture Installation Pros in {neighborhood}',
-  band2Image: '/services/lighting-fixture-installation.jpg',
+  band2Image: '/services/lighting-fixture-installation.webp',
   band2Heading: 'Our Light Fixture Installation Process in {neighborhood}',
   band2Paragraphs: [
     'We review the room and the fixture, safely remove the old one, and explain the flat-rate price before any work begins.',
@@ -66,12 +68,7 @@ const config: ServiceLocationConfig = {
     { title: 'Layered Lighting by Room', body: 'A kitchen often pairs overhead light with pendants over the island; a living room layers ambient and accent fixtures. We plan fixture choices and placement so each {neighborhood} room is lit for how it is actually used.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'shield', title: 'Licensed Electricians', text: 'Experienced pros who wire and mount every fixture safely.' },
-    { icon: 'check', title: 'Code-Compliant Work', text: 'Secure mounting and connections that meet electrical code.' },
-    { icon: 'badge', title: 'Quality Fixtures', text: 'High-quality, energy-efficient fixture and LED options.' },
-    { icon: 'house', title: 'Financing Available', text: 'Flexible financing to upgrade lighting across multiple rooms.' },
-  ],
+  whyParagraph: 'Every fixture we hang in {neighborhood} is wired and mounted by a licensed electrician, with secure connections that meet electrical code. Energy-efficient LED options are available, and if you’re replacing lights in several rooms, financing can spread the cost.',
   proofQuote:
     'They hung a heavy chandelier over the stairwell, added pendants above the island, and swapped the old vanity lights. Everything is mounted solid, wired right, and the switches all work as expected. Clean, careful work.',
   sharedFaqs: [
@@ -81,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'How long will light fixture installation take?', a: 'Most installations can be completed during a single service visit, depending on the number of fixtures and electrical connections involved.' },
     { q: 'Should I DIY or hire a professional to install light fixtures?', a: 'Professional installation ensures wiring is handled safely and the fixture is mounted securely. This reduces the risk of electrical issues and ensures proper performance.' },
   ],
+  steps: {
+    heading: 'What to Expect From Light Fixture Installation in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Check the Box and Wiring First', text: 'Whether the box suits the fixture, the ground wire and the wall switch.' },
+      { icon: 'fileDollar', title: 'You Approve the Price', text: 'What the job needs, and a flat-rate price before work begins.' },
+      { icon: 'bolt', title: 'Mounted, Wired and Tested', text: 'Anchored securely, connected to code, then tested at the switch.' },
+    ],
+  },
   related: [
     { label: 'Light Fixture Installation (overview)', href: '/services/lighting-fixture-installation' },
     { label: 'Indoor Lighting', href: '/services/indoor-lighting' },
@@ -103,15 +108,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Light Fixture Installation in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Light Fixture Installation in ${loc.neighborhood}, ${loc.state}`,
     description: `Light fixture installation in ${place} — kitchen, bathroom, dining, pendant, and ceiling fixtures installed and replaced by licensed electricians. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/lighting-fixture-installation/${loc.slug}` },
     openGraph: {
       title: `Light Fixture Installation in ${place} | ${site.name}`,
       description: `Licensed light fixture installation serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function LightingFixtureLocationPage({

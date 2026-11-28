@@ -32,27 +32,33 @@
 
   /* Headline treatment used across blue/pink sections */
   .section-title {
-    @apply font-display text-3xl font-extrabold uppercase leading-[1.05] tracking-tight sm:text-4xl;
+    @apply font-display text-2xl font-extrabold leading-[1.15] tracking-tight sm:text-[28px];
+  }
+
+  /* Hover for every button: lift, grow a little and cast a soft shadow; press
+     down on click. Off for people who ask for reduced motion. */
+  .btn-pop {
+    @apply transition-all duration-200 ease-out hover:-translate-y-1 hover:scale-[1.04] hover:shadow-[0_12px_24px_-10px_rgba(15,23,42,0.45)] active:translate-y-0 active:scale-[0.97] motion-reduce:transform-none motion-reduce:transition-none;
   }
 
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 text-sm font-bold uppercase tracking-wide transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+    @apply btn-pop inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 text-sm font-bold uppercase tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
   }
 
   .btn-pink {
-    @apply btn bg-pink-500 text-white shadow-cta hover:bg-pink-600 hover:-translate-y-0.5 focus-visible:ring-pink-400;
+    @apply btn bg-pink-500 text-white shadow-cta hover:bg-pink-600 focus-visible:ring-pink-400;
   }
 
   .btn-lime {
-    @apply btn bg-lime-500 text-white hover:bg-lime-600 hover:-translate-y-0.5 focus-visible:ring-lime-400;
+    @apply btn bg-lime-500 text-white hover:bg-lime-600 focus-visible:ring-lime-400;
   }
 
   .btn-gold {
-    @apply btn bg-gold-500 text-brand-950 hover:bg-gold-600 hover:-translate-y-0.5 focus-visible:ring-gold-400;
+    @apply btn bg-gold-500 text-brand-950 hover:bg-gold-600 focus-visible:ring-gold-400;
   }
 
   .btn-white {
-    @apply btn bg-white text-brand-700 shadow-pill hover:bg-brand-50 hover:-translate-y-0.5;
+    @apply btn bg-white text-brand-700 shadow-pill hover:bg-brand-50;
   }
 
   .btn-outline {
@@ -74,6 +80,30 @@
 
   .card-hover:hover {
     @apply -translate-y-1.5 shadow-card-hover;
+  }
+
+  /* Below-the-fold sections: the browser skips layout and paint for them until
+     they near the viewport, which shortens initial rendering. The HTML is
+     still complete for search engines. The intrinsic size is a placeholder
+     height so the scrollbar doesn't jump. */
+  .cv-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 800px;
+  }
+
+  /* Phone alignment. Short marketing blocks (headings, eyebrows, short
+     intros, buttons) center on phones; desktop keeps its own layout. */
+  .m-center {
+    @apply max-sm:text-center;
+  }
+  /* Check/icon lists: the list sits centered as a block on phones, but its
+     items stay left-aligned so the icons line up. */
+  .m-list {
+    @apply max-sm:mx-auto max-sm:w-fit max-sm:text-left;
+  }
+  /* Paragraphs of four or more lines stay left on phones for readability. */
+  .m-left {
+    @apply max-sm:text-left;
   }
 }
 
