@@ -9,6 +9,7 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'indoor-lighting',
   serviceName: 'Indoor Lighting Installation',
+  localHeadingName: 'Indoor Lighting Installation',
   eyebrow: 'Lighting',
   hubLabel: 'Indoor Lighting',
   parentCrumb: { label: 'Lighting', href: '/services/lighting' },
@@ -77,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Can you install lighting in older homes?', a: 'Yes. Our electricians regularly update lighting in older homes and make sure the wiring meets modern electrical standards.' },
     { q: 'Do you offer lighting for specific rooms like kitchens or bathrooms?', a: 'Yes. We install lighting systems for kitchens, bathrooms, basements, garages, and other indoor spaces.' },
   ],
+  steps: {
+    heading: 'What to Expect From Indoor Lighting Installation in {neighborhood}',
+    items: [
+      { icon: 'pencilRuler', title: 'We Walk the Rooms and Open the Boxes', text: 'How you use each room, and the wiring behind the ceiling and switch boxes.' },
+      { icon: 'fileDollar', title: 'You Approve the Plan and Price', text: 'Fixture styles and placement, with a flat-rate price before anything changes.' },
+      { icon: 'bulb', title: 'Installed, Wired and Tested', text: 'Fixtures and switches installed to code, then brightness and performance tested.' },
+    ],
+  },
   related: [
     { label: 'Indoor Lighting (overview)', href: '/services/indoor-lighting' },
     { label: 'Recessed Lighting', href: '/services/recessed-lighting' },

@@ -223,22 +223,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       },
     ],
   },
-  'queensgate': {
-    intro:
-      'Queensgate is mostly warehouses, offices and light-industrial buildings near the rail yards, so indoor lighting work there usually means replacing aging fixtures over large floor areas with efficient LED. Work zones get brighter, even coverage. We confirm the existing circuits can carry the new load before connecting anything.',
-    relevance: [
-      'Queensgate (ZIP 45203) is the largely commercial and industrial district just west of downtown, near the rail yards and the Mill Creek, with warehouses, offices, and light-industrial buildings. Lighting here tends to be older and inefficient, with aging fixtures over large floor areas that leave work zones dim and run up energy costs. Upgrading interior lighting in these buildings is about brighter, even coverage and a switch to efficient LED.',
-      'We replace dated interior fixtures with LED in Queensgate offices and work spaces, improve light levels over work areas, and update the wiring serving them to code. Because many of these are older industrial buildings, we verify the existing circuits can carry the new load before we connect. Queensgate is well within our service area, just west of downtown.',
-    ],
-    commonIntro:
-      'In Queensgate’s commercial and industrial buildings, the indoor-lighting work we handle most often is replacing aging fixtures with brighter, efficient LED:',
-    localFaqs: [
-      {
-        q: 'Do you handle interior lighting upgrades for commercial buildings in Queensgate?',
-        a: 'Yes. Queensgate is mostly commercial and industrial, and we upgrade interior lighting to efficient LED in those buildings as well as homes. As licensed electricians we verify the circuits and leave the work code-compliant.',
-      },
-    ],
-  },
   'cuf': {
     intro:
       'CUF covers Clifton Heights, University Heights and Fairview, where most indoor lighting jobs are in 19th- and early-1900s houses now rented to students near UC. One fixture per room and years of turnover leave rooms, stairs and hallways dim. We update the heavily used wiring.',
@@ -348,22 +332,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       {
         q: 'How soon can you light a dim room in my South Cumminsville home?',
         a: 'South Cumminsville is within our service area in the Mill Creek valley, so scheduling a walkthrough is quick. As licensed electricians we plan recessed or fixture lighting and update the older wiring we find to code.',
-      },
-    ],
-  },
-  'english-woods': {
-    intro:
-      'Older homes on the English Woods hilltop were wired with one fixture per room, so indoor lighting jobs there often brighten back rooms and lower levels short on daylight. We add recessed cans or replacement fixtures after a wiring check. In redeveloped homes, owners often want layered lighting instead.',
-    relevance: [
-      'English Woods (ZIP 45225) is a west-side hilltop neighborhood overlooking the Mill Creek valley, a quiet, largely residential area that has seen redevelopment in recent years. Older homes here were wired decades ago with one fixture per room, so interiors run dark, while the hilltop setting leaves many homes with back rooms and lower levels that get little natural light. Adding recessed cans or new fixtures in homes this age means inspecting and updating the older wiring.',
-      'We brighten English Woods rooms with recessed and replacement lighting, light dim lower levels, and update tired fixtures to LED, leaving the circuits to code. In the redeveloped homes we add layered lighting where owners want a brighter, more modern interior. English Woods is within our west-side service area.',
-    ],
-    commonIntro:
-      'In English Woods’ older hilltop homes, the indoor-lighting work we handle most often is adding light to dim rooms and dark lower levels:',
-    localFaqs: [
-      {
-        q: 'Can you add recessed lighting to a room in my English Woods home?',
-        a: 'Yes. English Woods is within our west-side service area, and we add recessed and fixture lighting to brighten dim rooms. As licensed electricians we update the older wiring we find so the work is code-compliant.',
       },
     ],
   },
