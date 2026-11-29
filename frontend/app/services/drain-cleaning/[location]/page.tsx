@@ -76,6 +76,14 @@ const config: ServiceLocationConfig = {
     { q: 'What causes recurring drain clogs?', a: 'Usually grease, hair, soap, and food debris building up over time — but a clog that keeps coming back can point to a deeper issue like root intrusion or a damaged, sagging line. A camera inspection tells us which it is.' },
     { q: 'What should I do if my shower drain is clogged?', a: 'Start by removing hair from the strainer and trying a plunger. Skip the chemical cleaners. If it stays slow, keeps clogging, or other drains are affected too, it is time to call a plumber to clear it properly.' },
   ],
+  steps: {
+    heading: 'What to Expect From Drain Cleaning in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find the Cause', text: 'Which drain is clogged and why, with a camera down the line where it’s needed.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'The method and the price, agreed before the cable goes in.' },
+      { icon: 'droplet', title: 'Cleared and Flow-Tested', text: 'The line cleared, every drain run to confirm the flow, and tips to keep it clear.' },
+    ],
+  },
   related: [
     { label: 'Drain Services (overview)', href: '/services/drains' },
     { label: 'Sewer Repair & Replacement', href: '/services/sewer-repair-replacement' },

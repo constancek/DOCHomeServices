@@ -223,22 +223,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       },
     ],
   },
-  'queensgate': {
-    intro:
-      'Queensgate drain cleaning is commercial work. Floor drains and large waste lines in older industrial buildings near the rail yards collect grease, debris and sediment far beyond household loads, and when the Mill Creek runs high, storm and sanitary lines can back water up through floor drains in low buildings.',
-    relevance: [
-      'Queensgate (ZIP 45203) is the largely commercial and industrial district just west of downtown, near the rail yards and the Mill Creek, with warehouses, offices, and light-industrial buildings. The drain problems here run commercial: floor drains and large waste lines in older industrial buildings, where years of grease, debris, and sediment build up in lines that carry far more than a household ever would.',
-      'The low ground near the Mill Creek is the second factor. When the creek runs high the storm and sanitary systems can surcharge and back water up through floor drains in low-lying buildings, and a blocked line makes that worse. We jet the larger commercial drains to clear grease and sediment and can camera a line to find where a backup keeps starting.',
-    ],
-    commonIntro:
-      'In Queensgate’s commercial and industrial buildings, the drain problems we handle most often come from grease-laden waste lines and low-ground backups:',
-    localFaqs: [
-      {
-        q: 'Do you clear drains in commercial buildings in Queensgate?',
-        a: 'Yes. Queensgate is mostly commercial and industrial, and we clear floor drains, grease-laden waste lines, and main-line backups in those buildings as well as homes. We are on call 7 days a week for same-day service.',
-      },
-    ],
-  },
   'cuf': {
     intro:
       'Student kitchens make drain cleaning in CUF a frequent job. The 19th- and early-1900s houses near UC in Clifton Heights, University Heights and Fairview have scaled cast-iron drains that clog faster under heavy grease loads, and shared stacks mean one blockage backs up several units.',
@@ -348,22 +332,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       {
         q: 'My South Cumminsville floor drain backs up in heavy rain — can you help?',
         a: 'Heavy rain can surcharge the sewer in the Mill Creek valley and push water back through your lowest drain. We clear the backup and can advise on a backwater valve or sump setup. We are on call 7 days a week for same-day service.',
-      },
-    ],
-  },
-  'english-woods': {
-    intro:
-      'Runoff from the hilltop is part of most drain cleaning in English Woods. Older homes overlooking the Mill Creek valley drain through cast-iron and clay lines narrowed by scale and cracks, and heavy rain moving off the hill packs debris into them. Newer redeveloped lots have newer lines.',
-    relevance: [
-      'English Woods (ZIP 45225) is a west-side hilltop neighborhood overlooking the Mill Creek valley, a quiet, largely residential area that has seen redevelopment in recent years. The older homes here drain through aging cast-iron and clay lines that have scaled and cracked over the decades, so a line narrowed by age clogs more readily than the newer lines in redeveloped lots.',
-      'The hilltop setting is the second factor. A steep grade puts extra demand on drains and laterals during heavy rain, and runoff moving off the hill can pack debris into an already narrowed line and force a backup. We clear the blockage with a cable or jetter and can camera the lateral when a backup keeps returning to find the cause.',
-    ],
-    commonIntro:
-      'In English Woods’ older hilltop homes, the drain problems we handle most often come from aging cast-iron and clay lines and hillside runoff:',
-    localFaqs: [
-      {
-        q: 'How fast can you clear a clogged drain in English Woods?',
-        a: 'English Woods is within our west-side service area above the Mill Creek valley. We are on call 7 days a week and aim for same-day arrival to clear blocked drains and main-line backups.',
       },
     ],
   },
