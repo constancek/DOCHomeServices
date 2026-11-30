@@ -223,22 +223,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       },
     ],
   },
-  queensgate: {
-    intro:
-      'Grease and heavy waste from commercial kitchens and floor drains are the usual cause of sewer backups in Queensgate buildings, coating and narrowing old laterals. We camera the line before quoting and usually reach this district near the rail yards and the Mill Creek the same day.',
-    relevance: [
-      'Queensgate is a largely commercial and industrial district west of downtown, full of warehouses and light-industrial buildings. Grease and heavy waste from commercial kitchens and floor drains coat and narrow the old laterals here, and a greased line is a frequent cause of the backups we clear in these buildings.',
-      'We camera the line before quoting so you see whether it is grease, silt, or a broken pipe. A greased or silted line we jet clear; a failed section we replace. We handle emergency backups in commercial and industrial buildings here as well as homes, and we tell you which side of the property line the problem is on before you spend anything.',
-    ],
-    commonIntro:
-      "In Queensgate's commercial and industrial buildings, the sewer backups we handle most often are caused by:",
-    localFaqs: [
-      {
-        q: 'Do you clear sewer backups in commercial buildings in Queensgate?',
-        a: 'Yes. Queensgate is mostly commercial and industrial, and we camera, jet, and repair backed-up laterals in those buildings 7 days a week. We show you the footage and price the repair before we start.',
-      },
-    ],
-  },
   cuf: {
     intro:
       'In CUF, sewer backups usually come from cooking grease and the load of several student units on one aging lateral, which narrows the line until it closes. We camera it before quoting and usually reach Clifton Heights, University Heights and Fairview the same day.',
@@ -348,22 +332,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       {
         q: 'Does a sewer backup in South Cumminsville always mean digging up the yard?',
         a: "No, and the camera is how we avoid it where we can. If the footage shows the pipe cracked but still holding its round, we can often cure a liner inside it with no trench. Digging comes in only when a section has genuinely collapsed or lost its shape, and even then we open the smallest length that will do the job rather than trench the whole run. You see which situation you are in after the inspection, not before.",
-      },
-    ],
-  },
-  'english-woods': {
-    intro:
-      'English Woods sewer backups usually come from aging clay and cast-iron laterals that have cracked or collapsed under these older hilltop homes above the Mill Creek valley. Once the pipe has failed, cabling will not open it. We camera the line before quoting and usually arrive the same day.',
-    relevance: [
-      'English Woods is a quiet hilltop neighborhood of older homes above the Mill Creek valley. Those homes run on aging clay and cast-iron laterals that crack and collapse with age, and a broken section is a common cause of the backups we find here — once the pipe has failed, no amount of cabling opens it.',
-      'We camera the line before pricing anything, because a collapsed pipe has to be seen to be repaired. Where the lateral holds we clear it; where a section has broken we spot-excavate and replace only that length, working with the hillside grade. You approve the written price before we start.',
-    ],
-    commonIntro:
-      "In English Woods' older hilltop homes, the sewer backups we handle most often are caused by:",
-    localFaqs: [
-      {
-        q: 'Snaking my English Woods line only fixes it for a few weeks — why?',
-        a: 'That pattern usually means the pipe itself has cracked or collapsed and cabling is only cutting a channel through the break. We camera the line to confirm it, then spot-excavate and replace the failed section so it does not keep closing.',
       },
     ],
   },

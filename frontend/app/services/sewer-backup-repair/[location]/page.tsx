@@ -78,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'How much does sewer backup repair cost?', a: 'It ranges enormously — clearing a root blockage is a different job from replacing a collapsed section under a driveway. We will not quote a number over the phone and then change it at the house. You get a written flat-rate price after we have seen the line, and you approve it before any work starts.' },
     { q: 'Can I clean up the sewage myself?', a: 'For a small amount on a hard, sealed floor, with gloves, boots, and a disinfectant, some people do. What we would not recommend handling yourself is sewage that soaked into carpet, drywall, or subfloor. That is contaminated porous material, and it needs removal rather than cleaning.' },
   ],
+  steps: {
+    heading: 'What to Expect From Sewer Backup Repair in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'Camera First', text: 'We look inside the line from the cleanout and show you what is blocking it, and which side of the property line it sits on.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'The clearing or repair and its written price, agreed before any work starts.' },
+      { icon: 'check', title: 'Cleared and Camera-Checked', text: 'The line cleared, then a second camera pass to confirm the pipe behind the blockage is sound.' },
+    ],
+  },
   related: [
     { label: 'Sewer Backup Repair (overview)', href: '/services/sewer-backup-repair' },
     { label: 'Sewer Repair & Replacement', href: '/services/sewer-repair-replacement' },
