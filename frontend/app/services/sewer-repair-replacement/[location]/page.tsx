@@ -9,6 +9,8 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'sewer-repair-replacement',
   serviceName: 'Sewer Repair & Replacement',
+  localHeadingName: 'Sewer Repair',
+  emergencyHeadingName: 'Sewer Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Sewer Repair & Replacement',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -62,7 +64,7 @@ const config: ServiceLocationConfig = {
   proseSections: [
     { title: 'Repair or Replace Your Sewer Line?', body: 'Isolated damage — a single break or a root-clogged section — usually calls for a targeted repair. Widespread corrosion, repeated collapses, or an old clay or cast-iron line failing in multiple places calls for replacement. After the camera inspection we lay out both options honestly so you can decide what makes sense for your {neighborhood} home.' },
     { title: 'What Causes Sewer Line Failure', body: 'Age and corrosion, tree-root intrusion, shifting or settling soil, ground pressure, and bellied sections of pipe are the usual culprits. Older {neighborhood} homes with original clay or cast-iron laterals are especially prone to root intrusion and corrosion-related breaks.' },
-    { title: 'Sewer Line Life Expectancy', body: 'It depends on the material: clay lines often last 50–60 years, cast iron 75–100, and modern PVC can last 100 or more. If your home still has its original older line, a camera inspection is the best way to know where it stands before a backup forces the issue.' },
+    { title: 'Sewer Line Life Expectancy', body: 'It depends on the material: clay lines often last 50–60 years, cast iron 50–75, and modern PVC well beyond either. If your home still has its original older line, a camera inspection is the best way to know where it stands before a backup forces the issue.' },
     { title: 'Emergency Sewer Service in {neighborhood}', body: 'A main-line backup pushing sewage into your home cannot wait. Our team responds fast and reaches most {neighborhood} homes the same day to clear the blockage, assess the line, and make the repair.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
@@ -72,10 +74,18 @@ const config: ServiceLocationConfig = {
   sharedFaqs: [
     { q: 'How do I know if my main sewer line is clogged?', a: 'The tell-tale sign is several fixtures backing up at once — a toilet that gurgles when the washer drains, water at a basement floor drain, or multiple slow drains. Those point to the main line, not a single fixture.' },
     { q: 'Can tree roots damage my sewer line?', a: 'Yes — it is one of the most common causes of sewer trouble. Roots are drawn to the moisture in the line and work into joints and small cracks, causing blockages and eventually breaks. A camera inspection confirms it.' },
-    { q: 'What is the life expectancy of a sewer line?', a: 'It depends on the material: clay lines often last 50–60 years, cast iron 75–100, and modern PVC can last 100 or more. If your home still has an original older line, it is worth a camera inspection.' },
+    { q: 'What is the life expectancy of a sewer line?', a: 'It depends on the material: clay lines often last 50–60 years, cast iron 50–75, and modern PVC well beyond either. If your home still has an original older line, it is worth a camera inspection.' },
     { q: 'What causes sewer lines to crack or break?', a: 'Age and corrosion, tree-root intrusion, shifting or settling soil, ground pressure, and bellied (sunken) sections of pipe are the usual culprits.' },
     { q: 'Can I get financing for my sewer line repair or replacement?', a: 'Yes. Sewer work is a bigger investment, so we offer financing with a quick application and flexible terms — your home does not have to wait for a repair it needs now.' },
   ],
+  steps: {
+    heading: 'What to Expect From Sewer Repair in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'Camera Inspection First', text: 'We run a camera down the line and show you the roots, cracks or sag, and which side of the property line the damage sits on.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'A spot repair or a full replacement, with its written price, agreed before anyone digs.' },
+      { icon: 'check', title: 'Repaired and Camera-Checked', text: 'The work done to code, then a second camera pass to confirm the line is clean and flowing.' },
+    ],
+  },
   related: [
     { label: 'Sewer Repair & Replacement (overview)', href: '/services/sewer-repair-replacement' },
     { label: 'Drain Cleaning', href: '/services/drain-cleaning' },

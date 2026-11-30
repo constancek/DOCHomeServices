@@ -223,22 +223,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       },
     ],
   },
-  'queensgate': {
-    intro:
-      'Queensgate sewer line repair is mostly commercial and industrial buildings west of downtown, where decades-old clay and cast-iron laterals with corroded walls break under heavy use. We camera the buried lateral, locate the failure and replace the aging line, often the same day.',
-    relevance: [
-      'Queensgate (ZIP 45203) is the largely commercial and industrial district just west of downtown, near the rail yards and the Mill Creek, with warehouses, offices, and light-industrial buildings. The laterals under those older buildings are clay and cast-iron, decades old, and heavy commercial use combined with corroded walls means breaks and collapses that back a building up fast.',
-      'The low ground near the Mill Creek adds a real strain on those buried lines. When the creek and river run high, groundwater pushes into cracked laterals and the saturated soil bellies old clay runs so they hold waste. We camera the lateral to pinpoint the collapse on a large commercial line, then line or pipe-burst the failed section trenchlessly so we keep the building operating and avoid trenching across a working lot or yard.',
-    ],
-    commonIntro:
-      'In Queensgate’s commercial and industrial buildings, the sewer problems we handle most often come from corroded laterals on low, flood-prone ground:',
-    localFaqs: [
-      {
-        q: 'Do you replace sewer lines for commercial buildings in Queensgate?',
-        a: 'Yes. Queensgate is mostly commercial and industrial, and we camera and replace the larger laterals those buildings run on, trenchless where the line allows. We are on call 7 days a week for same-day inspection.',
-      },
-    ],
-  },
   'cuf': {
     intro:
       'Sewer line repair in CUF usually involves century-old clay and cast-iron laterals carrying the load of subdivided student rentals in Clifton Heights, University Heights and Fairview. We camera the buried lateral, find the cracked joint or collapse and replace the line, often the same day.',
@@ -348,22 +332,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       {
         q: 'How fast can you camera a sewer line in South Cumminsville?',
         a: 'South Cumminsville is within our service area in the Mill Creek valley, and we keep technicians on call 7 days a week. We can usually camera the lateral the same day, locate the break or sag, and recommend a trenchless repair where it fits.',
-      },
-    ],
-  },
-  'english-woods': {
-    intro:
-      'English Woods sewer line work is mostly older hilltop homes on decades-old clay and cast-iron laterals, with separated joints that let roots in and walls that crack with age. We camera the buried lateral, find the break and replace the aging line, often the same day.',
-    relevance: [
-      'English Woods (ZIP 45225) is a west-side hilltop neighborhood overlooking the Mill Creek valley, a quiet, largely residential area that has seen redevelopment in recent years. The laterals serving its older homes are clay and cast-iron, decades old, with separated joints that let roots in and walls that crack with age.',
-      'The hilltop setting overlooking the valley is the second factor. The slope settles and offsets old clay laterals so they belly and hold waste, and heavy rain running off the hill drives groundwater into the open joints, straining the line further. We camera the lateral to tell a settled sag from a root-choked break, then line or pipe-burst the failed section trenchlessly so we replace it without trenching the hillside lots.',
-    ],
-    commonIntro:
-      'In English Woods’ older hilltop homes, the sewer problems we handle most often come from settled, root-choked laterals:',
-    localFaqs: [
-      {
-        q: 'How fast can you camera a sewer line in English Woods?',
-        a: 'English Woods is within our west-side service area, and we keep technicians on call 7 days a week. We can usually camera the lateral the same day, locate the break or sag, and recommend a trenchless repair where it fits.',
       },
     ],
   },
