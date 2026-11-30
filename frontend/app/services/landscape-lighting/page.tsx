@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Landscape Lighting Installation',
-  description: `Landscape lighting installation across ${site.serviceArea} from ${site.name} — custom, energy-efficient low-voltage systems installed by licensed electricians for safety and curb appeal.`,
+  description: `Landscape lighting installation across ${site.serviceArea} from ${site.name}: custom, energy-efficient low-voltage systems installed by licensed electricians for safety and curb appeal.`,
   alternates: { canonical: '/services/landscape-lighting' },
 });
 
@@ -57,8 +57,8 @@ const faqs = [
   { q: 'How expensive is it to install landscape lighting?', a: 'It scales with fixture count and how far the wire has to run, not with the size of the property as such. Most homes here go low-voltage, which runs on a 12-volt transformer and is cheaper to install and safer to work around than line-voltage fixtures. We quote a flat rate after walking the property, because the layout drives the number more than anything else.' },
   { q: 'What types of landscape lights are available?', a: 'Options include path lights, spotlights, flood lights, well lights, and step lights. Each serves a specific purpose within a lighting system.' },
   { q: 'Are LED landscape lights worth it?', a: 'Yes, and for one reason beyond efficiency: a low-voltage LED draws so little current that voltage drop over a long run stops being the problem it was with halogen. That is what used to make the last fixtures on a line look dim and yellow. LED also means you are not out replacing buried bulbs every couple of seasons.' },
-  { q: 'Why hire professional landscape lighting installers?', a: 'The failure we get called to fix most is not the fixtures — it is the connections. Cheap twist-on connectors buried in wet soil corrode within a season or two, and then fixtures start dropping off one at a time. Proper waterproof connections, direct-burial cable at the right gauge for the run, and a transformer with capacity to spare are what make the difference between a system that lasts and one you rewire in three years.' },
-  { q: 'Is landscape lighting weather-resistant?', a: 'The fixtures and cable are, provided they are the right ones — direct-burial cable, wet-location fixtures, and sealed connections. What is not weatherproof is a transformer mounted where snow piles against it or an indoor-rated connector someone used underground. Our winters here are hard on the cheap parts specifically.' },
+  { q: 'Why hire professional landscape lighting installers?', a: 'The failure we get called to fix most is not the fixtures. It is the connections. Cheap twist-on connectors buried in wet soil corrode within a season or two, and then fixtures start dropping off one at a time. Proper waterproof connections, direct-burial cable at the right gauge for the run, and a transformer with capacity to spare are what make the difference between a system that lasts and one you rewire in three years.' },
+  { q: 'Is landscape lighting weather-resistant?', a: 'The fixtures and cable are, provided they are the right ones: direct-burial cable, wet-location fixtures, and sealed connections. What is not weatherproof is a transformer mounted where snow piles against it or an indoor-rated connector someone used underground. Our winters here are hard on the cheap parts specifically.' },
 ];
 
 const serviceSchema = {
@@ -353,7 +353,7 @@ export default function LandscapeLightingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Landscape lighting by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We design and install landscape lighting across {site.serviceArea} —{' '}
+              We design and install landscape lighting across {site.serviceArea},{' '}
               {locations.filter((l) => landscapeLightingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the yards and homes in your area.
             </p>

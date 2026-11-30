@@ -13,7 +13,7 @@ import { moldPreventionRemediationCopy } from '@/content/location-copy/mold-prev
 
 export const metadata: Metadata = withSocial({
   title: 'Mold Prevention & Remediation',
-  description: `Mold prevention and remediation across ${site.serviceArea} from ${site.name} — containment, removal, and fixing the moisture source that caused it. Upfront pricing, no overtime fees.`,
+  description: `Mold prevention and remediation across ${site.serviceArea} from ${site.name}: containment, removal, and fixing the moisture source that caused it. Upfront pricing, no overtime fees.`,
   alternates: { canonical: '/services/mold-prevention-remediation' },
   openGraph: {
     title: 'Mold Prevention & Remediation',
@@ -42,15 +42,15 @@ const process = [
 const faqs = [
   {
     q: 'How quickly can mold start after water damage?',
-    a: 'Mold can begin establishing in damp material within roughly 24 to 48 hours, given the right temperature and something organic to grow on — which describes drywall paper and framing exactly. This is the entire reason we push so hard on drying speed. Most mold remediation we do could have been prevented by drying that started a day or two earlier.',
+    a: 'Mold can begin establishing in damp material within roughly 24 to 48 hours, given the right temperature and something organic to grow on, which describes drywall paper and framing exactly. This is the entire reason we push so hard on drying speed. Most mold remediation we do could have been prevented by drying that started a day or two earlier.',
   },
   {
     q: 'Can I just clean mold off with bleach?',
-    a: 'On a hard, non-porous surface like tile or sealed metal, a small patch of surface growth cleans off and stays off, provided you also fix whatever kept it wet. On porous material — drywall, framing, carpet — bleach kills what is on the surface while the growth inside the material continues. That is why remediation removes material rather than scrubbing it.',
+    a: 'On a hard, non-porous surface like tile or sealed metal, a small patch of surface growth cleans off and stays off, provided you also fix whatever kept it wet. On porous material (drywall, framing, carpet), bleach kills what is on the surface while the growth inside the material continues. That is why remediation removes material rather than scrubbing it.',
   },
   {
     q: 'Do I need testing before remediation?',
-    a: 'Often not. If you can see growth and you know where the water came from, testing tells you what you already know and delays the work. Testing is genuinely useful when you smell mold but cannot find it, when you need to establish the extent behind walls, or when there is a dispute — an insurance claim, a sale, a tenancy. In those cases we recommend an independent testing company rather than testing our own work.',
+    a: 'Often not. If you can see growth and you know where the water came from, testing tells you what you already know and delays the work. Testing is genuinely useful when you smell mold but cannot find it, when you need to establish the extent behind walls, or when there is a dispute: an insurance claim, a sale, a tenancy. In those cases we recommend an independent testing company rather than testing our own work.',
   },
   {
     q: 'Is the mold in my house the dangerous kind?',
@@ -58,11 +58,11 @@ const faqs = [
   },
   {
     q: 'Will insurance cover mold remediation?',
-    a: 'It depends heavily on the cause and the policy. Mold arising from a sudden covered event, like a burst pipe, is more often covered — frequently up to a capped limit specific to mold. Mold from a long-running leak or ongoing humidity is usually excluded as a maintenance issue. Our documentation of the source and timeline is what supports the claim either way.',
+    a: 'It depends heavily on the cause and the policy. Mold arising from a sudden covered event, like a burst pipe, is more often covered, frequently up to a capped limit specific to mold. Mold from a long-running leak or ongoing humidity is usually excluded as a maintenance issue. Our documentation of the source and timeline is what supports the claim either way.',
   },
   {
     q: 'How do I stop it coming back?',
-    a: 'Remove the water, not just the mold. That means repairing the leak, drying to measured readings rather than to touch, and controlling humidity in the space afterward — often a dehumidifier in a basement, sometimes better ventilation in a bathroom. Mold that returns to the same spot means the moisture source was never actually fixed.',
+    a: 'Remove the water, not just the mold. That means repairing the leak, drying to measured readings rather than to touch, and controlling humidity in the space afterward: often a dehumidifier in a basement, sometimes better ventilation in a bathroom. Mold that returns to the same spot means the moisture source was never actually fixed.',
   },
 ];
 
@@ -284,7 +284,7 @@ export default function MoldPreventionRemediationPage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               If you have had water damage in the last few days, the cheapest version of this
-              conversation is happening right now — drying it properly costs a fraction of
+              conversation is happening right now. Drying it properly costs a fraction of
               remediating it later.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -306,7 +306,7 @@ export default function MoldPreventionRemediationPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Mold prevention & remediation by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We stop mold before it establishes and remove it properly across {site.serviceArea} —{' '}
+              We stop mold before it establishes and remove it properly across {site.serviceArea}:{' '}
               {locations.filter((l) => moldPreventionRemediationCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on your area.
             </p>

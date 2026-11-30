@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Water Quality',
-  description: `Water quality services across ${site.serviceArea} from ${site.name} — whole-house filtration, water softeners, and water testing for cleaner, better-tasting water. Upfront pricing.`,
+  description: `Water quality services across ${site.serviceArea} from ${site.name}: whole-house filtration, water softeners, and water testing for cleaner, better-tasting water. Upfront pricing.`,
   alternates: { canonical: '/services/water-quality' },
 });
 
@@ -22,7 +22,7 @@ const benefits = [
   { lead: 'Better-tasting and -smelling water', text: 'filtering chlorine and organic contaminants makes water taste fresher and smell more natural.' },
   { lead: 'Clearer showers and appliances', text: 'filtration prevents mineral buildup in pipes, water heaters, and fixtures, so showers feel softer and appliances last longer.' },
   { lead: 'Saves money on plumbing repairs', text: 'less mineral scale means fewer leaks and clogs in your pipes.' },
-  { lead: 'Improved appliance efficiency', text: 'your dishwasher, coffee maker, and washing machine run more efficiently — sometimes with energy savings.' },
+  { lead: 'Improved appliance efficiency', text: 'your dishwasher, coffee maker, and washing machine run more efficiently, sometimes with energy savings.' },
 ];
 
 const signs = [
@@ -36,9 +36,9 @@ const signs = [
 
 
 const faqs = [
-  { q: 'What is a whole-house water filtration system?', a: 'It is a system installed at your main water line so every tap, shower, and appliance in the home gets filtered water — not just the kitchen sink. It treats the water before it reaches anything in the house.' },
+  { q: 'What is a whole-house water filtration system?', a: 'It is a system installed at your main water line so every tap, shower, and appliance in the home gets filtered water, not just the kitchen sink. It treats the water before it reaches anything in the house.' },
   { q: 'Are water purification services really necessary?', a: 'It depends on your water. If you notice taste or odor problems, staining, or hard-water buildup, a properly sized, professionally installed system makes a real difference that a pitcher filter cannot match. We test first so you only treat what you actually have.' },
-  { q: 'Is hard water harmful to my plumbing system?', a: 'Hard water is not a health hazard, but it is hard on your plumbing — mineral scale builds up inside pipes, water heaters, and fixtures, reducing flow and shortening appliance life. A water softener prevents that buildup.' },
+  { q: 'Is hard water harmful to my plumbing system?', a: 'Hard water is not a health hazard, but it is hard on your plumbing: mineral scale builds up inside pipes, water heaters, and fixtures, reducing flow and shortening appliance life. A water softener prevents that buildup.' },
   { q: 'What is the cost of a whole-home water filtration system?', a: 'It varies with the system type and your home’s water, so we test your water and quote a flat rate before installation. Financing is available for larger systems.' },
   { q: 'What are the different types of water filtration systems?', a: 'Common options include sediment filters, carbon filters (for taste and chlorine), reverse-osmosis systems for drinking water, and water softeners or conditioners for hardness. Many homes use a combination, which we tailor to your test results.' },
 ];
@@ -167,13 +167,13 @@ export default function WaterQualityPage() {
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Installing a whole-house water filtration system is one of the smartest upgrades a
               homeowner can make, and we have helped many families take the leap. These systems do not
-              just filter water at the kitchen tap — they treat every drop flowing into your home:
+              just filter water at the kitchen tap. They treat every drop flowing into your home:
               showers, sinks, washing machines, you name it. We handle whole-house filtration
               installation with precision, using trusted brands and proven methods.
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               We also install water softeners to tackle hard minerals like calcium and magnesium. Soft
-              water preserves your pipes, improves soap lather, and keeps skin feeling better — a
+              water preserves your pipes, improves soap lather, and keeps skin feeling better. A
               properly installed filtration or softening system brings clarity to every faucet.
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
@@ -215,7 +215,7 @@ export default function WaterQualityPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             If your water leaves your skin dry, soap will not lather well, or your appliances seem to
             struggle, you are probably dealing with hard water. That is where water conditioning comes
-            in — these systems break down the minerals that cause buildup and mess with your water’s
+            in: these systems break down the minerals that cause buildup and mess with your water’s
             feel and function.
           </p>
 
@@ -229,7 +229,7 @@ export default function WaterQualityPage() {
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Our experts help you choose a whole-house filtration system that matches your needs,
-            install the treatment system correctly, and monitor performance over time — complete peace
+            install the treatment system correctly, and monitor performance over time. That means complete peace
             of mind, not a one-off purchase with unknown results.
           </p>
 
@@ -295,7 +295,7 @@ export default function WaterQualityPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Water quality by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We test water and install filtration and softeners across {site.serviceArea} —{' '}
+              We test water and install filtration and softeners across {site.serviceArea}:{' '}
               {locations.filter((l) => waterQualityCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on hard water and the homes in your area.
             </p>

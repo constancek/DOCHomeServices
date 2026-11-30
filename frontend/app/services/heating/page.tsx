@@ -23,7 +23,7 @@ const signs = [
   'No heat or weak, cool airflow from the vents',
   'Uneven heating from room to room',
   'Banging, rattling, or squealing noises',
-  'Short cycling — turning on and off too often',
+  'Short cycling (turning on and off too often)',
   'Rising energy bills with no change in use',
   'A yellow or flickering burner flame, or a burning smell',
   'A furnace that is more than 15 years old',
@@ -33,12 +33,12 @@ const signs = [
 const faqs = [
   { q: 'Do heat pumps work in Cincinnati’s climate?', a: 'Yes. Modern heat pumps handle Cincinnati winters well, and many homes pair one with a furnace (a dual-fuel system) so the furnace takes over on the coldest days for the best of both efficiency and comfort.' },
   { q: 'How do I know if my furnace needs maintenance?', a: 'An annual tune-up is recommended. Tell-tale signs in between: short cycling, new noises, weak or uneven heat, rising bills, or simply not having had it serviced in over a year.' },
-  { q: 'How often should I replace my furnace filter?', a: 'Every 1–3 months for a standard 1-inch filter — more often with pets or heavy use. Thicker media filters can last several months. A clean filter is the single easiest way to protect efficiency.' },
-  { q: 'Can I install a new heating system myself?', a: 'No — heating installation involves gas, electrical, venting, and permits, and a mistake is a real safety risk. A professional install also keeps your manufacturer warranty intact.' },
-  { q: 'What should I do if my heating system stops working at night?', a: 'Check that the thermostat is set to heat and the breaker has not tripped, then give us a call — we take emergency no-heat calls every day of the week and reach most homes the same day.' },
-  { q: 'How can I reduce my heating costs?', a: 'Annual maintenance, a programmable thermostat, fresh filters, sealing drafts, and — if your furnace is old and inefficient — upgrading to a high-efficiency system all help bring the bill down.' },
+  { q: 'How often should I replace my furnace filter?', a: 'Every 1–3 months for a standard 1-inch filter, more often with pets or heavy use. Thicker media filters can last several months. A clean filter is the single easiest way to protect efficiency.' },
+  { q: 'Can I install a new heating system myself?', a: 'No. Heating installation involves gas, electrical, venting, and permits, and a mistake is a real safety risk. A professional install also keeps your manufacturer warranty intact.' },
+  { q: 'What should I do if my heating system stops working at night?', a: 'Check that the thermostat is set to heat and the breaker has not tripped, then give us a call. We take emergency no-heat calls every day of the week and reach most homes the same day.' },
+  { q: 'How can I reduce my heating costs?', a: 'Annual maintenance, a programmable thermostat, fresh filters, sealing drafts, and (if your furnace is old and inefficient) upgrading to a high-efficiency system all help bring the bill down.' },
   { q: 'Are there financing options available for new heating systems?', a: 'Yes. We offer financing with a quick application and flexible terms so a new furnace or heat pump does not have to wait.' },
-  { q: 'What is the difference between a furnace and a heat pump?', a: 'A furnace burns fuel (usually gas) to create heat. A heat pump moves heat instead of making it — and it cools your home in summer too — which makes it very efficient in milder cold. We help you choose the right fit.' },
+  { q: 'What is the difference between a furnace and a heat pump?', a: 'A furnace burns fuel (usually gas) to create heat. A heat pump moves heat instead of making it, and it cools your home in summer too, which makes it very efficient in milder cold. We help you choose the right fit.' },
 ];
 
 const serviceSchema = {
@@ -74,7 +74,7 @@ export default function HeatingPage() {
       <PageHero
         eyebrow="Heating"
         title={`Heating Services in ${site.serviceArea}`}
-        description="Furnaces and heat pumps installed, repaired, and maintained by licensed technicians — with upfront pricing and no-heat emergency service on weekends as well as weekdays."
+        description="Furnaces and heat pumps installed, repaired, and maintained by licensed technicians, with upfront pricing and no-heat emergency service on weekends as well as weekdays."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: 'Heating' }]}
       />
 
@@ -108,7 +108,7 @@ export default function HeatingPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             When you need heating service, you want to know you are working with a team you can count
-            on. {site.name} is a trusted heating contractor across {site.serviceArea} — homeowners
+            on. {site.name} is a trusted heating contractor across {site.serviceArea}, and homeowners
             rely on us for dependable service, whether it is installing a new heating system or
             repairing an old one.
           </p>
@@ -202,10 +202,10 @@ export default function HeatingPage() {
               className="mx-auto -mt-[86px] mb-3 h-auto w-72 drop-shadow-xl sm:-mt-[107px] sm:w-96"
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">
-              Stay Warm — Book Heating Service Today
+              Stay Warm: Book Heating Service Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Furnace or heat pump, repair or replacement — licensed technicians, upfront pricing, and
+              Furnace or heat pump, repair or replacement: licensed technicians, upfront pricing, and
               no-heat service any day of the week. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">

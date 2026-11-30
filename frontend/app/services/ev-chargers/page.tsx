@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'EV Charger Installation',
-  description: `Home EV charger installation across ${site.serviceArea} from ${site.name} — Level 2 chargers installed by licensed electricians, with panel evaluation and code-compliant wiring.`,
+  description: `Home EV charger installation across ${site.serviceArea} from ${site.name}: Level 2 chargers installed by licensed electricians, with panel evaluation and code-compliant wiring.`,
   alternates: { canonical: '/services/ev-chargers' },
 });
 
@@ -65,7 +65,7 @@ const panelSigns = [
 
 const faqs = [
   { q: 'Do I need a professional electrician to install an EV charger?', a: 'Yes. Installing a Level 2 EV charger requires proper circuit sizing and panel evaluation. A licensed electrician makes sure the installation meets safety standards.' },
-  { q: 'How long does it take to install a home EV charging station?', a: 'Most installations take several hours. If panel upgrades are required, the project may take longer — we explain the timeline before we begin.' },
+  { q: 'How long does it take to install a home EV charging station?', a: 'Most installations take several hours. If panel upgrades are required, the project may take longer. We explain the timeline before we begin.' },
   { q: 'Do I need a special electrical system for an EV charger?', a: 'Not a special system, but a dedicated one. A Level 2 charger wants its own 240-volt circuit, typically on a 40 to 60 amp breaker depending on the unit, and that only works if the panel has the capacity spare. We run a load calculation rather than eyeballing the panel. Where the capacity genuinely is not there, a load-management device that throttles charging when the house is busy is often cheaper than a service upgrade, and we will price both so you can choose.' },
   { q: 'Can I install an EV charger outside?', a: 'Yes. Many charging units are rated for outdoor installation. Proper mounting and weather protection are essential, and we handle both.' },
   { q: `Does ${site.name} offer financing options in ${site.serviceArea}?`, a: `Yes. We offer financing options to help make EV charger installation more affordable for homeowners across ${site.serviceArea}.` },
@@ -135,7 +135,7 @@ export default function EvChargersPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A home EV charging station puts charging on your schedule instead of a public station’s.
-            Plug in overnight and start each day with a full battery — no detours, no waiting in line.
+            Plug in overnight and start each day with a full battery: no detours, no waiting in line.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             But an EV charger adds real load to your electrical system. Done right, it needs the correct
@@ -387,7 +387,7 @@ export default function EvChargersPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">EV charger installation by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install home EV chargers across {site.serviceArea} —{' '}
+              We install home EV chargers across {site.serviceArea}:{' '}
               {locations.filter((l) => evChargersCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and panels in your area.
             </p>

@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Exhaust Fan Installation & Repair',
-  description: `Bathroom and kitchen exhaust fan installation and repair across ${site.serviceArea} from ${site.name} — better airflow, quieter operation, and proper venting for moisture control.`,
+  description: `Bathroom and kitchen exhaust fan installation and repair across ${site.serviceArea} from ${site.name}: better airflow, quieter operation, and proper venting for moisture control.`,
   alternates: { canonical: '/services/exhaust-fan-installation-repair' },
 });
 
@@ -35,10 +35,10 @@ const installSigns = [
 ];
 
 const process = [
-  { lead: 'Evaluate the Space', text: 'We assess the size of the bathroom and identify current airflow concerns — proper fan capacity is critical for effectively removing moisture.' },
+  { lead: 'Evaluate the Space', text: 'We assess the size of the bathroom and identify current airflow concerns. Proper fan capacity is critical for effectively removing moisture.' },
   { lead: 'Select the Right Fan', text: 'Not all fans are equal. Choosing the correct airflow rating ensures the system supports indoor air quality and prevents excess humidity from lingering.' },
   { lead: 'Safe Electrical Installation', text: 'Our licensed electricians complete all wiring to local building codes, with secure connections that are safe for daily use.' },
-  { lead: 'Proper Exterior Venting', text: 'Venting matters as much as the fan itself. We confirm ductwork vents outdoors — not into attic spaces — to reduce the risk of mold and mildew.' },
+  { lead: 'Proper Exterior Venting', text: 'Venting matters as much as the fan itself. We confirm ductwork vents outdoors, not into attic spaces, to reduce the risk of mold and mildew.' },
   { lead: 'Testing & Final Inspection', text: 'Before finishing, we test airflow, confirm quiet operation, and check that the system is securely mounted and properly sealed.' },
 ];
 
@@ -56,10 +56,10 @@ const benefits = [
 
 const faqs = [
   { q: 'Can you repair noisy exhaust fans?', a: 'Yes. Fan noise usually comes from a worn motor, a loose mount, or built-up debris. We diagnose the source and either repair it or recommend a replacement if the motor is failing.' },
-  { q: 'Do you offer financing for exhaust fan installation and repair?', a: 'Yes — we offer financing for qualifying homeowners and explain pricing clearly so you understand the scope of work before the project begins.' },
+  { q: 'Do you offer financing for exhaust fan installation and repair?', a: 'Yes. We offer financing for qualifying homeowners and explain pricing clearly so you understand the scope of work before the project begins.' },
   { q: 'Can I install a bathroom exhaust fan myself?', a: 'We do not recommend it. Installation involves electrical wiring and proper exterior venting, and a licensed electrician ensures the fan is safe, to code, and actually vented outdoors rather than into the attic.' },
   { q: 'Why isn’t my bathroom exhaust fan removing moisture?', a: 'The most common reasons are a fan that is undersized for the room, ductwork that vents into the attic instead of outdoors, a clogged duct, or a weak or worn motor. We check all of these.' },
-  { q: 'How long does exhaust fan installation take?', a: 'A standard replacement usually takes a couple of hours. A brand-new installation that requires running new ductwork and exterior venting takes longer — we will give you a clear estimate up front.' },
+  { q: 'How long does exhaust fan installation take?', a: 'A standard replacement usually takes a couple of hours. A brand-new installation that requires running new ductwork and exterior venting takes longer, and we will give you a clear estimate up front.' },
 ];
 
 const serviceSchema = {
@@ -127,11 +127,11 @@ export default function ExhaustFanPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Bathrooms and kitchens create moisture every day. Hot showers, baths, and cooking release
             steam into the air, and if that moisture has no clear path out, it collects on ceilings,
-            walls, and in insulation — leading to mold and mildew, peeling paint, musty odors, and even
+            walls, and in insulation, leading to mold and mildew, peeling paint, musty odors, and even
             structural damage.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A properly functioning exhaust fan does more than clear fog from mirrors — it plays a key
+            A properly functioning exhaust fan does more than clear fog from mirrors. It plays a key
             role in preventing mold growth and keeping your home comfortable.
           </p>
 
@@ -189,7 +189,7 @@ export default function ExhaustFanPage() {
               ))}
             </ul>
             <p className="mt-3 text-base leading-relaxed text-white/90">
-              These usually indicate mechanical wear or minor electrical issues — in many cases,
+              These usually indicate mechanical wear or minor electrical issues. In many cases,
               professional repair can restore normal performance.
             </p>
             <h3 className="mt-5 font-display text-base font-extrabold uppercase">Signs you may need installation</h3>
@@ -283,7 +283,7 @@ export default function ExhaustFanPage() {
           {/* Kitchen */}
           <h2 className="mt-12 section-title text-brand-700">Kitchen Exhaust Fan Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Moisture is not limited to bathrooms — cooking produces steam, heat, and airborne grease
+            Moisture is not limited to bathrooms. Cooking produces steam, heat, and airborne grease
             that can circulate through your home and settle on cabinets and surfaces. Kitchen exhaust
             fan installation pulls that air out efficiently.
           </p>
@@ -296,7 +296,7 @@ export default function ExhaustFanPage() {
           <h2 className="mt-12 section-title text-brand-700">Financing an Exhaust Fan</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Installation cost can vary based on electrical access, ductwork requirements, and fan
-            selection — and replacement cost may depend on whether adjustments are needed to improve
+            selection, and replacement cost may depend on whether adjustments are needed to improve
             exterior venting. {site.name} offers financing for qualifying homeowners and explains
             pricing clearly so you understand the scope of work before the project begins.
           </p>
@@ -364,7 +364,7 @@ export default function ExhaustFanPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Exhaust fan service by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install and repair bathroom and kitchen exhaust fans across {site.serviceArea} —{' '}
+              We install and repair bathroom and kitchen exhaust fans across {site.serviceArea}:{' '}
               {locations.filter((l) => exhaustFanCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and moisture concerns in your area.
             </p>

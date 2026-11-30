@@ -13,7 +13,7 @@ import { afterFloodPlumbingCopy } from '@/content/location-copy/after-flood-plum
 
 export const metadata: Metadata = withSocial({
   title: 'After Flood Plumbing',
-  description: `After flood plumbing inspection and repair across ${site.serviceArea} from ${site.name} — water heaters, drain lines, gas connections, and fixtures checked before you turn the water back on.`,
+  description: `After flood plumbing inspection and repair across ${site.serviceArea} from ${site.name}: water heaters, drain lines, gas connections, and fixtures checked before you turn the water back on.`,
   alternates: { canonical: '/services/after-flood-plumbing' },
   openGraph: {
     title: 'After Flood Plumbing',
@@ -22,7 +22,7 @@ export const metadata: Metadata = withSocial({
 });
 
 const checks = [
-  'Water heater — submerged burners, controls, and gas valves',
+  'Water heater: submerged burners, controls, and gas valves',
   'Sewer and drain lines for backflow, silt, and collapsed sections',
   'Supply lines and shutoff valves that sat underwater',
   'Sump pump and check valve function before the next storm',
@@ -42,7 +42,7 @@ const risks = [
 const faqs = [
   {
     q: 'Is my water safe to drink after a flood?',
-    a: 'Do not assume it is. If you are on city water, your utility will issue a boil advisory when the supply has been compromised, so follow that first. If you are on a well that was flooded, the water needs testing before anyone drinks it — floodwater carries bacteria and whatever was in the ground around it.',
+    a: 'Do not assume it is. If you are on city water, your utility will issue a boil advisory when the supply has been compromised, so follow that first. If you are on a well that was flooded, the water needs testing before anyone drinks it, because floodwater carries bacteria and whatever was in the ground around it.',
   },
   {
     q: 'Does a flooded water heater have to be replaced?',
@@ -218,7 +218,7 @@ export default function AfterFloodPlumbingPage() {
             If the water stayed outside the house, or came in shallow across a slab and never reached
             the water heater base, the shutoffs, or a floor drain, there may be nothing here worth
             paying us for. Clean water from a burst supply line inside the home is also a different
-            job — that is a repair and a dry-out, not a full post-flood inspection.
+            job: that is a repair and a dry-out, not a full post-flood inspection.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Tell us what the water did and how high it got when you call. If the answer is that you
@@ -313,7 +313,7 @@ export default function AfterFloodPlumbingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">After flood plumbing by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We inspect and repair the plumbing a flood left behind across {site.serviceArea} —{' '}
+              We inspect and repair the plumbing a flood left behind across {site.serviceArea}:{' '}
               {locations.filter((l) => afterFloodPlumbingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on your area.
             </p>

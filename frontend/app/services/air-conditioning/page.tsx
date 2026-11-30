@@ -58,11 +58,11 @@ const miniUses = [
 
 const faqs = [
   { q: 'Do you offer emergency AC services?', a: 'Yes. We provide emergency air conditioning service every day, weekends included, to restore cooling as quickly as possible when your system fails during the heat.' },
-  { q: 'What kinds of AC systems do you service?', a: 'We service central air conditioners, ductless mini-splits, and heat pumps from all major brands — repair, maintenance, and installation.' },
+  { q: 'What kinds of AC systems do you service?', a: 'We service central air conditioners, ductless mini-splits, and heat pumps from all major brands: repair, maintenance, and installation.' },
   { q: 'What air conditioning services do you offer?', a: 'AC repair, installation and replacement, tune-ups and maintenance, and ductless mini-split services for targeted cooling and heating.' },
   { q: 'Can you help finance a new AC system?', a: 'Yes. We offer financing with a quick application and flexible terms so a new system does not have to wait for the budget.' },
-  { q: 'How do I know if my AC needs repair or replacement?', a: 'If the unit is relatively new and the issue is isolated, a repair makes sense. If it is 10–15+ years old, breaking down often, running up your bills, or uses old R-22 refrigerant, replacement is usually the better value — and we will tell you honestly which we would do.' },
-  { q: 'How often should air conditioning systems be serviced?', a: 'Once a year, ideally in the spring before summer demand — regular service is the best way to prevent mid-summer breakdowns.' },
+  { q: 'How do I know if my AC needs repair or replacement?', a: 'If the unit is relatively new and the issue is isolated, a repair makes sense. If it is 10–15+ years old, breaking down often, running up your bills, or uses old R-22 refrigerant, replacement is usually the better value, and we will tell you honestly which we would do.' },
+  { q: 'How often should air conditioning systems be serviced?', a: 'Once a year, ideally in the spring before summer demand. Regular service is the best way to prevent mid-summer breakdowns.' },
   { q: 'Can regular AC service help lower energy bills?', a: 'Yes. A clean, well-tuned system does not have to work as hard to cool your home, which lowers energy use and your monthly bill.' },
 ];
 
@@ -99,7 +99,7 @@ export default function AirConditioningPage() {
       <PageHero
         eyebrow="Air Conditioning"
         title={`Air Conditioning Services in ${site.serviceArea}`}
-        description="Repair, installation, maintenance, and ductless mini-splits — keeping your home cool, efficient, and reliable all cooling season, with emergency service any day of the week."
+        description="Repair, installation, maintenance, and ductless mini-splits, keeping your home cool, efficient, and reliable all cooling season, with emergency service any day of the week."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: 'Air Conditioning' }]}
       />
 
@@ -118,13 +118,13 @@ export default function AirConditioningPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             AC problems tend to show up at the worst times. A system that struggles to keep up, rooms
             that never feel comfortable, or climbing energy bills can all signal that something is not
-            working the way it should — and it can be hard to know whether you need a simple service
+            working the way it should, and it can be hard to know whether you need a simple service
             visit or something more.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             {site.name} provides complete air conditioning services for homes across{' '}
-            {site.serviceArea}. We help you understand what your system needs — routine maintenance,
-            timely repair, or planning ahead for replacement — with a straightforward approach focused
+            {site.serviceArea}. We help you understand what your system needs (routine maintenance,
+            timely repair, or planning ahead for replacement) with a straightforward approach focused
             on long-term comfort, not quick fixes.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -207,7 +207,7 @@ export default function AirConditioningPage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Air conditioning problems do not wait for business hours. A loss of cooling during
-              extreme heat can affect comfort and safety — especially for families, pets, and older
+              extreme heat can affect comfort and safety, especially for families, pets, and older
               adults.
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
@@ -248,7 +248,7 @@ export default function AirConditioningPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Get an AC Tune-Up to Keep Cool</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Regular maintenance helps your system run more smoothly and efficiently — many breakdowns
+            Regular maintenance helps your system run more smoothly and efficiently. Many breakdowns
             start as small issues that routine service catches early. An{' '}
             <Link href="/services/ac-maintenance" className="font-semibold text-pink-600 underline hover:text-pink-700">
               AC tune-up
@@ -271,7 +271,7 @@ export default function AirConditioningPage() {
           {/* Repair */}
           <h2 className="mt-12 section-title text-brand-700">AC Repair That Restores Comfort</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            When an AC unit stops working properly, comfort changes quickly — rooms may feel uneven,
+            When an AC unit stops working properly, comfort changes quickly: rooms may feel uneven,
             airflow may weaken, or the system may run without cooling. Professional{' '}
             <Link href="/services/ac-repair" className="font-semibold text-pink-600 underline hover:text-pink-700">
               AC repair
@@ -283,7 +283,7 @@ export default function AirConditioningPage() {
           {/* Install */}
           <h2 className="mt-12 section-title text-brand-700">AC Installation & Replacement Made Simple</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            When a system reaches the end of its lifespan, replacement becomes a consideration — older
+            When a system reaches the end of its lifespan, replacement becomes a consideration. Older
             systems struggle to keep up and cost more to operate. Professional{' '}
             <Link href="/services/ac-installation-replacement" className="font-semibold text-pink-600 underline hover:text-pink-700">
               AC installation
@@ -366,7 +366,7 @@ export default function AirConditioningPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your AC Service Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Repair, maintenance, or help planning an upgrade — we support comfort, efficiency, and
+              Repair, maintenance, or help planning an upgrade: we support comfort, efficiency, and
               reliable performance all cooling season. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">

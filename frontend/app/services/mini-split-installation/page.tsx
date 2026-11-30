@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Mini-Split Installation',
-  description: `Ductless mini-split installation across ${site.serviceArea} from ${site.name} — efficient, properly sized cooling and heating for additions, basements, and homes without ducts. Financing available.`,
+  description: `Ductless mini-split installation across ${site.serviceArea} from ${site.name}: efficient, properly sized cooling and heating for additions, basements, and homes without ducts. Financing available.`,
   alternates: { canonical: '/services/mini-split-installation' },
 });
 
@@ -57,19 +57,19 @@ const replaceWhen = [
 ];
 
 const fitScenarios = [
-  { title: 'You’re Adding On or Renovating a Space', text: 'Mini-splits are a popular choice for additions, remodeled rooms, finished basements, garages, and converted spaces. Because they need no ductwork, they install without major structural changes — practical when extending ductwork is difficult or not cost-effective, and each indoor unit goes exactly where comfort is needed.' },
+  { title: 'You’re Adding On or Renovating a Space', text: 'Mini-splits are a popular choice for additions, remodeled rooms, finished basements, garages, and converted spaces. Because they need no ductwork, they install without major structural changes. That is practical when extending ductwork is difficult or not cost-effective, and each indoor unit goes exactly where comfort is needed.' },
   { title: 'You Want to Improve Energy Efficiency and Reduce Costs', text: 'Mini-splits heat and cool individual areas rather than the whole home, so you can focus comfort where it is needed instead of wasting energy on unused rooms. Delivering conditioned air directly to each space reduces energy loss and supports more efficient operation than traditional systems.' },
   { title: 'You Struggle With Uneven Temperatures', text: 'Many homes have hot and cold spots from layout, insulation, or duct design. A mini-split provides independent temperature control for different areas, so each space holds a more consistent temperature without overworking the system.' },
 ];
 
 
 const faqs = [
-  { q: 'How long does a ductless mini-split installation take?', a: 'A single-zone installation often takes a few hours to most of a day. Multi-zone systems with several indoor heads take longer — we will give you a clear time estimate up front.' },
+  { q: 'How long does a ductless mini-split installation take?', a: 'A single-zone installation often takes a few hours to most of a day. Multi-zone systems with several indoor heads take longer, and we will give you a clear time estimate up front.' },
   { q: 'What is a good efficiency rating for a mini-split?', a: 'Ratings are given as SEER2 now, tested under a tougher procedure than the old SEER figure, so the numbers read lower on the same equipment. Plenty of good ductless systems sit in the high teens to low twenties SEER2. Compare quotes on the same measure rather than against an older brochure, and we will help you weigh efficiency against budget.' },
   { q: 'Does a ductless mini-split installation require major home changes?', a: 'No. A mini-split only needs a small (roughly three-inch) hole for the line set that connects the indoor and outdoor units, so it is far less invasive than adding or extending ductwork.' },
   { q: 'What are the signs I need a new ductless mini-split system?', a: 'Rooms that no longer cool or heat evenly, weak airflow, rising energy bills, ongoing comfort issues, and an aging system that no longer meets your needs are all signs it may be time for a new system.' },
   { q: 'Will a new ductless mini-split system improve efficiency?', a: 'Yes. Inverter-driven compressors adjust output to demand and there are no duct losses, so a new mini-split typically uses noticeably less energy than older equipment.' },
-  { q: 'Are ductless mini-split systems quiet?', a: 'Very. The indoor heads run quietly — far quieter than a window unit — which makes them a great fit for bedrooms, offices, and living spaces.' },
+  { q: 'Are ductless mini-split systems quiet?', a: 'Very. The indoor heads run quietly (far quieter than a window unit), which makes them a great fit for bedrooms, offices, and living spaces.' },
 ];
 
 const serviceSchema = {
@@ -148,7 +148,7 @@ export default function MiniSplitInstallationPage() {
           {/* Cost */}
           <h2 className="mt-10 section-title text-brand-700">Cost of a New Ductless Mini-Split System</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            The cost of a ductless mini-split depends on several factors — every home has different
+            The cost of a ductless mini-split depends on several factors. Every home has different
             needs, and pricing varies with layout and system size. Factors that affect installation
             cost include:
           </p>
@@ -256,7 +256,7 @@ export default function MiniSplitInstallationPage() {
           {/* Why professional */}
           <h2 className="section-title text-brand-700">Why Professional Mini-Split Installation Is a Must</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Mini-split systems require precise setup — improper installation can reduce efficiency and
+            Mini-split systems require precise setup, because improper installation can reduce efficiency and
             shorten the system’s lifespan. Professional installation helps ensure:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -276,7 +276,7 @@ export default function MiniSplitInstallationPage() {
           <h2 className="mt-12 section-title text-brand-700">Repair or Replace?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Some mini-split problems can be repaired, especially when the system is newer and has been
-            running well overall — a{' '}
+            running well overall, and a{' '}
             <Link href="/services/mini-split-repair" className="font-semibold text-pink-600 underline hover:text-pink-700">
               mini-split repair
             </Link>{' '}
@@ -299,7 +299,7 @@ export default function MiniSplitInstallationPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Ductless mini-splits are a flexible option for homeowners who want greater control over
             cooling and heating, and they work especially well where traditional systems struggle to
-            deliver consistent comfort — when you want targeted comfort, improved efficiency, or a
+            deliver consistent comfort: when you want targeted comfort, improved efficiency, or a
             solution that does not rely on existing ductwork.
           </p>
           <div className="mt-5 space-y-5">
@@ -315,7 +315,7 @@ export default function MiniSplitInstallationPage() {
           <h2 className="mt-12 section-title text-brand-700">Financing a System</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             A ductless mini-split is an investment in home comfort. {site.name} offers flexible
-            financing to make installation more manageable — our team explains the available options
+            financing to make installation more manageable. Our team explains the available options
             and helps you choose a payment plan that fits your budget.
           </p>
 
@@ -358,7 +358,7 @@ export default function MiniSplitInstallationPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Get a Mini-Split Installed Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Considering a ductless mini-split installation or replacement? We are ready to help —
+              Considering a ductless mini-split installation or replacement? We are ready to help,
               with the right system, a clean install, and financing options. Call now or request an
               estimate.
             </p>
@@ -381,7 +381,7 @@ export default function MiniSplitInstallationPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Mini-split installation by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install ductless mini-splits across {site.serviceArea} —{' '}
+              We install ductless mini-splits across {site.serviceArea}:{' '}
               {locations.filter((l) => miniSplitInstallationCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and spaces in your area.
             </p>

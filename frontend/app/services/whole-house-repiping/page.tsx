@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Whole-House Repiping',
-  description: `Whole-house repiping across ${site.serviceArea} from ${site.name} — licensed plumbers replace old, corroded, or failing water pipes with modern PEX or copper.`,
+  description: `Whole-house repiping across ${site.serviceArea} from ${site.name}. Licensed plumbers replace old, corroded, or failing water pipes with modern PEX or copper.`,
   alternates: { canonical: '/services/whole-house-repiping' },
 });
 
@@ -45,7 +45,7 @@ const whyRepipe = [
 const faqs = [
   { q: 'How do I know if I need plumbing repiping services?', a: 'Low water pressure, rusty water, frequent leaks, or unusual sounds indicate aging pipes. Galvanized steel and polybutylene systems particularly benefit from repiping.' },
   { q: 'What is residential repiping, and how long does it take?', a: 'It is the complete replacement of old water supply pipes with modern materials like PEX or copper, typically taking a few days to a week depending on home size.' },
-  { q: 'Is whole home repiping really necessary?', a: 'It becomes worthwhile when pipes leak frequently, show heavy corrosion, or use outdated materials — improving water quality and property value.' },
+  { q: 'Is whole home repiping really necessary?', a: 'It becomes worthwhile when pipes leak frequently, show heavy corrosion, or use outdated materials, and replacing them improves water quality and property value.' },
   { q: 'How much does it cost to repipe a house?', a: 'Pricing depends on home size, fixture count, and materials. Our specialists provide an upfront estimate during the inspection.' },
 ];
 
@@ -152,7 +152,7 @@ export default function WholeHouseRepipingPage() {
               Schedule Your Repiping Installation Today
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Plumbing work can feel disruptive — but it doesn’t have to be. Our team treats every home
+              Plumbing work can feel disruptive, but it doesn’t have to be. Our team treats every home
               like it’s our own. We arrive on time, communicate clearly, and always clean up before we
               leave.
             </p>
@@ -271,7 +271,7 @@ export default function WholeHouseRepipingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Whole-house repiping by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repipe homes across {site.serviceArea} —{' '}
+              We repipe homes across {site.serviceArea}:{' '}
               {locations.filter((l) => wholeHouseRepipingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and pipes in your area.
             </p>

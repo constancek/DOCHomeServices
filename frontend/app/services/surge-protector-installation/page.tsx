@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Whole-Home Surge Protector Installation',
-  description: `Whole-home surge protector installation across ${site.serviceArea} from ${site.name} — panel-level protection for appliances, HVAC, and electronics. Licensed electricians, financing available.`,
+  description: `Whole-home surge protector installation across ${site.serviceArea} from ${site.name}: panel-level protection for appliances, HVAC, and electronics. Licensed electricians, financing available.`,
   alternates: { canonical: '/services/surge-protector-installation' },
 });
 
@@ -46,7 +46,7 @@ const benefits = [
 
 const faqs = [
   { q: 'What is a whole-home surge protector?', a: 'It is a device installed at your electrical panel that diverts excess voltage safely into the ground before it reaches your circuits, appliances, and connected equipment.' },
-  { q: 'Will a whole-home surge protector cover all my electronics?', a: 'Not entirely, and we would rather say so than oversell it. A panel-level device is at its best against surges arriving on the service — utility switching and nearby lightning activity, the events that take out several appliances at once. It does less about a transient created downstream by a compressor or motor starting on the same branch circuit, and nothing at all about a surge coming in on a coax or ethernet line. Point-of-use protection on the sensitive equipment is a genuine second layer rather than an add-on.' },
+  { q: 'Will a whole-home surge protector cover all my electronics?', a: 'Not entirely, and we would rather say so than oversell it. A panel-level device is at its best against surges arriving on the service: utility switching and nearby lightning activity, the events that take out several appliances at once. It does less about a transient created downstream by a compressor or motor starting on the same branch circuit, and nothing at all about a surge coming in on a coax or ethernet line. Point-of-use protection on the sensitive equipment is a genuine second layer rather than an add-on.' },
   { q: 'Do I still need power strips with surge protection?', a: 'Whole-home protection handles the large surges at the source, while plug-in power strips add point-of-use protection for sensitive electronics. The two work well together.' },
   { q: 'Will surge protection increase the value of my home?', a: 'It can be an attractive feature for buyers and it protects valuable systems, but its main benefit is preventing the costly damage a surge can cause.' },
   { q: 'Can I install a surge protector myself?', a: 'No. A whole-home surge protector wires directly into your electrical panel and should be installed by a licensed electrician for safety and to meet code.' },
@@ -117,7 +117,7 @@ export default function SurgeProtectorPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Power surges can happen at any time. Lightning strikes, grid fluctuations, and large
             appliances cycling on and off can send excess voltage through your home’s electrical
-            system — and that sudden spike can damage electronics, HVAC systems, air conditioners, and
+            system, and that sudden spike can damage electronics, HVAC systems, air conditioners, and
             smart home devices in seconds.
           </p>
         </MainWithSidebar>
@@ -165,7 +165,7 @@ export default function SurgeProtectorPage() {
               Our Surge Protector Installation Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              A whole-house surge protector connects directly to your electrical panel — it is not a
+              A whole-house surge protector connects directly to your electrical panel. It is not a
               plug-in solution, and it must be installed correctly to protect your entire system:
             </p>
             <ul className="mt-4 space-y-2">
@@ -228,7 +228,7 @@ export default function SurgeProtectorPage() {
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Surge protection is especially important in homes with multiple electronics and sensitive
-            equipment — installing a whole-home surge protector helps prevent damage before it occurs.
+            equipment, and installing a whole-home surge protector helps prevent damage before it occurs.
           </p>
 
           {/* Defend */}
@@ -240,7 +240,7 @@ export default function SurgeProtectorPage() {
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Instead of relying only on outlet surge protectors, whole-home surge protection works at
-            the source — protecting everything connected to your system, from kitchen appliances to
+            the source, protecting everything connected to your system, from kitchen appliances to
             air conditioners. For dependable protection against lightning and everyday voltage
             fluctuations, professional surge protection is a smart investment.
           </p>
@@ -250,7 +250,7 @@ export default function SurgeProtectorPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             The cost depends on your electrical panel configuration and installation requirements.
             {' '}{site.name} offers financing for qualifying homeowners to make installation more
-            manageable. Do not wait until a surge causes costly damage — our team can review your
+            manageable. Do not wait until a surge causes costly damage. Our team can review your
             options and help you move forward with confidence.
           </p>
 
@@ -315,7 +315,7 @@ export default function SurgeProtectorPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Whole-home surge protection by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install whole-home surge protectors across {site.serviceArea} —{' '}
+              We install whole-home surge protectors across {site.serviceArea}:{' '}
               {locations.filter((l) => surgeProtectorCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and electrical systems in your area.
             </p>

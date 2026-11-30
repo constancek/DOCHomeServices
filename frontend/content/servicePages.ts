@@ -17,7 +17,7 @@ export type ServicePage = {
 
 export const servicePages: ServicePage[] = [
   // ── Plumbing ──
-  { slug: 'drains', title: 'Drain Services', category: 'Plumbing', parentSlug: 'plumbing', blurb: 'Drain services for every part of your home — clearing slow and clogged drains, camera inspection, and lasting repairs.', heroImage: '/services/drains-hero.webp' },
+  { slug: 'drains', title: 'Drain Services', category: 'Plumbing', parentSlug: 'plumbing', blurb: 'Drain services for every part of your home: clearing slow and clogged drains, camera inspection, and lasting repairs.', heroImage: '/services/drains-hero.webp' },
   { slug: 'drain-cleaning', title: 'Drain Cleaning', category: 'Plumbing', parentSlug: 'plumbing', blurb: 'Fast, thorough drain cleaning with camera inspection to find the real cause.', heroImage: '/services/drain-cleaning-hero.webp' },
   { slug: 'emergency-plumbing', title: 'Emergency Plumbing', category: 'Plumbing', parentSlug: 'plumbing', blurb: 'Burst pipes and major leaks handled fast, before water damage spreads.', heroImage: '/services/emergency-hero.webp' },
   { slug: 'faucet-repair-replacement', title: 'Faucet Repair & Replacement', category: 'Plumbing', parentSlug: 'plumbing', blurb: 'Stop the drip and upgrade tired fixtures with a clean, lasting install.', heroImage: '/services/faucet-hero.webp' },

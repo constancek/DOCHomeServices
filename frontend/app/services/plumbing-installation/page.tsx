@@ -13,12 +13,12 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Plumbing Installation',
-  description: `Professional plumbing installation across ${site.serviceArea} from ${site.name} — fixtures, water heaters, sump pumps, sewer lines, filtration, and softeners installed leak-free. Upfront pricing.`,
+  description: `Professional plumbing installation across ${site.serviceArea} from ${site.name}: fixtures, water heaters, sump pumps, sewer lines, filtration, and softeners installed leak-free. Upfront pricing.`,
   alternates: { canonical: '/services/plumbing-installation' },
 });
 
 const signs = [
-  { lead: 'Persistent leaks or drips', text: 'even small leaks cause damage over time — warped floors, ruined cabinets, and mold.' },
+  { lead: 'Persistent leaks or drips', text: 'even small leaks cause damage over time: warped floors, ruined cabinets, and mold.' },
   { lead: 'Rust or corrosion', text: 'discolored pipes or rusted fixtures mean your plumbing is deteriorating and may soon fail.' },
   { lead: 'Low water pressure', text: 'reduced flow often signals clogged pipes, corrosion, or outdated plumbing.' },
   { lead: 'Unusual noises', text: 'banging, clanging, or gurgling from your pipes points to issues that need a professional.' },
@@ -43,7 +43,7 @@ const faqs = [
   { q: 'What is the best way to maintain my plumbing fixtures?', a: 'Address small leaks early, keep an eye on water pressure, clean faucet aerators, flush your water heater about once a year, and have aging galvanized or cast-iron lines inspected.' },
   { q: 'Do you offer same-day plumbing installations?', a: 'In many cases, yes. We staff for demand and handle most fixture and water-heater installs the same day you call.' },
   { q: 'Are plumbing installations covered by warranty?', a: 'Fixtures and equipment carry their manufacturer warranties, and our workmanship is guaranteed. We will walk you through the coverage on your specific install before we begin.' },
-  { q: 'Can I replace just one plumbing fixture, or do I need a full installation?', a: 'Either works. We are happy to install a single fixture or handle a complete plumbing installation — whatever your home needs.' },
+  { q: 'Can I replace just one plumbing fixture, or do I need a full installation?', a: 'Either works. We are happy to install a single fixture or handle a complete plumbing installation, whatever your home needs.' },
 ];
 
 const serviceSchema = {
@@ -138,7 +138,7 @@ export default function PlumbingInstallationPage() {
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               {site.name} can check your home, find the problem areas, and recommend the best
-              solution — whether that is replacing one fixture or a complete installation — with
+              solution, whether that is replacing one fixture or a complete installation, with
               transparent estimates before any work begins.
             </p>
           </div>
@@ -251,7 +251,7 @@ export default function PlumbingInstallationPage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               From choosing the right fixture to the final leak check, we handle every detail. Call
-              now or request an estimate — we are happy to answer your questions.
+              now or request an estimate. We are happy to answer your questions.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">
@@ -272,7 +272,7 @@ export default function PlumbingInstallationPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Plumbing installation by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install fixtures and systems across {site.serviceArea} —{' '}
+              We install fixtures and systems across {site.serviceArea}:{' '}
               {locations.filter((l) => plumbingInstallationCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the upgrades that fit homes in your area.
             </p>

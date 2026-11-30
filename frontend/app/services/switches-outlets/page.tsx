@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Switches & Outlets',
-  description: `Switch and outlet installation across ${site.serviceArea} from ${site.name} — outlet replacement, GFCI and USB upgrades, and switch repair by licensed electricians.`,
+  description: `Switch and outlet installation across ${site.serviceArea} from ${site.name}: outlet replacement, GFCI and USB upgrades, and switch repair by licensed electricians.`,
   alternates: { canonical: '/services/switches-outlets' },
 });
 
@@ -37,7 +37,7 @@ const whatsInvolved = [
     title: 'Preparing for the Installation',
     paras: [
       'Before we replace anything, we check that the rest of the system can take it. That includes testing your electrical panel to confirm it can handle new installations and checking the wiring throughout your home. Proper preparation prevents hazards like shocks or short circuits.',
-      'We also flag upgrades that support long-term safety and efficiency — for example, improvements to indoor lighting systems and light switch wiring — so every part of your electrical system stays reliable.',
+      'We also flag upgrades that support long-term safety and efficiency (for example, improvements to indoor lighting systems and light switch wiring) so every part of your electrical system stays reliable.',
     ],
   },
   {
@@ -51,13 +51,13 @@ const whatsInvolved = [
     title: 'System Upgrades & Enhancements',
     paras: [
       'When needed, we recommend upgrades that improve your home’s electrical setup. An electrical panel replacement can provide the power capacity a modern home requires.',
-      'Home rewiring may also be suggested during an outlet replacement, especially for older properties. Outdated wiring struggles with today’s electronics and appliances and raises the risk of electrical fires — we update it to meet current safety standards.',
+      'Home rewiring may also be suggested during an outlet replacement, especially for older properties. Outdated wiring struggles with today’s electronics and appliances and raises the risk of electrical fires. We update it to meet current safety standards.',
     ],
   },
   {
     title: 'Testing & Final Touches',
     paras: [
-      'After the electrical work is complete, we thoroughly test each outlet to confirm it’s working as intended — checking for proper grounding, power flow, and stability under load. Testing guarantees your outlets are safe for daily use.',
+      'After the electrical work is complete, we thoroughly test each outlet to confirm it’s working as intended, checking for proper grounding, power flow, and stability under load. Testing guarantees your outlets are safe for daily use.',
       'Once everything is double-checked, we clean up the workspace and leave your home exactly as we found it, only better equipped to handle your electrical needs. Our satisfaction guarantee means the job is done right the first time.',
     ],
   },
@@ -67,7 +67,7 @@ const whatsInvolved = [
 
 const faqs = [
   { q: 'What is involved in a switch installation?', a: 'Switch installation includes evaluating home wiring, confirming code compliance, and connecting the switch to the appropriate circuit for reliable operation.' },
-  { q: 'What are the benefits of GFCI outlets?', a: 'A GFCI compares the current going out against the current coming back, and cuts power in a fraction of a second if even a few milliamps go missing — which is what happens when it starts travelling through a person instead. It does not sense water; water is simply the most common reason that leak occurs, which is why code requires them in kitchens, bathrooms, garages, basements, and outdoors.' },
+  { q: 'What are the benefits of GFCI outlets?', a: 'A GFCI compares the current going out against the current coming back, and cuts power in a fraction of a second if even a few milliamps go missing, which is what happens when it starts travelling through a person instead. It does not sense water; water is simply the most common reason that leak occurs, which is why code requires them in kitchens, bathrooms, garages, basements, and outdoors.' },
   { q: 'How can I tell if my light switches are faulty?', a: 'Signs include flickering lights, unusual sounds, or no response when toggled. We can diagnose and repair the issue.' },
   { q: 'How do I know if I need outlet installation services?', a: 'Consider installation if your home lacks sufficient outlets or you experience issues like tripped breakers and over-reliance on extension cords.' },
   { q: 'Why is outlet installation important?', a: 'Proper installation ensures safe, efficient power distribution while protecting your home and devices from electrical issues.' },
@@ -136,7 +136,7 @@ export default function SwitchesOutletsPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Outlets and switches are the parts of your electrical system you touch every day. They don’t
-            get much attention until they stop working — and even minor issues can cause big headaches or
+            get much attention until they stop working, and even minor issues can cause big headaches or
             pose safety risks.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -155,7 +155,7 @@ export default function SwitchesOutletsPage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Outlets and switches don’t get much attention until they stop working. Here are the issues
-              homeowners run into most — and how we help:
+              homeowners run into most, and how we help:
             </p>
             <ul className="mt-4 space-y-2">
               {problems.map((p) => (
@@ -185,7 +185,7 @@ export default function SwitchesOutletsPage() {
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/90">
               Switches may seem simple, but they play a big role in how your home functions. Whether you’re
-              upgrading old switches or installing new ones, our team focuses on precision and care —
+              upgrading old switches or installing new ones, our team focuses on precision and care,
               connecting each switch to the correct circuit for dependable, everyday operation.
             </p>
           </div>
@@ -286,7 +286,7 @@ export default function SwitchesOutletsPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Switches & outlets by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install and repair switches and outlets across {site.serviceArea} —{' '}
+              We install and repair switches and outlets across {site.serviceArea},{' '}
               {locations.filter((l) => switchesOutletsCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and wiring in your area.
             </p>

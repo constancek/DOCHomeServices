@@ -38,10 +38,10 @@ const commonSituations = [
 
 
 const faqs = [
-  { q: 'What is a plumbing emergency?', a: 'Any situation that threatens your home, health, or safety due to water or sewer issues — burst pipes, overflowing water heaters, sewer backups, and major leaks.' },
+  { q: 'What is a plumbing emergency?', a: 'Any situation that threatens your home, health, or safety due to water or sewer issues: burst pipes, overflowing water heaters, sewer backups, and major leaks.' },
   { q: `How soon can your emergency plumbers arrive in ${site.serviceArea}?`, a: 'We prioritize speed. Our emergency plumbers aim to arrive the same day, often within hours of your call, to address urgent issues quickly.' },
   { q: 'What should I do if a pipe bursts in my home?', a: 'Shut off the main water supply immediately to prevent flooding, avoid using affected fixtures, and call our team for emergency repair. Our licensed plumbers handle the rest.' },
-  { q: 'Can you fix clogged drains quickly?', a: 'Yes. We provide fast drain clearing and emergency service, getting your plumbing functional again without delay — and a camera inspection if clogs keep returning.' },
+  { q: 'Can you fix clogged drains quickly?', a: 'Yes. We provide fast drain clearing and emergency service, getting your plumbing functional again without delay, and a camera inspection if clogs keep returning.' },
   { q: 'What services do you offer for water heaters?', a: 'We provide repair, replacement, and installation for all types of water heaters, including tankless and traditional models, and can handle urgent water heater issues the same day.' },
   { q: 'Do you charge extra for evenings or weekends?', a: 'No. Our flat-rate pricing is the same any day of the week, with no overtime surcharges.' },
 ];
@@ -259,7 +259,7 @@ export default function EmergencyPlumbingPage() {
                 Whether you are facing a water leak, a blocked pipe, or a sewer-line issue, we deliver
                 professional solutions and focus on restoring your home as quickly as possible. A
                 serious plumbing problem is stressful, so we are here to take the weight off your
-                shoulders. Our people are what make the difference — we approach every emergency with
+                shoulders. Our people are what make the difference. We approach every emergency with
                 genuine care and a focus on your well-being.
               </p>
             </div>
@@ -271,7 +271,7 @@ export default function EmergencyPlumbingPage() {
                 prevents structural damage, electrical hazards, and mold growth. We respond
                 immediately, shut off the water supply to stop the damage, and make the repair
                 efficiently. We inspect the affected area, repair or replace the damaged piping, and
-                confirm your system is fully operational before we leave — plus tips to help you
+                confirm your system is fully operational before we leave, plus tips to help you
                 prevent future bursts.
               </p>
             </div>
@@ -282,7 +282,7 @@ export default function EmergencyPlumbingPage() {
                 Plumbing disasters do not wait for business hours, which is why we are available
                 7 days a week. As the plumber across {site.serviceArea} who picks up on Sundays too, we
                 respond promptly to minimize damage and restore comfort to your home. We arrive with
-                the tools, expertise, and dedication to fix the issue quickly — and the trust of
+                the tools, expertise, and dedication to fix the issue quickly, and the trust of
                 homeowners across the area backs up our work.
               </p>
             </div>
@@ -361,7 +361,7 @@ export default function EmergencyPlumbingPage() {
               <div>
                 <h2 className="section-title text-brand-700">Emergency plumbing by neighborhood</h2>
                 <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-                  We respond across {site.serviceArea} —{' '}
+                  We respond across {site.serviceArea}:{' '}
                   {locations.filter((l) => emergencyPlumbingCopy[l.slug]).length}{' '}
                   neighborhoods and counting. For local detail on response times and the plumbing issues
                   common to older homes in your area, find yours below.

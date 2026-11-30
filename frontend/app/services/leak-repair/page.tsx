@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Leak Repair',
-  description: `Professional leak repair across ${site.serviceArea} from ${site.name} — pipe, slab, toilet, kitchen, and bathroom leaks fixed at the source. Upfront pricing, same-day and emergency service.`,
+  description: `Professional leak repair across ${site.serviceArea} from ${site.name}: pipe, slab, toilet, kitchen, and bathroom leaks fixed at the source. Upfront pricing, same-day and emergency service.`,
   alternates: { canonical: '/services/leak-repair' },
 });
 
@@ -27,10 +27,10 @@ const signs = [
 ];
 
 const process = [
-  { title: 'Initial Assessment', text: 'Every repair begins with a thorough assessment. We check your plumbing for visible signs of leaks and review your home for hidden problems — including spots that are easy to overlook, like crawl spaces, basement walls, and behind appliances.' },
-  { title: 'Leak Detection', text: 'Using state-of-the-art equipment, we detect leaks in walls, ceilings, basements, and even under slabs. Accurate detection prevents unnecessary damage and points to the right fix — without intrusive demolition, which saves time and cost.' },
+  { title: 'Initial Assessment', text: 'Every repair begins with a thorough assessment. We check your plumbing for visible signs of leaks and review your home for hidden problems, including spots that are easy to overlook, like crawl spaces, basement walls, and behind appliances.' },
+  { title: 'Leak Detection', text: 'Using state-of-the-art equipment, we detect leaks in walls, ceilings, basements, and even under slabs. Accurate detection prevents unnecessary damage and points to the right fix without intrusive demolition, which saves time and cost.' },
   { title: 'Repair Plan', text: 'Once the leak is located, we create a detailed repair plan and explain the process, timeline, and cost so you can make an informed decision. Each plan is tailored to the situation in your home for lasting results.' },
-  { title: 'Execution', text: 'Our licensed plumbers carry out the repair efficiently and carefully — whether it is a water pipe leak, a toilet leak, or a slab leak — with quality workmanship so your plumbing keeps working long after we leave.' },
+  { title: 'Execution', text: 'Our licensed plumbers carry out the repair efficiently and carefully, whether it is a water pipe leak, a toilet leak, or a slab leak, with quality workmanship so your plumbing keeps working long after we leave.' },
   { title: 'Follow-Up', text: 'After the repair, we inspect our work and confirm the leak is fully resolved. We also share tips to help prevent future leaks, and we are available for questions even after the job is done.' },
 ];
 
@@ -45,7 +45,7 @@ const kinds = [
 
 
 const faqs = [
-  { q: 'What should I do if I suspect a water leak in my home?', a: 'If the leak is active, shut off the main water supply and avoid using the affected fixtures, then call us. The sooner we locate the source, the less damage it can do — and the smaller the repair tends to be.' },
+  { q: 'What should I do if I suspect a water leak in my home?', a: 'If the leak is active, shut off the main water supply and avoid using the affected fixtures, then call us. The sooner we locate the source, the less damage it can do, and the smaller the repair tends to be.' },
   { q: 'What does a pipe leak repair involve?', a: 'We locate the leak, then repair or replace the damaged section of pipe or the failed joint, pressure-test the line, and confirm everything is sealed and flowing properly before we finish.' },
   { q: 'How do I prevent future leaks in my home?', a: 'Keep an eye on your water pressure, insulate exposed pipes before winter, address small drips early, and have aging galvanized or cast-iron lines inspected. We are happy to point out anything worth watching while we are there.' },
   { q: 'How can I tell if a leak is coming from inside my walls or from the roof?', a: 'Roof leaks usually appear after rain and show up high on ceilings or upper walls, while plumbing leaks persist regardless of the weather and often track back to a fixture or supply line. Our moisture and acoustic tools confirm the source quickly.' },
@@ -125,7 +125,7 @@ export default function LeakRepairPage() {
             Professional Leak Repair
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A leak rarely fixes itself — it spreads, rots framing, and runs up your water bill until
+            A leak rarely fixes itself. It spreads, rots framing, and runs up your water bill until
             it is repaired. {site.name} fixes leaks at the source for homeowners across{' '}
             {site.serviceArea}, from a small pipe drip to a slab leak under the foundation. We locate
             the real problem, repair it correctly the first time, and confirm it is gone before we
@@ -137,7 +137,7 @@ export default function LeakRepairPage() {
           </h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Even small leaks can turn into big problems if left unchecked. Water escaping from pipes
-            or fixtures can damage your walls, flooring, and foundation — sometimes costing thousands
+            or fixtures can damage your walls, flooring, and foundation, sometimes costing thousands
             to repair. Prompt leak repair prevents that damage and helps protect the safety and value of
             your home. Catching a leak early also saves money on your water bill and heads off mold
             growth that can affect your family&rsquo;s health.
@@ -319,7 +319,7 @@ export default function LeakRepairPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Leak repair by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We find and fix leaks across {site.serviceArea} —{' '}
+              We find and fix leaks across {site.serviceArea}:{' '}
               {locations.filter((l) => leakRepairCopy[l.slug]).length} neighborhoods and counting. For local
               detail on the leaks common to homes in your area, find yours below.
             </p>

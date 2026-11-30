@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Patio Lighting Installation',
-  description: `Patio lighting installation across ${site.serviceArea} from ${site.name} — custom, outdoor-rated lighting for decks and patios installed by licensed electricians for safety and atmosphere.`,
+  description: `Patio lighting installation across ${site.serviceArea} from ${site.name}: custom, outdoor-rated lighting for decks and patios installed by licensed electricians for safety and atmosphere.`,
   alternates: { canonical: '/services/patio-lighting' },
 });
 
@@ -47,9 +47,9 @@ const options = [
 const faqs = [
   { q: 'How long does the patio lighting installation take?', a: 'Most patio lighting installations are completed in a single day, depending on the size of the space and the number of fixtures.' },
   { q: 'Is the installation process disruptive?', a: 'Mostly not, and where it will be we say so first. Running a new circuit out to the patio is the part that can mean lifting a little sod or getting into a soffit, and on a covered patio we may need ceiling access. Hanging fixtures on an existing outdoor circuit is a quiet afternoon by comparison.' },
-  { q: 'Why should I hire a patio lighting professional?', a: 'Honestly, for plug-in string lights on an existing outdoor receptacle you do not need one — hang them properly, use the receptacle’s GFCI, and enjoy the evening. Call us when there is no outdoor receptacle to use, when you want fixtures wired in and switched from inside, or when what is out there now is an indoor-rated fixture that has been weathering for years. Anything exposed to rain needs a wet-location rating, not just an outdoor look.' },
+  { q: 'Why should I hire a patio lighting professional?', a: 'Honestly, for plug-in string lights on an existing outdoor receptacle you do not need one. Hang them properly, use the receptacle’s GFCI, and enjoy the evening. Call us when there is no outdoor receptacle to use, when you want fixtures wired in and switched from inside, or when what is out there now is an indoor-rated fixture that has been weathering for years. Anything exposed to rain needs a wet-location rating, not just an outdoor look.' },
   { q: 'Do you install hanging patio lights?', a: 'Yes. We install string lights, hanging fixtures, and other decorative patio lighting designed for outdoor use.' },
-  { q: 'How do you ensure the lighting system connects to electrical power safely?', a: 'Everything outdoors runs on GFCI protection, which is what cuts power if moisture starts a leakage path. Fixtures are rated for where they actually sit — wet-location for anything exposed to rain, damp-location under a solid roof — and connections are made in weatherproof boxes rather than taped. String lights get proper strain relief so the weight hangs on a cable, not on the wiring.' },
+  { q: 'How do you ensure the lighting system connects to electrical power safely?', a: 'Everything outdoors runs on GFCI protection, which is what cuts power if moisture starts a leakage path. Fixtures are rated for where they actually sit (wet-location for anything exposed to rain, damp-location under a solid roof), and connections are made in weatherproof boxes rather than taped. String lights get proper strain relief so the weight hangs on a cable, not on the wiring.' },
 ];
 
 const serviceSchema = {
@@ -314,7 +314,7 @@ export default function PatioLightingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Patio lighting by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We design and install patio and deck lighting across {site.serviceArea} —{' '}
+              We design and install patio and deck lighting across {site.serviceArea}:{' '}
               {locations.filter((l) => patioLightingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the decks and patios in your area.
             </p>

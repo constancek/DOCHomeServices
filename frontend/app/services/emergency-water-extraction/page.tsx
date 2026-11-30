@@ -13,7 +13,7 @@ import { emergencyWaterExtractionCopy } from '@/content/location-copy/emergency-
 
 export const metadata: Metadata = withSocial({
   title: 'Emergency Water Extraction',
-  description: `Emergency water extraction across ${site.serviceArea} from ${site.name} — truck-mounted pumps and extractors on site the same day to pull standing water out fast. Upfront pricing, no overtime fees.`,
+  description: `Emergency water extraction across ${site.serviceArea} from ${site.name}: truck-mounted pumps and extractors on site the same day to pull standing water out fast. Upfront pricing, no overtime fees.`,
   alternates: { canonical: '/services/emergency-water-extraction' },
   openGraph: {
     title: 'Emergency Water Extraction',
@@ -42,11 +42,11 @@ const process = [
 const faqs = [
   {
     q: 'How quickly can you get here?',
-    a: 'Same day for most of the area, and we treat active flooding as an emergency rather than a booking. Call and tell us how much water there is and whether it is still coming in — that changes how we dispatch.',
+    a: 'Same day for most of the area, and we treat active flooding as an emergency rather than a booking. Call and tell us how much water there is and whether it is still coming in. That changes how we dispatch.',
   },
   {
     q: 'What should I do before you arrive?',
-    a: 'Shut the water off at the main if you can safely reach it. Kill power to the affected level at the panel — never stand in water to reach a breaker. Lift what you can off the floor, especially anything with fabric or paper. Do not run a household vacuum on standing water.',
+    a: 'Shut the water off at the main if you can safely reach it. Kill power to the affected level at the panel. Never stand in water to reach a breaker. Lift what you can off the floor, especially anything with fabric or paper. Do not run a household vacuum on standing water.',
   },
   {
     q: 'Can I extract the water myself with a shop vac?',
@@ -54,11 +54,11 @@ const faqs = [
   },
   {
     q: 'How long does extraction take?',
-    a: 'The extraction itself is usually a few hours, depending on volume and access. That is only the first step — drying the structure afterward typically runs three to five days with equipment in place. Extraction is what stops the damage getting worse; drying is what makes the space usable again.',
+    a: 'The extraction itself is usually a few hours, depending on volume and access. That is only the first step. Drying the structure afterward typically runs three to five days with equipment in place. Extraction is what stops the damage getting worse; drying is what makes the space usable again.',
   },
   {
     q: 'Is the water contaminated?',
-    a: 'Depends on the source. A supply line break is clean water. An appliance line carries detergent and food waste. Anything that backed up from a sewer, or came in from outside during a storm, is contaminated — that changes the protective equipment we use and means more porous material has to be removed rather than dried.',
+    a: 'Depends on the source. A supply line break is clean water. An appliance line carries detergent and food waste. Anything that backed up from a sewer, or came in from outside during a storm, is contaminated. That changes the protective equipment we use and means more porous material has to be removed rather than dried.',
   },
 ];
 
@@ -216,7 +216,7 @@ export default function EmergencyWaterExtractionPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             A spill on tile or sealed vinyl, caught within the hour, is a mop and a fan. A shop vac
             handles more than people expect on hard flooring. If the water never left the room, never
-            reached carpet or drywall, and is already up, you are done — calling us would be paying
+            reached carpet or drywall, and is already up, you are done. Calling us would be paying
             for equipment you do not need.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
@@ -287,7 +287,7 @@ export default function EmergencyWaterExtractionPage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               Water off, power off, then call. We bring the pumps, stop the source, and start drying
-              the same visit — and we will tell you if what you have is a shop vac job instead.
+              the same visit, and we will tell you if what you have is a shop vac job instead.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">
@@ -308,7 +308,7 @@ export default function EmergencyWaterExtractionPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Emergency water extraction by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We pull standing water out fast across {site.serviceArea} —{' '}
+              We pull standing water out fast across {site.serviceArea},{' '}
               {locations.filter((l) => emergencyWaterExtractionCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on your area.
             </p>

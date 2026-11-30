@@ -13,7 +13,7 @@ import { structuralDryingCopy } from '@/content/location-copy/structural-drying'
 
 export const metadata: Metadata = withSocial({
   title: 'Structural Drying',
-  description: `Structural drying across ${site.serviceArea} from ${site.name} — air movers, dehumidifiers, and daily moisture readings until framing, subfloor, and drywall are genuinely dry. Upfront pricing.`,
+  description: `Structural drying across ${site.serviceArea} from ${site.name}: air movers, dehumidifiers, and daily moisture readings until framing, subfloor, and drywall are genuinely dry. Upfront pricing.`,
   alternates: { canonical: '/services/structural-drying' },
   openGraph: {
     title: 'Structural Drying',
@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: 'Why can I not just run my own fans?',
-    a: 'Household fans move air across a surface, which dries the surface and leaves the water inside the material. Restoration air movers are shaped to lift moisture out of the material itself, and they only work paired with dehumidifiers — otherwise you are moving water from the floor into the air and back into the walls. Fans alone are why a room can feel dry and still smell two months later.',
+    a: 'Household fans move air across a surface, which dries the surface and leaves the water inside the material. Restoration air movers are shaped to lift moisture out of the material itself, and they only work paired with dehumidifiers. Otherwise you are moving water from the floor into the air and back into the walls. Fans alone are why a room can feel dry and still smell two months later.',
   },
   {
     q: 'Does the equipment have to run overnight?',
@@ -147,7 +147,7 @@ export default function StructuralDryingPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A floor can feel dry underfoot while the subfloor beneath it is still holding water. That
             gap between how a room feels and what the material is actually carrying is where most
-            water damage problems are created — the smell nobody can locate, the floor that cups
+            water damage problems are created: the smell nobody can locate, the floor that cups
             three months later, the mold behind a wall that looked fine.
           </p>
         </MainWithSidebar>
@@ -227,8 +227,8 @@ export default function StructuralDryingPage() {
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             A damp patch that has been there for years, in a basement that has always been humid, is
-            also not a drying job. That is an ongoing moisture source — groundwater, a failed
-            gutter, poor grading — and running equipment on it just runs your meter. Find the source
+            also not a drying job. That is an ongoing moisture source (groundwater, a failed
+            gutter, poor grading), and running equipment on it just runs your meter. Find the source
             first, and if it is not plumbing we will tell you.
           </p>
 
@@ -316,7 +316,7 @@ export default function StructuralDryingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Structural drying by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We dry framing, subfloor, and drywall to measured readings across {site.serviceArea} —{' '}
+              We dry framing, subfloor, and drywall to measured readings across {site.serviceArea}:{' '}
               {locations.filter((l) => structuralDryingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on your area.
             </p>

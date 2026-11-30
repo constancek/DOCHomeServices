@@ -43,7 +43,7 @@ const damageWeRepair = [
 const faqs = [
   {
     q: 'The power is out. How do I know if it is Duke Energy’s problem or mine?',
-    a: 'Look at your neighbours. If their lights are out too, it is a utility outage, Duke already knows, and you wait. If your house is the only dark one on a lit street, the fault is almost certainly on equipment you own — the mast, the weatherhead, the entrance cable, the meter box, or the panel. That is the case we fix.',
+    a: 'Look at your neighbours. If their lights are out too, it is a utility outage, Duke already knows, and you wait. If your house is the only dark one on a lit street, the fault is almost certainly on equipment you own: the mast, the weatherhead, the entrance cable, the meter box, or the panel. That is the case we fix.',
   },
   {
     q: 'Duke restored my street but my house is still dark. Why?',
@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     q: 'Do I need a permit for a storm repair?',
-    a: 'For mast, meter base, or entrance cable work, yes, and it needs an inspection before reconnect. We pull it. Emergency work can usually begin before the paperwork is filed — most local authorities allow the permit to follow on the next business day — but it still has to be filed and inspected. A repair that skips it altogether is one Duke will not energise.',
+    a: 'For mast, meter base, or entrance cable work, yes, and it needs an inspection before reconnect. We pull it. Emergency work can usually begin before the paperwork is filed (most local authorities allow the permit to follow on the next business day), but it still has to be filed and inspected. A repair that skips it altogether is one Duke will not energise.',
   },
   {
     q: 'Everything looks fine outside but half my house has no power. What is that?',
@@ -89,7 +89,7 @@ const faqs = [
 const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'Electrician',
-  name: `${site.name} — Storm Electricity Outage Repair`,
+  name: `${site.name}: Storm Electricity Outage Repair`,
   telephone: site.primaryPhone.number,
   url: `${site.url}/services/storm-electricity-outage/`,
   areaServed: { '@type': 'Place', name: site.serviceArea },
@@ -105,7 +105,7 @@ const serviceSchema = {
   '@type': 'Service',
   serviceType: 'Storm Electricity Outage Repair',
   description:
-    'Emergency repair of storm-damaged, homeowner-owned electrical service equipment — service mast, weatherhead, riser, entrance cable, meter base, and panel — including permitting and inspection so Duke Energy can reconnect.',
+    'Emergency repair of storm-damaged, homeowner-owned electrical service equipment (service mast, weatherhead, riser, entrance cable, meter base, and panel), including permitting and inspection so Duke Energy can reconnect.',
   provider: { '@type': 'Organization', name: site.name, telephone: site.primaryPhone.number },
   areaServed: site.serviceArea,
 };
@@ -388,7 +388,7 @@ export default function StormElectricityOutagePage() {
             <h2 className="section-title text-brand-700">Storm outage repair by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
               Storm damage is local. Tree cover, terrain, and how old the service entrances are decide
-              which streets stay dark once Duke has restored the line — all {locations.length}{' '}
+              which streets stay dark once Duke has restored the line. All {locations.length}{' '}
               neighborhoods we cover are below, each with the detail that matters where you live.
             </p>
             <NeighborhoodLinks

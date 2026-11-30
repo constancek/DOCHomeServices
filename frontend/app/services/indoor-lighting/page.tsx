@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Indoor Lighting Installation',
-  description: `Indoor lighting installation across ${site.serviceArea} from ${site.name} — recessed, LED, basement, and garage lighting installed by licensed electricians for comfort and efficiency.`,
+  description: `Indoor lighting installation across ${site.serviceArea} from ${site.name}: recessed, LED, basement, and garage lighting installed by licensed electricians for comfort and efficiency.`,
   alternates: { canonical: '/services/indoor-lighting' },
 });
 
@@ -370,7 +370,7 @@ export default function IndoorLightingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Indoor lighting by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install indoor lighting across {site.serviceArea} —{' '}
+              We install indoor lighting across {site.serviceArea}:{' '}
               {locations.filter((l) => indoorLightingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and rooms in your area.
             </p>

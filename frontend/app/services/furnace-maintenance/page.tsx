@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Furnace Maintenance',
-  description: `Furnace tune-ups and maintenance across ${site.serviceArea} from ${site.name} — safety checks, cleaning, and filter service for gas and electric furnaces. Upfront pricing.`,
+  description: `Furnace tune-ups and maintenance across ${site.serviceArea} from ${site.name}: safety checks, cleaning, and filter service for gas and electric furnaces. Upfront pricing.`,
   alternates: { canonical: '/services/furnace-maintenance' },
 });
 
@@ -62,11 +62,11 @@ const problems = [
 
 const faqs = [
   { q: 'What does furnace maintenance include?', a: 'A full tune-up covers a filter check and replacement, blower and fan inspection, thermostat and controls testing, an electrical and safety-control check, and an inspection of the combustion chamber, burners, and heat exchanger.' },
-  { q: 'How often should I schedule furnace maintenance?', a: 'Once a year — ideally in the fall, before heating season — keeps your system efficient and catches problems before the cold sets in.' },
+  { q: 'How often should I schedule furnace maintenance?', a: 'Once a year, ideally in the fall before heating season, keeps your system efficient and catches problems before the cold sets in.' },
   { q: 'What is the cost of furnace maintenance service?', a: 'Maintenance is modest and far cheaper than an emergency repair or early replacement. We provide upfront, flat-rate pricing and affordable plans to keep your system running reliably year after year.' },
-  { q: 'What is the difference between furnace maintenance and repair?', a: 'Maintenance is preventive — it keeps the furnace running efficiently and catches small issues early. Repair fixes something that has already failed. Regular maintenance is what reduces how often you need repairs.' },
+  { q: 'What is the difference between furnace maintenance and repair?', a: 'Maintenance is preventive: it keeps the furnace running efficiently and catches small issues early. Repair fixes something that has already failed. Regular maintenance is what reduces how often you need repairs.' },
   { q: 'How long does a furnace tune-up take?', a: 'A standard tune-up usually takes about an hour, depending on the system and what we find during the inspection.' },
-  { q: 'How often should I change a furnace filter?', a: 'Every 1–3 months for a standard 1-inch filter — more often with pets or heavy use. Thicker media filters can last several months.' },
+  { q: 'How often should I change a furnace filter?', a: 'Every 1–3 months for a standard 1-inch filter, more often with pets or heavy use. Thicker media filters can last several months.' },
 ];
 
 const serviceSchema = {
@@ -138,7 +138,7 @@ export default function FurnaceMaintenancePage() {
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             With years of experience, our certified technicians keep your gas or electric furnace
-            running safely and efficiently — helping you avoid costly surprises.
+            running safely and efficiently, helping you avoid costly surprises.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">Benefits of Yearly Furnace Maintenance</h2>
@@ -293,7 +293,7 @@ export default function FurnaceMaintenancePage() {
               <p className="mt-2 text-[17px] leading-relaxed text-ink/75">
                 Gas furnaces are common across the area but need expert attention to stay safe and
                 efficient. We inspect gas lines, burners, and the heat exchanger to keep your unit
-                running smoothly — reducing risks like carbon monoxide leaks and maintaining reliable
+                running smoothly, reducing risks like carbon monoxide leaks and maintaining reliable
                 comfort all winter.
               </p>
             </div>
@@ -378,7 +378,7 @@ export default function FurnaceMaintenancePage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Furnace maintenance by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We tune up and service furnaces across {site.serviceArea} —{' '}
+              We tune up and service furnaces across {site.serviceArea},{' '}
               {locations.filter((l) => furnaceMaintenanceCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on keeping your heating safe and efficient.
             </p>

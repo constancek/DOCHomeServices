@@ -64,7 +64,7 @@ export const videoTestimonials: VideoTestimonial[] = [
     location: 'Boone County, KY',
     rating: 5,
     quote:
-      'We live in a 1976 Rambler-style home, and after a flood, we decided it was time to make some improvements. From the very beginning, Cincy Degree of Comfort impressed us with their knowledge and professionalism. They truly know what they’re talking about, and you can tell this isn’t just a job to them — they genuinely care about the people they serve. They treated our home as if it were their own, never pressured us into unnecessary work, and focused on providing honest service to honest people who simply want the job done right. You really can’t go wrong with them.',
+      'We live in a 1976 Rambler-style home, and after a flood, we decided it was time to make some improvements. From the very beginning, Cincy Degree of Comfort impressed us with their knowledge and professionalism. They truly know what they’re talking about, and you can tell this isn’t just a job to them. They genuinely care about the people they serve. They treated our home as if it were their own, never pressured us into unnecessary work, and focused on providing honest service to honest people who simply want the job done right. You really can’t go wrong with them.',
     video: '/videos/testimonial-5.mp4',
     poster: '/videos/testimonial-5-poster.webp',
     avatar: '/videos/testimonial-5-avatar.webp',

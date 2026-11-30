@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Mini-Split Repair',
-  description: `Ductless mini-split repair across ${site.serviceArea} from ${site.name} — weak cooling, leaks, ice, and error codes fixed on all major brands. Emergency service every day, upfront pricing.`,
+  description: `Ductless mini-split repair across ${site.serviceArea} from ${site.name}: weak cooling, leaks, ice, and error codes fixed on all major brands. Emergency service every day, upfront pricing.`,
   alternates: { canonical: '/services/mini-split-repair' },
 });
 
@@ -54,9 +54,9 @@ const prevent = [
 const faqs = [
   { q: 'Why is my mini-split not cooling?', a: 'The usual causes are low refrigerant, a dirty filter choking airflow, a frozen coil, or a faulty sensor or control board. We diagnose the exact cause and fix it rather than guessing.' },
   { q: 'Why is my mini-split leaking water?', a: 'A leak from the indoor head is most often a clogged condensate drain or a frozen coil that is thawing. We clear the drain, address the underlying cause, and confirm it drains properly.' },
-  { q: 'Can you repair any brand of mini-split?', a: 'Yes — we service single- and multi-zone ductless systems from all major brands.' },
+  { q: 'Can you repair any brand of mini-split?', a: 'Yes. We service single- and multi-zone ductless systems from all major brands.' },
   { q: 'Do mini-splits need regular maintenance?', a: 'They do. Cleaning the filters regularly and having the system checked once a year keeps it efficient and prevents many of the repairs we get called for.' },
-  { q: 'Should I repair or replace my mini-split?', a: 'If the system is relatively new and the issue is isolated, a repair makes sense. If it is aging or failing repeatedly, a new system is often the better value — see our mini-split installation page, and we will advise honestly.' },
+  { q: 'Should I repair or replace my mini-split?', a: 'If the system is relatively new and the issue is isolated, a repair makes sense. If it is aging or failing repeatedly, a new system is often the better value. See our mini-split installation page, and we will advise honestly.' },
 ];
 
 const serviceSchema = {
@@ -133,7 +133,7 @@ export default function MiniSplitRepairPage() {
             Ductless Mini-Split Repair
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Ductless mini-splits provide reliable, energy-efficient cooling and heating — but when
+            Ductless mini-splits provide reliable, energy-efficient cooling and heating, but when
             something goes wrong, comfort can change quickly. Rooms may feel uneven, airflow may
             weaken, or the system may stop responding altogether.
           </p>
@@ -162,7 +162,7 @@ export default function MiniSplitRepairPage() {
               Signs Your Mini-Split Needs Repair
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Mini-split issues often start small — subtle performance changes can signal a larger
+              Mini-split issues often start small. Subtle performance changes can signal a larger
               problem if left unaddressed. Common signs your ductless system may need repair include:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
@@ -260,7 +260,7 @@ export default function MiniSplitRepairPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Mini-split problems do not always happen during business hours, and a loss of cooling or
             heating can quickly affect comfort and safety inside the home. {site.name} offers 7 days a week
-            emergency mini-split repair for urgent situations — focused on restoring comfort as quickly
+            emergency mini-split repair for urgent situations, focused on restoring comfort as quickly
             as possible while helping prevent further damage to the system.
           </p>
           <div className="mt-6 flex flex-col items-center gap-4 rounded-2xl bg-blue-section p-6 text-center sm:flex-row sm:justify-between sm:text-left">
@@ -297,7 +297,7 @@ export default function MiniSplitRepairPage() {
             system to work harder to maintain comfort.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Professional repair corrects these issues so the system operates as designed — reducing
+            Professional repair corrects these issues so the system operates as designed, reducing
             component strain, improving efficiency, and supporting more stable energy use. Addressing
             repairs early also helps prevent unnecessary energy waste and rising utility costs.
           </p>
@@ -381,7 +381,7 @@ export default function MiniSplitRepairPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Mini-split repair by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repair ductless mini-splits across {site.serviceArea} —{' '}
+              We repair ductless mini-splits across {site.serviceArea}:{' '}
               {locations.filter((l) => miniSplitRepairCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and spaces in your area.
             </p>

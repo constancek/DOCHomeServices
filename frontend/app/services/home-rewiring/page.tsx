@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Home Rewiring',
-  description: `Professional home rewiring across ${site.serviceArea} from ${site.name} — partial and whole-home electrical rewiring by licensed electricians, code-compliant and built for modern demand.`,
+  description: `Professional home rewiring across ${site.serviceArea} from ${site.name}: partial and whole-home electrical rewiring by licensed electricians, code-compliant and built for modern demand.`,
   alternates: { canonical: '/services/home-rewiring' },
 });
 
@@ -392,7 +392,7 @@ export default function HomeRewiringPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Home rewiring by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We rewire homes across {site.serviceArea} —{' '}
+              We rewire homes across {site.serviceArea}:{' '}
               {locations.filter((l) => homeRewiringCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and wiring in your area.
             </p>

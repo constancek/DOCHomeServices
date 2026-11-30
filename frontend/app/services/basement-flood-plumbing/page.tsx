@@ -13,7 +13,7 @@ import { basementFloodPlumbingCopy } from '@/content/location-copy/basement-floo
 
 export const metadata: Metadata = withSocial({
   title: 'Basement Flood Plumbing',
-  description: `Basement flood plumbing across ${site.serviceArea} from ${site.name} — finding which failure let the water in and fixing it so it does not happen again. Same-day service, upfront pricing.`,
+  description: `Basement flood plumbing across ${site.serviceArea} from ${site.name}: finding which failure let the water in and fixing it so it does not happen again. Same-day service, upfront pricing.`,
   alternates: { canonical: '/services/basement-flood-plumbing' },
   openGraph: {
     title: 'Basement Flood Plumbing',
@@ -32,7 +32,7 @@ const sources = [
 
 const work = [
   { lead: 'Find the actual source', text: 'water on a basement floor tells you almost nothing about where it came from. We trace it before we quote anything.' },
-  { lead: 'Repair what failed', text: 'the burst line, the seized valve, the dead pump, the blocked main — whichever one it turns out to be.' },
+  { lead: 'Repair what failed', text: 'the burst line, the seized valve, the dead pump, the blocked main, whichever one it turns out to be.' },
   { lead: 'Test the drainage', text: 'floor drains and the main line get checked under real flow, not a bucket of water.' },
   { lead: 'Protect against the next one', text: 'a backup pump, a check valve, or a new discharge route, depending on what let you down this time.' },
   { lead: 'Hand off cleanly', text: 'we tell you plainly whether the structure needs drying, and what it will take, rather than leaving you to find out later.' },
@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: 'Is it safe to go into a flooded basement?',
-    a: 'Not until the power to that level is off. Water and live circuits together are the real danger in a flooded basement, well ahead of the water damage itself. If the panel is in the basement and you would have to stand in water to reach it, do not — call an electrician or the utility.',
+    a: 'Not until the power to that level is off. Water and live circuits together are the real danger in a flooded basement, well ahead of the water damage itself. If the panel is in the basement and you would have to stand in water to reach it, do not. Call an electrician or the utility.',
   },
   {
     q: 'My sump pump ran the whole storm and the basement still flooded. Why?',
@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: 'How do I stop this happening again?',
-    a: 'It depends what failed. If it was the pump, a battery backup covers the power-loss case that catches most people. If it was the main line, clearing and lining it is the fix. If it was groundwater volume, the answer may be drainage work outside rather than plumbing inside — and we will tell you if that is what you actually need.',
+    a: 'It depends what failed. If it was the pump, a battery backup covers the power-loss case that catches most people. If it was the main line, clearing and lining it is the fix. If it was groundwater volume, the answer may be drainage work outside rather than plumbing inside, and we will tell you if that is what you actually need.',
   },
 ];
 
@@ -300,7 +300,7 @@ export default function BasementFloodPlumbingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Basement flood plumbing by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We trace and repair the plumbing behind flooded basements across {site.serviceArea} —{' '}
+              We trace and repair the plumbing behind flooded basements across {site.serviceArea},{' '}
               {locations.filter((l) => basementFloodPlumbingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on your area.
             </p>

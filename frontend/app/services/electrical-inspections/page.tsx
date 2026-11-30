@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Electrical Inspections',
-  description: `Professional electrical inspections across ${site.serviceArea} from ${site.name} — panel, wiring, grounding, and safety-device checks with a detailed report. Licensed electricians.`,
+  description: `Professional electrical inspections across ${site.serviceArea} from ${site.name}: panel, wiring, grounding, and safety-device checks with a detailed report. Licensed electricians.`,
   alternates: { canonical: '/services/electrical-inspections' },
 });
 
@@ -79,7 +79,7 @@ const whenToSchedule = [
 
 
 const faqs = [
-  { q: 'What is an electrical safety inspection?', a: 'It is a thorough check of your electrical system — panel, wiring, outlets, grounding, and protective devices — to find hazards and confirm code compliance. You receive a written report on the system’s condition.' },
+  { q: 'What is an electrical safety inspection?', a: 'It is a thorough check of your electrical system (panel, wiring, outlets, grounding, and protective devices) to find hazards and confirm code compliance. You receive a written report on the system’s condition.' },
   { q: 'How often should I have a home electrical inspection?', a: 'Every few years is reasonable for most homes, and it is smart to inspect before buying or selling, after major renovations, after a severe storm, or if your home is more than 25 years old.' },
   { q: 'What does a certified inspection include?', a: 'A panel inspection, wiring and circuit review, outlet and switch testing, GFCI/AFCI verification, and a code-and-permit review of any recent work.' },
   { q: 'What are the signs my home needs an inspection?', a: 'Flickering or dimming lights, frequent breaker trips, burning smells near outlets, warm or discolored wall plates, or a buzzing panel are all good reasons to schedule one.' },
@@ -149,7 +149,7 @@ export default function ElectricalInspectionsPage() {
             Professional Electrical Inspections
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Your home’s electrical system powers everything you use each day — lights, appliances,
+            Your home’s electrical system powers everything you use each day. Lights, appliances,
             HVAC, and smart devices all depend on safe wiring and a working panel.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -176,7 +176,7 @@ export default function ElectricalInspectionsPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Electrical problems are not always visible. A professional inspection looks beyond surface
             issues, checking internal components and protective devices homeowners cannot easily
-            access — and fixing small issues early often prevents larger repairs and extends the life
+            access, and fixing small issues early often prevents larger repairs and extends the life
             of your system.
           </p>
         </MainWithSidebar>
@@ -196,7 +196,7 @@ export default function ElectricalInspectionsPage() {
               Signs You Need an Electrical Inspection
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Some warning signs should never be ignored — they often point to deeper concerns inside
+              Some warning signs should never be ignored. They often point to deeper concerns inside
               your system. Schedule service if you notice:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
@@ -238,7 +238,7 @@ export default function ElectricalInspectionsPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              At the end of the visit, we explain our findings in simple terms — and if repairs are
+              At the end of the visit, we explain our findings in simple terms, and if repairs are
               needed, we outline clear next steps.
             </p>
           </div>
@@ -275,7 +275,7 @@ export default function ElectricalInspectionsPage() {
           {/* Pro vs DIY */}
           <h2 className="section-title text-brand-700">Professional vs. DIY Electrical Inspection</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            It can be tempting to check outlets or breakers yourself — a quick look may spot obvious
+            It can be tempting to check outlets or breakers yourself. A quick look may spot obvious
             damage, but it cannot uncover deeper problems. A licensed electrician checks internal panel
             components and grounding systems that require training and safety precautions, along with
             code issues and hidden risks. DIY reviews often miss:
@@ -307,7 +307,7 @@ export default function ElectricalInspectionsPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Electrical systems are complex — professional service keeps you safe.
+            Electrical systems are complex, and professional service keeps you safe.
           </p>
 
           {/* Common issues */}
@@ -328,7 +328,7 @@ export default function ElectricalInspectionsPage() {
           {/* When to schedule */}
           <h2 className="mt-12 section-title text-brand-700">When Should You Schedule an Inspection?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Inspections are not only for emergencies — they are helpful in many situations:
+            Inspections are not only for emergencies. They are helpful in many situations:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
             {whenToSchedule.map((w) => (
@@ -405,7 +405,7 @@ export default function ElectricalInspectionsPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Electrical inspections by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We inspect home electrical systems across {site.serviceArea} —{' '}
+              We inspect home electrical systems across {site.serviceArea}:{' '}
               {locations.filter((l) => electricalInspectionsCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and systems in your area.
             </p>

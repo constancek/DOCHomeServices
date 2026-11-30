@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Pipe Repair & Replacement',
-  description: `Pipe repair and replacement across ${site.serviceArea} from ${site.name} — licensed plumbers fix leaks, clear damaged drain lines, and replace failing pipes, including trenchless options.`,
+  description: `Pipe repair and replacement across ${site.serviceArea} from ${site.name}. Licensed plumbers fix leaks, clear damaged drain lines, and replace failing pipes, including trenchless options.`,
   alternates: { canonical: '/services/pipe-repair-replacement' },
 });
 
@@ -187,7 +187,7 @@ export default function PipeRepairReplacementPage() {
             Using advanced leak detection equipment, we trace the source of the issue. Whether you’re
             facing a worn valve under the kitchen sink, a hidden joint in the wall, or a corroded pipe in
             the basement, we repair or replace the problem area without unnecessary disruption. This is
-            about more than patching a hole — it’s about protecting your home and giving you peace of mind.
+            about more than patching a hole. It’s about protecting your home and giving you peace of mind.
           </p>
 
           <h2 className="mt-12 section-title text-brand-700">Pipe Replacement Services</h2>
@@ -200,7 +200,7 @@ export default function PipeRepairReplacementPage() {
             Our team uses techniques like trenchless technology, which let us remove old pipelines and
             install new ones with minimal disruption to your property. Whether the pipe runs through a slab
             foundation, under your lawn, or along your basement floor, we handle it with care and
-            precision — giving you back a system that works properly again. For homes with widespread
+            precision, giving you back a system that works properly again. For homes with widespread
             failure, a full{' '}
             <Link href="/services/whole-house-repiping" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               whole-house repiping
@@ -240,7 +240,7 @@ export default function PipeRepairReplacementPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your Pipe Repair or Replacement Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Clogs, leaks, or signs a pipe is giving out don’t get better on their own — the sooner we
+              Clogs, leaks, or signs a pipe is giving out don’t get better on their own. The sooner we
               take a look, the easier it is to fix. {site.name} serves {site.serviceArea}. Call now or
               request an estimate.
             </p>
@@ -263,7 +263,7 @@ export default function PipeRepairReplacementPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Pipe repair &amp; replacement by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repair and replace pipes across {site.serviceArea} —{' '}
+              We repair and replace pipes across {site.serviceArea}:{' '}
               {locations.filter((l) => pipeRepairCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and plumbing in your area.
             </p>

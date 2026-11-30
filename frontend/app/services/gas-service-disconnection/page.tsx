@@ -84,7 +84,7 @@ const faqs = [
 const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'Plumber',
-  name: `${site.name} — Gas Service Disconnection`,
+  name: `${site.name}: Gas Service Disconnection`,
   telephone: site.primaryPhone.number,
   url: `${site.url}/services/gas-service-disconnection/`,
   areaServed: { '@type': 'Place', name: site.serviceArea },
@@ -286,7 +286,7 @@ export default function GasServiceDisconnectionPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             The piping is isolated, brought up to pressure, and watched. It either holds or it does not. This
             is the test Duke is waiting on, and it is the reason a house can be repaired and still not get
-            gas back the same afternoon — a system that fails the test gets chased until it passes.
+            gas back the same afternoon. A system that fails the test gets chased until it passes.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">4. Inspection, Reconnect, Relight</h3>
@@ -301,7 +301,7 @@ export default function GasServiceDisconnectionPage() {
             <span className="font-bold text-brand-700">If you can smell gas, this is not a plumbing call.</span>{' '}
             Get everyone out on foot, leave the switches and your phone alone until you are outside, and call
             911 and your utility from there. They make the property safe first. We come afterwards to find and
-            repair whatever failed. Your rights as a customer sit with the regulator for your state — the{' '}
+            repair whatever failed. Your rights as a customer sit with the regulator for your state: the{' '}
             <a href="https://puco.ohio.gov" target="_blank" rel="noopener noreferrer" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               Public Utilities Commission of Ohio
             </a>{' '}

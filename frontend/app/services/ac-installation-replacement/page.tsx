@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'AC Installation & Replacement',
-  description: `AC installation and replacement across ${site.serviceArea} from ${site.name} — properly sized, energy-efficient systems with estimates and financing. Reliable cooling from day one.`,
+  description: `AC installation and replacement across ${site.serviceArea} from ${site.name}: properly sized, energy-efficient systems with estimates and financing. Reliable cooling from day one.`,
   alternates: { canonical: '/services/ac-installation-replacement' },
 });
 
@@ -60,10 +60,10 @@ const costFactors = [
 
 
 const faqs = [
-  { q: 'How long does AC installation take?', a: 'A standard system replacement usually takes most of a day — roughly 4–8 hours. New installations that involve ductwork or electrical upgrades take longer, and we will give you a clear time estimate up front.' },
+  { q: 'How long does AC installation take?', a: 'A standard system replacement usually takes most of a day, roughly 4–8 hours. New installations that involve ductwork or electrical upgrades take longer, and we will give you a clear time estimate up front.' },
   { q: 'How often should AC systems be replaced?', a: 'Most air conditioners last about 12–15 years. It is worth replacing sooner if your unit uses old R-22 refrigerant, needs frequent repairs, or is driving up your energy bills.' },
   { q: 'Will a new air conditioner lower energy bills?', a: 'Usually, yes. Modern high-efficiency systems use significantly less energy than older units, so a properly sized replacement often pays back part of its cost in lower monthly bills.' },
-  { q: 'Are heat pumps a good option for my home?', a: 'Often, yes — a heat pump cools in summer and heats in winter efficiently, and it can pair with a furnace for the coldest days. We help you decide based on your home and goals.' },
+  { q: 'Are heat pumps a good option for my home?', a: 'Often, yes. A heat pump cools in summer and heats in winter efficiently, and it can pair with a furnace for the coldest days. We help you decide based on your home and goals.' },
   { q: 'Do you offer estimates for AC installation?', a: 'Yes. We provide estimates and clear recommendations so you understand your options before moving forward.' },
 ];
 
@@ -199,7 +199,7 @@ export default function ACInstallationPage() {
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Once installation is complete, the system is tested to confirm airflow, cooling
-              performance, and safe operation — so it is ready to deliver reliable comfort from day
+              performance, and safe operation, so it is ready to deliver reliable comfort from day
               one.
             </p>
           </div>
@@ -274,7 +274,7 @@ export default function ACInstallationPage() {
           {/* Choosing */}
           <h2 className="mt-12 section-title text-brand-700">Choosing the Right AC System for Your Home</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Selecting the right system involves more than choosing a brand — size, efficiency ratings,
+            Selecting the right system involves more than choosing a brand. Size, efficiency ratings,
             and compatibility with your existing equipment all affect performance. We help homeowners
             choose based on:
           </p>
@@ -294,14 +294,14 @@ export default function ACInstallationPage() {
             replacement makes more sense. Repair may be appropriate when the system is newer, the issue
             is isolated, and overall performance is still reliable. Replacement is often the better
             option when repairs become frequent, efficiency keeps dropping, or performance no longer
-            meets your home’s needs — in which case a new system provides more reliable cooling and
+            meets your home’s needs, in which case a new system provides more reliable cooling and
             fewer ongoing repair concerns.
           </p>
 
           {/* Cost */}
           <h2 className="mt-12 section-title text-brand-700">What Affects the Cost of AC Installation?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Installation costs vary based on the home and system requirements — no two homes have the
+            Installation costs vary based on the home and system requirements, since no two homes have the
             same cooling needs. Factors that influence cost include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -322,7 +322,7 @@ export default function ACInstallationPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Installing a new air conditioning system is a major investment, and flexible financing can
             make it more manageable. {site.name} offers financing that lets you spread the cost of an
-            energy-efficient upgrade over time — our team reviews the options and helps find a payment
+            energy-efficient upgrade over time. Our team reviews the options and helps find a payment
             plan that fits your budget.
           </p>
 
@@ -367,7 +367,7 @@ export default function ACInstallationPage() {
               Schedule Your AC Installation Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              If your current system no longer meets your cooling needs, we are ready to help — with a
+              If your current system no longer meets your cooling needs, we are ready to help with a
               estimate, proper sizing, and financing options. Call now or request your estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -389,7 +389,7 @@ export default function ACInstallationPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">AC installation & replacement by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install and replace air conditioning across {site.serviceArea} —{' '}
+              We install and replace air conditioning across {site.serviceArea},{' '}
               {locations.filter((l) => acInstallationCopy[l.slug]).length} neighborhoods and counting. For
               local detail on sizing and the systems that fit homes in your area, find yours below.
             </p>

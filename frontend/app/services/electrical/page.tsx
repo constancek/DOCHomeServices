@@ -77,7 +77,7 @@ const faqs = [
   { q: 'Do you provide emergency electrical services?', a: 'Yes. We offer emergency electrical service any day of the week for urgent safety issues like power loss, breakers that will not reset, overheated outlets, or burning smells.' },
   { q: 'What areas do you serve?', a: `We provide electrical services across ${site.serviceArea}.` },
   { q: 'How often should I schedule an electrical inspection?', a: 'Every few years is reasonable for most homes, and it is smart to inspect when buying a home or after any electrical problem. Older homes benefit from more frequent checks.' },
-  { q: 'What financing options are available for electrical projects?', a: 'For larger projects — panel upgrades, rewiring, or EV charger installation — we offer financing with a quick application and flexible terms.' },
+  { q: 'What financing options are available for electrical projects?', a: 'For larger projects (panel upgrades, rewiring, or EV charger installation), we offer financing with a quick application and flexible terms.' },
 ];
 
 const serviceSchema = {
@@ -113,7 +113,7 @@ export default function ElectricalPage() {
       <PageHero
         eyebrow="Electrical"
         title={`Electrical Services in ${site.serviceArea}`}
-        description="Repairs, panel upgrades, rewiring, lighting, EV chargers, and inspections — by licensed electricians, built to code and to last, with emergency service on weekends too."
+        description="Repairs, panel upgrades, rewiring, lighting, EV chargers, and inspections by licensed electricians, built to code and to last, with emergency service on weekends too."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: 'Electrical' }]}
       />
 
@@ -130,14 +130,14 @@ export default function ElectricalPage() {
             Professional Electrical Services
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Your home depends on reliable power every day — lighting, appliances, HVAC, and EV chargers
+            Your home depends on reliable power every day. Lighting, appliances, HVAC, and EV chargers
             all rely on a properly functioning electrical system. When issues arise, they can disrupt
             comfort and pose serious safety risks.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             {site.name} provides professional electrical services across {site.serviceArea}. Our
             licensed electricians handle repairs, upgrades, inspections, and installations with
-            precision and care — from a quick service call to a major electrical upgrade.
+            precision and care, from a quick service call to a major electrical upgrade.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             We focus on safety, efficiency, and workmanship. Every project is completed to current
@@ -221,7 +221,7 @@ export default function ElectricalPage() {
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Ignoring these warning signs can lead to larger issues. If you suspect a serious
-              electrical problem, contact us immediately — your safety is our priority.
+              electrical problem, contact us immediately. Your safety is our priority.
             </p>
           </div>
           <div
@@ -256,7 +256,7 @@ export default function ElectricalPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Residential Electrical for Modern Homes</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Homes today place greater demand on electrical systems than ever — smart devices,
+            Homes today place greater demand on electrical systems than ever: smart devices,
             entertainment systems, kitchen appliances, and electric vehicles all increase the load, and
             older systems were not designed for it. We evaluate your home’s electrical system, identify
             where capacity or safety can be improved, and explain your options clearly.
@@ -264,14 +264,14 @@ export default function ElectricalPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             We also help you plan ahead. Whether you are finishing a basement, remodeling a kitchen, or
             adding new lighting, proper electrical planning ensures your system can safely handle the
-            increased demand — and upgrading now prevents future issues and improves long-term
+            increased demand, and upgrading now prevents future issues and improves long-term
             reliability.
           </p>
 
           {/* Lighting */}
           <h2 className="mt-12 section-title text-brand-700">Create the Perfect Atmosphere With Custom Lighting</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Lighting affects both function and comfort — improving visibility, enhancing design, and
+            Lighting affects both function and comfort, improving visibility, enhancing design, and
             increasing safety throughout your home. Our lighting services include:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -283,7 +283,7 @@ export default function ElectricalPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We make sure fixtures are properly supported and safely connected — and thoughtful lighting
+            We make sure fixtures are properly supported and safely connected, and thoughtful lighting
             design can also reduce energy use.
           </p>
 
@@ -302,8 +302,8 @@ export default function ElectricalPage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A panel upgrade increases capacity and supports modern additions — including surge
-            protection, generators, and EV chargers — improving both safety and performance.
+            A panel upgrade increases capacity and supports modern additions (including surge
+            protection, generators, and EV chargers), improving both safety and performance.
           </p>
 
           {/* Wiring */}
@@ -385,7 +385,7 @@ export default function ElectricalPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Electrical Service Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               Repairs, panel upgrades, lighting, surge protection, inspections, fans, EV chargers, or
-              rewiring — our licensed electricians are ready to help. Call now or request an
+              rewiring: our licensed electricians are ready to help. Call now or request an
               estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">

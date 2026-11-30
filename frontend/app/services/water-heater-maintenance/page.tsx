@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Water Heater Maintenance',
-  description: `Water heater maintenance and tune-ups across ${site.serviceArea} from ${site.name} — flushing, anode-rod checks, and safety inspections for tank and tankless systems. Upfront pricing.`,
+  description: `Water heater maintenance and tune-ups across ${site.serviceArea} from ${site.name}: flushing, anode-rod checks, and safety inspections for tank and tankless systems. Upfront pricing.`,
   alternates: { canonical: '/services/water-heater-maintenance' },
 });
 
@@ -48,19 +48,19 @@ const helps = [
 ];
 
 const process = [
-  { title: 'Initial System Inspection', text: 'We check the overall condition of your water heater — system age, current performance, and visible wear — and confirm the safety parts are installed correctly.' },
+  { title: 'Initial System Inspection', text: 'We check the overall condition of your water heater (system age, current performance, and visible wear) and confirm the safety parts are installed correctly.' },
   { title: 'Drain & Flush the Tank', text: 'Sediment buildup is a common problem. We flush the tank through the drain valve, running cold water through the system to push debris out so the unit heats more efficiently.' },
-  { title: 'Anode Rod Check', text: 'The anode rod protects the tank from rust and corrosion. We inspect it and recommend replacement if it is worn — a healthy rod helps extend the life of the tank.' },
-  { title: 'Final Testing & Optimization', text: 'After service we test the system: water temperature, pressure-relief valve function, and the burner or heating element — for steady, reliable hot water.' },
+  { title: 'Anode Rod Check', text: 'The anode rod protects the tank from rust and corrosion. We inspect it and recommend replacement if it is worn. A healthy rod helps extend the life of the tank.' },
+  { title: 'Final Testing & Optimization', text: 'After service we test the system: water temperature, pressure-relief valve function, and the burner or heating element, for steady, reliable hot water.' },
 ];
 
 
 const faqs = [
   { q: 'What regular maintenance does a water heater need?', a: 'The essentials are an annual flush to clear sediment, an anode-rod inspection, a test of the temperature-and-pressure relief valve, and a check of the thermostat and burner or heating element.' },
-  { q: 'How often should I have my water heater inspected or flushed?', a: 'Once a year is the standard recommendation — more often if you have hard water, which is common across the area and speeds up sediment buildup.' },
-  { q: 'What are the benefits of water heater maintenance?', a: 'Better efficiency and steadier temperatures, a longer system life, fewer surprise breakdowns, and lower energy bills — plus the safety check on the relief valve and discharge pipe.' },
+  { q: 'How often should I have my water heater inspected or flushed?', a: 'Once a year is the standard recommendation, more often if you have hard water, which is common across the area and speeds up sediment buildup.' },
+  { q: 'What are the benefits of water heater maintenance?', a: 'Better efficiency and steadier temperatures, a longer system life, fewer surprise breakdowns, and lower energy bills, plus the safety check on the relief valve and discharge pipe.' },
   { q: 'How can I tell if my water heater needs servicing?', a: 'Running out of hot water faster, popping or rumbling noises, discolored water, higher bills, or simply not having had it serviced in over a year are all good reasons to book a tune-up.' },
-  { q: 'What happens if I skip water heater maintenance?', a: 'Sediment keeps building up, efficiency drops, and the tank wears out faster — raising the risk of leaks and early failure. Skipping service can also void the manufacturer’s warranty.' },
+  { q: 'What happens if I skip water heater maintenance?', a: 'Sediment keeps building up, efficiency drops, and the tank wears out faster, raising the risk of leaks and early failure. Skipping service can also void the manufacturer’s warranty.' },
 ];
 
 const serviceSchema = {
@@ -306,7 +306,7 @@ export default function WaterHeaterMaintenancePage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Water heater maintenance by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We tune up tank and tankless water heaters across {site.serviceArea} —{' '}
+              We tune up tank and tankless water heaters across {site.serviceArea}:{' '}
               {locations.filter((l) => waterHeaterMaintenanceCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on hard water and the homes in your area.
             </p>

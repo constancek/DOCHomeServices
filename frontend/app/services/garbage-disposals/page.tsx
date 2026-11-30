@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Garbage Disposal Repair & Installation',
-  description: `Garbage disposal repair and installation across ${site.serviceArea} from ${site.name} — licensed plumbers install, repair, and replace disposals with proper drain and dishwasher connections.`,
+  description: `Garbage disposal repair and installation across ${site.serviceArea} from ${site.name}. Licensed plumbers install, repair, and replace disposals with proper drain and dishwasher connections.`,
   alternates: { canonical: '/services/garbage-disposals' },
 });
 
@@ -99,7 +99,7 @@ export default function GarbageDisposalsPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             {site.name} repairs, replaces, and installs garbage disposals for homeowners across{' '}
             {site.serviceArea}. Our plumbers show up ready to handle whatever problem’s blocking your sink
-            or holding up dinner — your satisfaction isn’t just a goal, it’s the job.
+            or holding up dinner. Your satisfaction isn’t just a goal, it’s the job.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Installing a new unit? We help you choose the right model for your sink and household, then
@@ -144,7 +144,7 @@ export default function GarbageDisposalsPage() {
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Nobody wants to fight their kitchen sink after a long day. We know how much smoother daily
               routines go with a new, reliable garbage disposal. We’re known for honest work and attention
-              to detail — and it shows in every install we do.
+              to detail, and it shows in every install we do.
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/90">
               Garbage disposal installation is one of the many plumbing installation services we provide,
@@ -182,7 +182,7 @@ export default function GarbageDisposalsPage() {
             care of it.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            When you call us, we figure out what’s going wrong — whether it’s a worn motor, a blocked pipe,
+            When you call us, we figure out what’s going wrong, whether it’s a worn motor, a blocked pipe,
             or a loose connection. We carry the tools and parts needed to get it back in shape on the spot,
             and we give you the full picture of what to expect moving forward. If a clog is the real
             culprit, our{' '}
@@ -256,7 +256,7 @@ export default function GarbageDisposalsPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Garbage disposal service by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repair, replace, and install garbage disposals across {site.serviceArea} —{' '}
+              We repair, replace, and install garbage disposals across {site.serviceArea},{' '}
               {locations.filter((l) => garbageDisposalsCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and kitchens in your area.
             </p>

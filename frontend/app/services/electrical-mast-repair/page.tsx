@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Electrical Mast Repair',
-  description: `Electrical service mast repair across ${site.serviceArea} from ${site.name} — licensed electricians repair and replace damaged service masts, risers, and entrance cables.`,
+  description: `Electrical service mast repair across ${site.serviceArea} from ${site.name}. Licensed electricians repair and replace damaged service masts, risers, and entrance cables.`,
   alternates: { canonical: '/services/electrical-mast-repair' },
 });
 
@@ -30,7 +30,7 @@ const signs = [
 const faqs = [
   { q: 'How do I know if I need an electrical mast repair?', a: 'A mast that has gone out of plumb, a weatherhead pulled away from the wall, cracked or brittle insulation on the conductors, rust streaks running down from the fittings, or a meter box no longer flat against the siding. One thing that is not a mast problem: the whole street being dark. That is a utility outage, and no electrician can shorten it.' },
   { q: 'Can storms damage my service mast?', a: 'Yes, and it is the most common reason we are called out. A limb landing on the service drop pulls on the mast rather than the pole, because the pole is not the weak point. High wind does the same thing gradually. What matters is the mast bending far enough to loosen the roof penetration or the drop attachment, because that is what lets water in and what stops Duke reconnecting.' },
-  { q: 'What is an electrical pole connection, and why is it important?', a: 'It is where Duke’s overhead conductors end and your equipment begins. They own the line from the pole to that point, and they own the meter. The mast holding the connection up, the weatherhead on top of it, the riser, the entrance cable, and the meter box are all yours — which is why storm damage to them lands on your insurance rather than the utility’s.' },
+  { q: 'What is an electrical pole connection, and why is it important?', a: 'It is where Duke’s overhead conductors end and your equipment begins. They own the line from the pole to that point, and they own the meter. The mast holding the connection up, the weatherhead on top of it, the riser, the entrance cable, and the meter box are all yours, which is why storm damage to them lands on your insurance rather than the utility’s.' },
   { q: 'What’s involved in replacing a service mast?', a: 'The utility has to drop the service first, so the work is scheduled around their visit rather than ours. Then the old mast, weatherhead, and damaged entrance cable come off, the new mast is set and properly flashed where it passes through the roof, new conductors are run down to the meter base, and the whole thing is inspected before Duke will reconnect. That sequence is why we file the permit when the job is booked rather than at the end.' },
   { q: 'What is a service entrance cable?', a: 'It is the run of conductors between the weatherhead and your meter base, and it belongs to you. It is also the part that fails quietly: once water gets past the weatherhead it travels down inside that cable into the meter box and the panel, corroding lugs where nobody looks. A cable with cracked or chalky insulation is a replacement rather than a repair.' },
   { q: 'Why is proper roof flashing important?', a: 'Because the mast goes straight through your roof, and that hole is only as good as the flashing around it. Done poorly it leaks into the framing above the ceiling, and it also lets water track down the outside of the conduit into the meter base. We flash the penetration properly as part of the repair rather than leaving it as a roofing problem for somebody else.' },
@@ -187,11 +187,11 @@ export default function ElectricalMastRepairPage() {
             which is what lets us plan a replacement around what your house actually has rather than a standard kit.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            During this stage, we also discuss upgrade options — including{' '}
+            During this stage, we also discuss upgrade options, including{' '}
             <Link href="/services/home-rewiring" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               home rewiring
-            </Link>{' '}
-            — so you get a solution that meets your family’s needs both now and in the future.
+            </Link>
+            , so you get a solution that meets your family’s needs both now and in the future.
           </p>
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">Installation & Final Touches</h3>
@@ -204,7 +204,7 @@ export default function ElectricalMastRepairPage() {
             <Link href="/services/electrical-inspections" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               electrical inspection
             </Link>{' '}
-            to confirm everything is functioning properly — so your power keeps flowing smoothly for years
+            to confirm everything is functioning properly, so your power keeps flowing smoothly for years
             to come.
           </p>
 
@@ -213,7 +213,7 @@ export default function ElectricalMastRepairPage() {
             The service mast is more than a single pipe. It includes the meter riser that connects to the
             meter base, the service entrance cable that carries electricity into your home, and roof
             flashing that seals the system against water. When any of these parts fail, the whole
-            connection is at risk — which is why we inspect and address them together.
+            connection is at risk, which is why we inspect and address them together.
           </p>
 
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Mast Repair</h2>
@@ -268,7 +268,7 @@ export default function ElectricalMastRepairPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Electrical mast repair by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repair and replace service masts across {site.serviceArea} —{' '}
+              We repair and replace service masts across {site.serviceArea},{' '}
               {locations.filter((l) => mastRepairCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and storm exposure in your area.
             </p>

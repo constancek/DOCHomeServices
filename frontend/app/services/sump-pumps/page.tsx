@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Sump Pumps',
-  description: `Sump pump installation, repair, and replacement across ${site.serviceArea} from ${site.name} — including battery backup systems to keep your basement dry. Upfront pricing, same-day service.`,
+  description: `Sump pump installation, repair, and replacement across ${site.serviceArea} from ${site.name}, including battery backup systems to keep your basement dry. Upfront pricing, same-day service.`,
   alternates: { canonical: '/services/sump-pumps' },
 });
 
@@ -37,8 +37,8 @@ const benefits = [
 
 const faqs = [
   { q: 'How long does a sump pump last before needing replacement?', a: 'Most sump pumps last about 7–10 years. If yours is older than that, runs constantly, makes new noises, or is not keeping up with the water, it is worth having it checked before the next big storm.' },
-  { q: 'What is involved in a sump pump installation?', a: 'We assess the pit and your drainage, set the pump, connect the discharge line and a check valve, test the float switch, and — where it makes sense — add a battery backup so you are covered during a power outage.' },
-  { q: 'What is included in your sump pump repair service?', a: 'We diagnose the problem, then fix the common culprits — a failed check valve, a clogged discharge line, or a stuck float switch — and fully test the system. We handle both submersible and pedestal models.' },
+  { q: 'What is involved in a sump pump installation?', a: 'We assess the pit and your drainage, set the pump, connect the discharge line and a check valve, test the float switch, and, where it makes sense, add a battery backup so you are covered during a power outage.' },
+  { q: 'What is included in your sump pump repair service?', a: 'We diagnose the problem, then fix the common culprits: a failed check valve, a clogged discharge line, or a stuck float switch. Then we fully test the system. We handle both submersible and pedestal models.' },
   { q: 'What causes sump pumps to fail?', a: 'The usual causes are a stuck float switch, a clogged or frozen discharge line, power loss during a storm, an undersized pump, or simple age and wear. A battery backup protects against the power-loss failures.' },
   { q: 'How much water can a sump pump handle?', a: 'It depends on the pump’s horsepower and how high it has to push the water. We size the pump to your home’s water volume, and a backup pump adds capacity for the heaviest storms.' },
 ];
@@ -116,12 +116,12 @@ export default function SumpPumpsPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             A solid sump pump installation can be the difference between a dry basement and thousands
-            of dollars in water damage. {site.name} installs pumps with precision — backed by years of
+            of dollars in water damage. {site.name} installs pumps with precision, backed by years of
             experience, attention to detail, and the kind of service you only get from people who
             genuinely care about their work.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Our plumbing installation covers more than just sump pumps — we handle all kinds of setups
+            Our plumbing installation covers more than just sump pumps. We handle all kinds of setups
             to keep your home protected and efficient. If you have noticed damp spots, pooling water,
             or strange noises from your current unit, let us take a look. We will walk you through
             your options and handle the installation correctly.
@@ -179,7 +179,7 @@ export default function SumpPumpsPage() {
             <p className="mt-4 text-base leading-relaxed text-white/90">
               We install high-quality sump pumps that hold up through storms, rising groundwater, and
               day-to-day operation. We will guide you through your options and install a system that
-              works with your home’s layout, pipe system, and drainage setup — so you do not have to
+              works with your home’s layout, pipe system, and drainage setup, so you do not have to
               worry about leaks, clogs, or switch failures.
             </p>
           </div>
@@ -217,7 +217,7 @@ export default function SumpPumpsPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Dealing with a broken check valve, a clogged discharge pipe, or a float switch that is not
             working properly? That is where our sump pump repair comes in. We diagnose the issue
-            quickly, make the fix, and test everything before we go — for all types of units,
+            quickly, make the fix, and test everything before we go, for all types of units,
             including submersible and pedestal models.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
@@ -284,7 +284,7 @@ export default function SumpPumpsPage() {
               Schedule Your Sump Pump Service Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Keeping your basement dry is not optional — it is as important as heat in the winter. A
+              Keeping your basement dry is not optional. It is as important as heat in the winter. A
               well-installed sump pump protects your space, your belongings, and your peace of mind.
               Whether your unit needs a fix or it is time for a new one, we will help you get there
               without added stress.
@@ -308,7 +308,7 @@ export default function SumpPumpsPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Sump pumps by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install, repair, and replace sump pumps across {site.serviceArea} —{' '}
+              We install, repair, and replace sump pumps across {site.serviceArea},{' '}
               {locations.filter((l) => sumpPumpsCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the flooding and groundwater risks in your area.
             </p>

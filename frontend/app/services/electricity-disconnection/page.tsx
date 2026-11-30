@@ -77,14 +77,14 @@ const faqs = [
   },
   {
     q: 'What does it cost?',
-    a: 'It depends entirely on what failed — a meter base repair and a full service replacement are very different days. We quote flat-rate in writing after the diagnosis and before any work starts, and we separate our costs from anything Duke charges so you can see which is which.',
+    a: 'It depends entirely on what failed. A meter base repair and a full service replacement are very different days. We quote flat-rate in writing after the diagnosis and before any work starts, and we separate our costs from anything Duke charges so you can see which is which.',
   },
 ];
 
 const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'Electrician',
-  name: `${site.name} — Electricity Disconnection`,
+  name: `${site.name}: Electricity Disconnection`,
   telephone: site.primaryPhone.number,
   url: `${site.url}/services/electricity-disconnection/`,
   areaServed: { '@type': 'Place', name: site.serviceArea },
@@ -100,7 +100,7 @@ const serviceSchema = {
   '@type': 'Service',
   serviceType: 'Electrical Service Restoration After Disconnection',
   description:
-    'Diagnosis and repair of homeowner-owned electrical service equipment behind a Duke Energy disconnection — meter base, service mast, weatherhead, entrance cable, and panel — including permitting and inspection so power can be reconnected.',
+    'Diagnosis and repair of homeowner-owned electrical service equipment behind a Duke Energy disconnection (meter base, service mast, weatherhead, entrance cable, and panel), including permitting and inspection so power can be reconnected.',
   provider: { '@type': 'Organization', name: site.name, telephone: site.primaryPhone.number },
   areaServed: site.serviceArea,
 };
@@ -298,7 +298,7 @@ export default function ElectricityDisconnectionPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             We give Duke what they need and schedule the reconnect. When the meter goes back in we energise
             circuit by circuit rather than throwing the main and hoping, label the panel properly, and put in
-            writing anything we found that is worth watching — aluminium branch wiring, an overloaded
+            writing anything we found that is worth watching: aluminium branch wiring, an overloaded
             subpanel, or wiring old enough to need a{' '}
             <Link href="/services/home-rewiring" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               rewire
@@ -404,7 +404,7 @@ export default function ElectricityDisconnectionPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Electricity disconnection by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              Housing age decides most of this — how old the panel is, whether the meter base has ever
+              Housing age decides most of this: how old the panel is, whether the meter base has ever
               been replaced, and what an inspector will want to see before Duke reconnects. All{' '}
               {locations.length} neighborhoods we cover are below.
             </p>

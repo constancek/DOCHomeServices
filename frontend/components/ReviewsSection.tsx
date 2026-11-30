@@ -29,7 +29,7 @@ export default function ReviewsSection({
             Five Paws Across the{' '}Board.
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-ink/65 sm:text-lg">
-            Don’t just take our word for it — hear from {site.serviceArea} homeowners who trust{' '}
+            Don’t just take our word for it. Hear from {site.serviceArea} homeowners who trust{' '}
             {site.name}.
           </p>
           {/* The paw flows inline with the text so it stays beside "Family" when

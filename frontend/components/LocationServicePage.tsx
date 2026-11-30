@@ -127,7 +127,7 @@ export default function LocationServicePage({
   const businessSchema = {
     '@context': 'https://schema.org',
     '@type': config.businessType,
-    name: `${site.name} — ${config.serviceName}, ${loc.neighborhood}`,
+    name: `${site.name}: ${config.serviceName}, ${loc.neighborhood}`,
     telephone: site.primaryPhone.number,
     url: `${site.url}/services/${config.slug}/${loc.slug}/`,
     areaServed: { '@type': 'Place', name: place },

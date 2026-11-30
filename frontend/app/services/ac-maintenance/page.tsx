@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'AC Maintenance',
-  description: `AC tune-ups and maintenance across ${site.serviceArea} from ${site.name} — cleaning, inspection, and testing to keep your cooling system efficient and reliable all summer. Upfront pricing.`,
+  description: `AC tune-ups and maintenance across ${site.serviceArea} from ${site.name}: cleaning, inspection, and testing to keep your cooling system efficient and reliable all summer. Upfront pricing.`,
   alternates: { canonical: '/services/ac-maintenance' },
 });
 
@@ -56,14 +56,14 @@ const faqs = [
   { q: 'What happens if I skip AC maintenance?', a: 'Skipping maintenance can lead to reduced performance, higher energy use, and an increased risk of breakdowns.' },
   { q: 'How often should air conditioners be serviced?', a: 'Most systems benefit from annual maintenance, especially before the cooling season.' },
   { q: 'Can AC maintenance improve indoor air quality?', a: 'Yes. Maintenance includes checking airflow and air filters, which can help reduce dust buildup and improve indoor air quality.' },
-  { q: 'Is AC maintenance required to keep my warranty valid?', a: 'Often, yes. Most manufacturers make annual professional maintenance a condition of the parts warranty, and some will ask for records before paying a claim. Keep the invoices — the paper trail matters as much as the service when something expensive fails at year eight.' },
+  { q: 'Is AC maintenance required to keep my warranty valid?', a: 'Often, yes. Most manufacturers make annual professional maintenance a condition of the parts warranty, and some will ask for records before paying a claim. Keep the invoices. The paper trail matters as much as the service when something expensive fails at year eight.' },
 ];
 
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   serviceType: 'AC Maintenance',
-  description: 'Air conditioning tune-ups and maintenance — cleaning, inspection, and testing.',
+  description: 'Air conditioning tune-ups and maintenance: cleaning, inspection, and testing.',
   provider: { '@type': 'Organization', name: site.name, telephone: site.primaryPhone.number },
   areaServed: site.serviceArea,
 };
@@ -222,7 +222,7 @@ export default function ACMaintenancePage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">How Regular Maintenance Protects Your System</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Over time, dirt, dust, and normal wear affect an air conditioner’s performance — when parts
+            Over time, dirt, dust, and normal wear affect an air conditioner’s performance. When parts
             get dirty or worn, the system has to work harder to cool the home. Regular maintenance
             protects the system by:
           </p>
@@ -251,7 +251,7 @@ export default function ACMaintenancePage() {
           {/* Long-term */}
           <h2 className="mt-12 section-title text-brand-700">How Maintenance Supports Long-Term Performance</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Routine maintenance helps the system operate efficiently year after year — clean components
+            Routine maintenance helps the system operate efficiently year after year. Clean components
             and proper airflow let it cool your home efficiently. Over time, regular maintenance helps
             by:
           </p>
@@ -267,13 +267,13 @@ export default function ACMaintenancePage() {
           {/* DIY vs pro */}
           <h2 className="mt-12 section-title text-brand-700">DIY vs. Professional AC Maintenance</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Homeowners can handle a few basic tasks — replacing air filters and keeping the outdoor
-            unit clear of debris — which support airflow and help the system run more efficiently.
+            Homeowners can handle a few basic tasks, replacing air filters and keeping the outdoor
+            unit clear of debris, which support airflow and help the system run more efficiently.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Professional maintenance goes further. A trained HVAC technician inspects internal
             components, tests system performance, and identifies issues that are not visible during
-            everyday use — helping ensure the system operates safely and reliably.
+            everyday use, helping ensure the system operates safely and reliably.
           </p>
 
           {/* Why us */}
@@ -337,7 +337,7 @@ export default function ACMaintenancePage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">AC maintenance by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We service and tune up air conditioners across {site.serviceArea} —{' '}
+              We service and tune up air conditioners across {site.serviceArea}:{' '}
               {locations.filter((l) => acMaintenanceCopy[l.slug]).length} neighborhoods and counting. Find
               yours below for local detail on keeping your system efficient.
             </p>

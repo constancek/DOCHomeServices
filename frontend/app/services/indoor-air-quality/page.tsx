@@ -13,13 +13,13 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Indoor Air Quality',
-  description: `Indoor air quality services across ${site.serviceArea} from ${site.name} — air testing, whole-home filtration, purifiers, and humidifiers for cleaner, healthier air. Upfront pricing.`,
+  description: `Indoor air quality services across ${site.serviceArea} from ${site.name}: air testing, whole-home filtration, purifiers, and humidifiers for cleaner, healthier air. Upfront pricing.`,
   alternates: { canonical: '/services/indoor-air-quality' },
 });
 
 const concerns = [
   { title: 'Germs & Infectious Agents', text: 'Bacteria and viruses can sneak into your home and make you sick even when you take precautions. An air filtration system helps eliminate harmful germs like mold and viruses.' },
-  { title: 'Chemical Gases & Odors', text: 'Fumes from chemical cleaners, building materials, or damaged gas lines can be dangerous to your health — especially in excessive amounts.' },
+  { title: 'Chemical Gases & Odors', text: 'Fumes from chemical cleaners, building materials, or damaged gas lines can be dangerous to your health, especially in excessive amounts.' },
   { title: 'Dust Particles & Allergens', text: 'Dust and allergens make home life uncomfortable and are often why allergies and asthma feel worse indoors, especially for those with respiratory issues.' },
 ];
 
@@ -45,7 +45,7 @@ const faqs = [
   { q: 'What are the signs of poor indoor air quality?', a: 'Common signs include frequent allergy or asthma flare-ups, stale or stuffy air, lingering odors, excessive dust on surfaces, and humidity problems like dry skin in winter or condensation and mold in summer.' },
   { q: 'What are indoor air quality services, and why are they important?', a: 'IAQ services combine air testing with solutions like filtration, purifiers, humidifiers, dehumidifiers, and ventilation to reduce contaminants. They matter because most of us spend the majority of our time indoors, where pollutants can concentrate.' },
   { q: 'What types of indoor air pollutants can affect my home?', a: 'Dust, pollen, pet dander, mold spores, bacteria and viruses, chemical fumes (VOCs) from cleaners and building materials, and both excess and low humidity can all affect your air.' },
-  { q: 'Can poor air quality affect my HVAC system?', a: 'Yes. A buildup of dust and debris strains your equipment, reduces efficiency, and leads to more breakdowns — so cleaner air helps your HVAC system last longer too.' },
+  { q: 'Can poor air quality affect my HVAC system?', a: 'Yes. A buildup of dust and debris strains your equipment, reduces efficiency, and leads to more breakdowns, so cleaner air helps your HVAC system last longer too.' },
   { q: 'How often should I replace air filters?', a: 'ENERGY STAR advises checking the filter monthly during heavy heating and cooling months and changing it every three months at a minimum. In practice a standard 1-inch filter wants changing every one to three months, sooner with pets or allergies, while a thicker media filter can run several months.' },
 ];
 
@@ -114,7 +114,7 @@ export default function IndoorAirQualityPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             We take air quality seriously. {site.name} is known for being thorough, reliable, and easy
-            to work with — and we do not take shortcuts. Our team follows a careful process, using
+            to work with, and we do not take shortcuts. Our team follows a careful process, using
             high-quality materials and proven methods for long-term solutions.
           </p>
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
@@ -213,8 +213,8 @@ export default function IndoorAirQualityPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Start With a Home Air Quality Inspection</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Treating indoor air pollution is not as simple as buying the first product on the shelf —
-            there is a science to finding the right purifier, and it starts with testing your indoor
+            Treating indoor air pollution is not as simple as buying the first product on the shelf.
+            There is a science to finding the right purifier, and it starts with testing your indoor
             air to pinpoint the exact cause. Our specialists use the latest IAQ technology to find what
             is contaminating your air, then provide a customized solution. We are licensed to install
             your new air filtration system, so you can start enjoying cleaner air quickly.
@@ -235,12 +235,12 @@ export default function IndoorAirQualityPage() {
           <h2 className="mt-12 section-title text-brand-700">Whole-Home Humidifiers</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Humidity is a crucial factor in your indoor air quality. Low humidity leads to dry skin,
-            aggravated respiratory conditions, and a higher risk of colds and flu — and it can even
+            aggravated respiratory conditions, and a higher risk of colds and flu, and it can even
             damage wood furniture and your home’s structure.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Our whole-home humidifiers integrate with your existing HVAC system to maintain optimal
-            humidity throughout your home — not just one room. Set your desired level and the system
+            humidity throughout your home, not just one room. Set your desired level and the system
             takes care of the rest, with minimal maintenance.
           </p>
 
@@ -286,7 +286,7 @@ export default function IndoorAirQualityPage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               Your indoor air will not fix itself. Our IAQ specialists test your air and recommend the
-              best solution — and you can start enjoying a new purifier, humidifier, or dehumidifier
+              best solution, and you can start enjoying a new purifier, humidifier, or dehumidifier
               right away. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -308,7 +308,7 @@ export default function IndoorAirQualityPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Indoor air quality by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We test air and install filtration, purifiers, and humidifiers across {site.serviceArea} —{' '}
+              We test air and install filtration, purifiers, and humidifiers across {site.serviceArea},{' '}
               {locations.filter((l) => indoorAirQualityCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and climate in your area.
             </p>

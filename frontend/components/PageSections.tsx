@@ -168,7 +168,7 @@ export function OurDifferenceBanner() {
             Our Difference.
           </h2>
           <p className="m-left mt-5 text-base leading-relaxed text-white/90 sm:text-base">
-            We believe one of life&rsquo;s greatest gifts is being part of a thriving community —
+            We believe one of life&rsquo;s greatest gifts is being part of a thriving community,
             surrounded by family and friends who share the same goals and dreams. We are fortunate to
             live and work across {site.serviceArea} and the surrounding Tri-State, communities that
             have welcomed and embraced us over the years. We are happy to give back through a variety
@@ -430,7 +430,7 @@ export function Community() {
         <div className="overflow-hidden rounded-2xl shadow-card ring-1 ring-brand-100">
           <img
             src="/community-club.webp"
-            alt={`The Degree of Comfort team — family owned since ${site.founded}`}
+            alt={`The Degree of Comfort team, family owned since ${site.founded}`}
             width={1000}
             height={667}
             loading="lazy"

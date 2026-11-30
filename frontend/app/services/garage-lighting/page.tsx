@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Garage Lighting Installation',
-  description: `Garage lighting installation across ${site.serviceArea} from ${site.name} — durable LED garage lights and exterior fixtures installed by licensed electricians for bright, usable space.`,
+  description: `Garage lighting installation across ${site.serviceArea} from ${site.name}: durable LED garage lights and exterior fixtures installed by licensed electricians for bright, usable space.`,
   alternates: { canonical: '/services/garage-lighting' },
 });
 
@@ -51,7 +51,7 @@ const faqs = [
   { q: 'What are the best lighting options for garages?', a: 'LED shop-style fixtures, and one detail worth checking before you buy: in an unheated garage, some LED fixtures have a minimum starting temperature and will flicker or refuse to light on a cold January morning. Look for a cold-rated fixture. For colour, around 4000K reads clean and workshop-like without the blue cast of higher numbers.' },
   { q: 'Can garage lighting make the garage safer?', a: 'Yes. Proper lighting helps reduce shadows and improves visibility around tools, equipment, and entry areas.' },
   { q: 'How long does a typical garage lighting installation take?', a: 'Most garage lighting installations can be completed within a few hours, depending on the number of fixtures and wiring needed.' },
-  { q: 'How can I maintain my garage lighting after installation?', a: 'Very little. Wipe the dust off the lenses once in a while, because a garage generates more of it than any other room. Integrated LED fixtures have no bulb to replace — when the light finally fails you swap the whole unit, which is worth knowing before you buy fixtures nobody stocks parts for.' },
+  { q: 'How can I maintain my garage lighting after installation?', a: 'Very little. Wipe the dust off the lenses once in a while, because a garage generates more of it than any other room. Integrated LED fixtures have no bulb to replace. When the light finally fails you swap the whole unit, which is worth knowing before you buy fixtures nobody stocks parts for.' },
 ];
 
 const serviceSchema = {
@@ -243,7 +243,7 @@ export default function GarageLightingPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             LED lighting is especially useful in garages used as workspaces. Clear, bright lighting helps
             improve visibility when using tools, organizing storage, or completing projects. Another
-            advantage of LED garage lights is their lifespan — these fixtures typically last much longer
+            advantage of LED garage lights is their lifespan: these fixtures typically last much longer
             than traditional bulbs, which means fewer replacements over time. Many homeowners choose LED
             lighting because it combines brightness, durability, and energy efficiency.
           </p>
@@ -354,7 +354,7 @@ export default function GarageLightingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Garage lighting by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install garage lighting across {site.serviceArea} —{' '}
+              We install garage lighting across {site.serviceArea}:{' '}
               {locations.filter((l) => garageLightingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the garages and homes in your area.
             </p>

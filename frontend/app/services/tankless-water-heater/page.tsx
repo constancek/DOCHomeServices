@@ -77,8 +77,8 @@ const tuneUp = [
 
 const faqs = [
   { q: 'What is a tankless water heater, and how does it work?', a: 'Instead of storing hot water in a tank, a tankless unit heats water on demand as it flows through a heat exchanger. That means endless hot water and none of the standby energy loss that comes from keeping a tank hot all day.' },
-  { q: 'How long does a tankless water heater last?', a: 'With routine maintenance, a tankless system often lasts 15–20 years — roughly double the lifespan of a standard tank water heater.' },
-  { q: 'Do tankless water heaters need regular maintenance?', a: 'Yes. An annual flush to remove scale keeps the unit efficient and protects its warranty — and it matters even more in hard-water areas, which is much of the region.' },
+  { q: 'How long does a tankless water heater last?', a: 'With routine maintenance, a tankless system often lasts 15–20 years, roughly double the lifespan of a standard tank water heater.' },
+  { q: 'Do tankless water heaters need regular maintenance?', a: 'Yes. An annual flush to remove scale keeps the unit efficient and protects its warranty, and it matters even more in hard-water areas, which is much of the region.' },
   { q: 'How much space does a tankless water heater require?', a: 'Very little. The unit mounts on a wall and is roughly the size of a small suitcase, freeing up the floor space a bulky tank used to take.' },
   { q: 'What is involved in installing a tankless water heater?', a: 'We size the unit to your household’s demand, handle any gas, electrical, or venting upgrades it needs, mount and connect it, then test for proper flow and temperature before we finish.' },
 ];
@@ -260,7 +260,7 @@ export default function TanklessPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Benefits of Switching to a Tankless Water Heater</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Traditional tank water heaters store a limited amount of hot water — once it runs out, you
+            Traditional tank water heaters store a limited amount of hot water. Once it runs out, you
             wait for the tank to refill and reheat. Tankless models work differently: water flows
             through a heat exchanger and the system heats it instantly. That design delivers endless
             hot water and avoids the energy loss that happens when stored water cools between uses.
@@ -372,7 +372,7 @@ export default function TanklessPage() {
               Schedule Tankless Water Heater Service Today
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Installation, repair, or maintenance — we provide clear guidance, dependable service,
+              Installation, repair, or maintenance, we provide clear guidance, dependable service,
               and financing options. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -394,7 +394,7 @@ export default function TanklessPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Tankless water heaters by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install, repair, and maintain tankless systems across {site.serviceArea} —{' '}
+              We install, repair, and maintain tankless systems across {site.serviceArea}:{' '}
               {locations.filter((l) => tanklessCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on hard water and the homes in your area.
             </p>

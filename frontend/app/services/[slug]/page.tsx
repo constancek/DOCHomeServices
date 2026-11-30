@@ -172,7 +172,7 @@ function SubService({ page }: { page: ServicePage }) {
   const body = [
     `${page.blurb} Our team provides ${lower} for homeowners across ${site.serviceArea}, with same-day availability and a flat-rate price you approve before we start.`,
     `Every job is handled by a licensed, background-checked technician who treats your home with respect and cleans up before leaving. No hourly surprises, and no overtime fees on evenings or weekends.`,
-    `Not sure ${lower} is what you need? Call us and we will give you honest advice — even if that means a smaller, less expensive fix.`,
+    `Not sure ${lower} is what you need? Call us and we will give you honest advice, even if that means a smaller, less expensive fix.`,
   ];
 
   const highlights = [

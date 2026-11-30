@@ -13,7 +13,7 @@ import { waterDamageRestorationCopy } from '@/content/location-copy/water-damage
 
 export const metadata: Metadata = withSocial({
   title: 'Water Damage Restoration',
-  description: `Water damage restoration across ${site.serviceArea} from ${site.name} — extraction, structural drying, and repair of the plumbing that caused it. Upfront pricing, no overtime fees.`,
+  description: `Water damage restoration across ${site.serviceArea} from ${site.name}: extraction, structural drying, and repair of the plumbing that caused it. Upfront pricing, no overtime fees.`,
   alternates: { canonical: '/services/water-damage-restoration' },
   openGraph: {
     title: 'Water Damage Restoration',
@@ -146,7 +146,7 @@ export default function WaterDamageRestorationPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Water damage gets more expensive by the hour. A supply line that lets go at nine in the
             morning is a wet floor by noon and a wet wall cavity by dinner, and the cost of the job
-            climbs with every one of those hours. {site.name} handles both halves of the problem —
+            climbs with every one of those hours. {site.name} handles both halves of the problem:
             we repair the plumbing that failed and dry out what it soaked.
           </p>
         </MainWithSidebar>
@@ -228,7 +228,7 @@ export default function WaterDamageRestorationPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             An overflowed tub or a knocked-over bucket on a tile or vinyl floor, mopped up within the
             hour, is finished. You do not need a restoration crew and you should not pay for one.
-            Same goes for a small drip under a sink caught early — that is a repair, not a
+            Same goes for a small drip under a sink caught early. That is a repair, not a
             restoration job, and we would rather send a plumber for an hour than a crew for a week.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
@@ -302,7 +302,7 @@ export default function WaterDamageRestorationPage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               Every hour water sits, it moves further into your home. We stop the source, pull the
-              water, dry the structure, and document all of it — so you are dealing with one crew
+              water, dry the structure, and document all of it, so you are dealing with one crew
               and one invoice instead of three.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -325,7 +325,7 @@ export default function WaterDamageRestorationPage() {
             <h2 className="section-title text-brand-700">Water damage restoration by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
               We extract water, dry the structure, and repair the plumbing behind it across{' '}
-              {site.serviceArea} — {locations.filter((l) => waterDamageRestorationCopy[l.slug]).length}{' '}
+              {site.serviceArea}, {locations.filter((l) => waterDamageRestorationCopy[l.slug]).length}{' '}
               neighborhoods and counting. Find yours below for local detail on the water damage we see
               in your area.
             </p>

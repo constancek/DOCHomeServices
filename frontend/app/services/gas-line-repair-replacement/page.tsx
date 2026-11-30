@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Gas Line Repair & Replacement',
-  description: `Gas line repair and replacement across ${site.serviceArea} from ${site.name} — licensed plumbers diagnose, repair, and install gas lines safely and to code.`,
+  description: `Gas line repair and replacement across ${site.serviceArea} from ${site.name}. Licensed plumbers diagnose, repair, and install gas lines safely and to code.`,
   alternates: { canonical: '/services/gas-line-repair-replacement' },
 });
 
@@ -43,11 +43,11 @@ const causes = [
 
 
 const faqs = [
-  { q: 'How can I identify gas line problems?', a: 'The rotten-egg smell is mercaptan, added to natural gas precisely so you notice it. Also worth acting on: hissing near a line or appliance, a dead patch of grass over a buried run, soot marks around a burner, or pilots that will not stay lit. If you can smell gas, leave on foot first — do not flip switches or use your phone indoors — then call 911 and Duke Energy from outside. Diagnosis comes after everyone is out.' },
-  { q: 'What happens during emergency repairs?', a: 'We isolate the section, find the leak rather than guess at it, and repair it. Then the piping is pressurised and watched on a gauge until it holds, because a repair nobody tested is not a finished job. Where the work needed a permit it is inspected, and only then will the utility restore service — they stop at the meter and will not put gas into piping they cannot vouch for.' },
-  { q: 'What is the difference between repair and replacement?', a: 'A repair fixes one fault — a weeping joint, a corroded section, a failed connector. Replacement becomes the answer when a pressure test keeps failing in different places, which tells you the pipe itself is at the end of its life rather than that you have been unlucky. Older houses also accumulate capped stubs from appliances removed decades ago, and enough of those makes replacing a run cheaper than chasing each one.' },
+  { q: 'How can I identify gas line problems?', a: 'The rotten-egg smell is mercaptan, added to natural gas precisely so you notice it. Also worth acting on: hissing near a line or appliance, a dead patch of grass over a buried run, soot marks around a burner, or pilots that will not stay lit. If you can smell gas, leave on foot first (do not flip switches or use your phone indoors), then call 911 and Duke Energy from outside. Diagnosis comes after everyone is out.' },
+  { q: 'What happens during emergency repairs?', a: 'We isolate the section, find the leak rather than guess at it, and repair it. Then the piping is pressurised and watched on a gauge until it holds, because a repair nobody tested is not a finished job. Where the work needed a permit it is inspected, and only then will the utility restore service. They stop at the meter and will not put gas into piping they cannot vouch for.' },
+  { q: 'What is the difference between repair and replacement?', a: 'A repair fixes one fault: a weeping joint, a corroded section, a failed connector. Replacement becomes the answer when a pressure test keeps failing in different places, which tells you the pipe itself is at the end of its life rather than that you have been unlucky. Older houses also accumulate capped stubs from appliances removed decades ago, and enough of those makes replacing a run cheaper than chasing each one.' },
   { q: 'Is natural gas work different from other plumbing?', a: 'Yes, in one important respect. With water, a bad joint announces itself. With gas it does not, which is why the pressure test rather than the repair is what decides whether a job is finished. Gas work also carries permit and inspection requirements that swapping a tap does not, and on the Kentucky side that inspection runs through the state plumbing code rather than a city building department.' },
-  { q: 'What causes gas line leaks?', a: 'Corrosion on older black iron, joints worked loose over decades of expansion and contraction, damage from digging or a remodel, and appliance connectors disturbed by later work. On newer houses piped in CSST the common finding is not a leak at all but missing bonding to the electrical grounding system — an inspection failure rather than a gas escape, and a far smaller correction.' },
+  { q: 'What causes gas line leaks?', a: 'Corrosion on older black iron, joints worked loose over decades of expansion and contraction, damage from digging or a remodel, and appliance connectors disturbed by later work. On newer houses piped in CSST the common finding is not a leak at all but missing bonding to the electrical grounding system. That is an inspection failure rather than a gas escape, and a far smaller correction.' },
 ];
 
 const serviceSchema = {
@@ -122,7 +122,7 @@ export default function GasLinePage() {
             Professional Gas Line Repair & Replacement
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Gas lines power some of your home’s most important appliances — but they leave no room for
+            Gas lines power some of your home’s most important appliances, but they leave no room for
             error. A damaged or aging line is a safety issue that needs a qualified professional.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -179,7 +179,7 @@ export default function GasLinePage() {
               Don’t hesitate to contact us when you need urgent assistance with your gas lines.
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/90">
-              Need help? Call us today — we’re standing by to assist you across {site.serviceArea}.
+              Need help? Call us today. We’re standing by to assist you across {site.serviceArea}.
             </p>
           </div>
           <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Plumber reviewing a gas line plan" />
@@ -288,7 +288,7 @@ export default function GasLinePage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Gas line service by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repair, replace, and install gas lines across {site.serviceArea} —{' '}
+              We repair, replace, and install gas lines across {site.serviceArea},{' '}
               {locations.filter((l) => gasLineCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and lines in your area.
             </p>

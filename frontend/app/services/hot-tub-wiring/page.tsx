@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Hot Tub Wiring',
-  description: `Professional hot tub wiring across ${site.serviceArea} from ${site.name} — dedicated 240V circuits, GFCI protection, and code-compliant spa electrical installation by licensed electricians.`,
+  description: `Professional hot tub wiring across ${site.serviceArea} from ${site.name}: dedicated 240V circuits, GFCI protection, and code-compliant spa electrical installation by licensed electricians.`,
   alternates: { canonical: '/services/hot-tub-wiring' },
 });
 
@@ -329,7 +329,7 @@ export default function HotTubWiringPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Hot tub wiring by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We wire hot tubs and spas across {site.serviceArea} —{' '}
+              We wire hot tubs and spas across {site.serviceArea}:{' '}
               {locations.filter((l) => hotTubWiringCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and panels in your area.
             </p>

@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Plumbing Repair',
-  description: `Professional plumbing repair across ${site.serviceArea} from ${site.name} — leaks, clogs, fixtures, water pressure, and more, fixed at the root cause. Same-day and emergency service.`,
+  description: `Professional plumbing repair across ${site.serviceArea} from ${site.name}: leaks, clogs, fixtures, water pressure, and more, fixed at the root cause. Same-day and emergency service.`,
   alternates: { canonical: '/services/plumbing-repair' },
 });
 
@@ -44,11 +44,11 @@ const otherServices = [
 
 
 const faqs = [
-  { q: 'What does residential plumbing repair include?', a: 'Just about anything inside your home’s plumbing network — leaks, clogged or slow drains, toilet and sink repairs, fixture replacements, water-pressure problems, and appliance hookups.' },
+  { q: 'What does residential plumbing repair include?', a: 'Just about anything inside your home’s plumbing network: leaks, clogged or slow drains, toilet and sink repairs, fixture replacements, water-pressure problems, and appliance hookups.' },
   { q: 'Do your plumbers provide emergency plumbing repair?', a: 'Yes. We are on call 7 days a week for urgent repairs like burst pipes, major leaks, and sewer backups, and we reach most homes the same day.' },
-  { q: 'How much does a licensed plumbing repair typically cost?', a: 'Every repair is quoted at a flat rate before we begin, based on your home and the work involved — so there are no surprises. Call to request an estimate.' },
+  { q: 'How much does a licensed plumbing repair typically cost?', a: 'Every repair is quoted at a flat rate before we begin, based on your home and the work involved, so there are no surprises. Call to request an estimate.' },
   { q: 'Do plumbing repair services include toilet repair?', a: 'Yes. We fix running, leaking, and clogged toilets, replace worn internal parts, and install new toilets when a repair no longer makes sense.' },
-  { q: 'How fast can a plumber for residential repair respond?', a: 'We staff for demand, so most residential repair calls are handled the same day you reach out — often within hours.' },
+  { q: 'How fast can a plumber for residential repair respond?', a: 'We staff for demand, so most residential repair calls are handled the same day you reach out, often within hours.' },
 ];
 
 const serviceSchema = {
@@ -166,7 +166,7 @@ export default function PlumbingRepairPage() {
               Residential Plumbing Repair Services
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Your home’s plumbing system is one of its most important — and most used — components.
+              Your home’s plumbing system is one of its most important, and most used, components.
               When a pipe bursts or a fixture fails, you need dependable help right away. Our
               residential plumbing repair covers everything inside your home’s plumbing network,
               including:
@@ -181,7 +181,7 @@ export default function PlumbingRepairPage() {
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Unlike many plumbers, we do not rush through the job. We take time to explain what went
-              wrong, what needs repair, and how to prevent future issues — transparency that is one of
+              wrong, what needs repair, and how to prevent future issues. That transparency is is one of
               the reasons homeowners across {site.serviceArea} keep choosing us. Every home is
               different, too: older homes may have galvanized pipes or outdated fixtures, while newer
               builds can have pressure imbalances or installation flaws. We are trained to spot and
@@ -220,7 +220,7 @@ export default function PlumbingRepairPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Plumbing Leak Repair to Protect Your Home</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Leaks can go unnoticed until they cause serious structural issues and costly repairs —
+            Leaks can go unnoticed until they cause serious structural issues and costly repairs, and
             homes with leaks can waste tens of thousands of gallons of water. Our team uses advanced
             detection tools to find the source fast, preventing water damage and mold growth. Whether
             the leak is under your slab, behind drywall, or hidden in a ceiling, we{' '}
@@ -234,7 +234,7 @@ export default function PlumbingRepairPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             We also help with fixture replacements, water-pressure balancing, and preventive
             maintenance to extend the life of your entire plumbing system. Routine maintenance visits
-            from our licensed plumbers catch small issues before they become major repairs — saving
+            from our licensed plumbers catch small issues before they become major repairs, saving
             you time, stress, and money in the long run.
           </p>
 
@@ -260,7 +260,7 @@ export default function PlumbingRepairPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Fluctuating water pressure, strange odors, or higher-than-usual water bills can all be
             signs of a deeper problem. Our experts inspect your whole system, explain the cause, and
-            offer the most cost-effective solution — whether that is a quick fix or a partial line
+            offer the most cost-effective solution, whether that is a quick fix or a partial line
             installation. From appliance repair to a leaking main line, {site.name} has you covered
             with friendly, knowledgeable service.
           </p>
@@ -326,7 +326,7 @@ export default function PlumbingRepairPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Plumbing repair by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We handle plumbing repairs across {site.serviceArea} —{' '}
+              We handle plumbing repairs across {site.serviceArea},{' '}
               {locations.filter((l) => plumbingRepairCopy[l.slug]).length} neighborhoods and counting. Find
               yours below for local detail on the plumbing issues common to homes in your area.
             </p>

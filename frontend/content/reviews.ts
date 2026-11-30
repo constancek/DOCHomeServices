@@ -56,7 +56,7 @@ const writtenReviews: Review[] = [
   },
   {
     name: 'Tom H.',
-    text: 'Austin was fantastic — friendly, informative, and easy to talk to.',
+    text: 'Austin was fantastic: friendly, informative, and easy to talk to.',
     when: 'Posted a week ago',
   },
   {

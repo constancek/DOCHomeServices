@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Ceiling Fan Installation',
-  description: `Ceiling fan installation and replacement across ${site.serviceArea} from ${site.name} — fan-rated mounting, safe wiring, and balanced, quiet operation by licensed electricians.`,
+  description: `Ceiling fan installation and replacement across ${site.serviceArea} from ${site.name}: fan-rated mounting, safe wiring, and balanced, quiet operation by licensed electricians.`,
   alternates: { canonical: '/services/ceiling-fan-installation' },
 });
 
@@ -27,7 +27,7 @@ const signs = [
 ];
 
 const process = [
-  { lead: 'Electrical Box Inspection', text: 'We confirm your ceiling box is rated for a fan — standard lighting boxes are often not designed to support the weight or motion.' },
+  { lead: 'Electrical Box Inspection', text: 'We confirm your ceiling box is rated for a fan, because standard lighting boxes are often not designed to support the weight or motion.' },
   { lead: 'Secure Mounting', text: 'We anchor the fan properly to prevent wobbling or vibration.' },
   { lead: 'Wiring & Connections', text: 'Our electricians complete all wiring safely and ensure compatibility with your wall switches and controls.' },
   { lead: 'Testing & Balancing', text: 'We test the fan at all speeds and adjust blade balance for smooth, quiet operation.' },
@@ -58,7 +58,7 @@ const winter = [
 
 
 const faqs = [
-  { q: 'Do you offer financing for ceiling fan installation?', a: 'Yes — we offer financing for qualifying homeowners, which is handy when you are combining a fan with other electrical work like lighting or a switch upgrade.' },
+  { q: 'Do you offer financing for ceiling fan installation?', a: 'Yes. We offer financing for qualifying homeowners, which is handy when you are combining a fan with other electrical work like lighting or a switch upgrade.' },
   { q: 'Is ceiling fan installation safe on vaulted or high ceilings?', a: 'Yes. We use proper extension (down) rods and fan-rated anchoring suited to the height and the fan’s weight, and we bring the right equipment to install safely on vaulted and high ceilings.' },
   { q: 'How do I choose the right ceiling fan size for my room?', a: 'Match the blade span to the room: larger rooms need wider blades, and ceiling height affects whether you need a down rod or a flush mount. We help you pick the right size and style for the space.' },
   { q: 'What should I do if my ceiling fan starts making noise?', a: 'Noise usually means loose mounting, unbalanced blades, or a worn motor. We can rebalance the blades, resecure the mount, or replace the fan if the motor is failing.' },
@@ -180,7 +180,7 @@ export default function CeilingFanPage() {
               Our Ceiling Fan Installation Process
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Ceiling fan installation requires more than mounting a fixture — the electrical box must
+              Ceiling fan installation requires more than mounting a fixture. The electrical box must
               support movement and weight, and wiring must be connected properly. Our process includes:
             </p>
             <ul className="mt-4 space-y-2">
@@ -231,7 +231,7 @@ export default function CeilingFanPage() {
           <h2 className="section-title text-brand-700">DIY or Professional Installers?</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Some homeowners consider hanging a ceiling fan themselves. It may seem straightforward, but
-            installation involves electrical wiring and structural support — mistakes can lead to
+            installation involves electrical wiring and structural support, and mistakes can lead to
             wobbling, noise, or safety hazards. Working with professional installers ensures:
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -257,7 +257,7 @@ export default function CeilingFanPage() {
           {/* Choosing */}
           <h2 className="mt-12 section-title text-brand-700">Choosing the Right Ceiling Fan</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Selecting the right fan involves more than design — proper sizing and placement directly
+            Selecting the right fan involves more than design, because proper sizing and placement directly
             affect performance. Consider:
           </p>
           <ul className="mt-4 space-y-2.5">
@@ -349,7 +349,7 @@ export default function CeilingFanPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Ceiling fan installation by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install and replace ceiling fans across {site.serviceArea} —{' '}
+              We install and replace ceiling fans across {site.serviceArea}:{' '}
               {locations.filter((l) => ceilingFanCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and ceilings in your area.
             </p>

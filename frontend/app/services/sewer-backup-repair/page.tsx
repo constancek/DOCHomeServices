@@ -13,7 +13,7 @@ import { sewerBackupRepairCopy } from '@/content/location-copy/sewer-backup-repa
 
 export const metadata: Metadata = withSocial({
   title: 'Sewer Backup Repair',
-  description: `Sewer backup repair across ${site.serviceArea} from ${site.name} — camera diagnosis, line clearing, and permanent repair. Same-day service, upfront pricing, no overtime fees.`,
+  description: `Sewer backup repair across ${site.serviceArea} from ${site.name}: camera diagnosis, line clearing, and permanent repair. Same-day service, upfront pricing, no overtime fees.`,
   alternates: { canonical: '/services/sewer-backup-repair' },
   openGraph: {
     title: 'Sewer Backup Repair',
@@ -43,7 +43,7 @@ const causes = [
 const faqs = [
   {
     q: 'What should I do right now if sewage is backing up?',
-    a: 'Stop running water anywhere in the house — no toilets, sinks, laundry, or dishwasher. Every gallon you send down adds to what comes up. Keep people and pets out of the affected area, since sewage backup is contaminated water, and call us. If it is actively rising and you can safely reach your main shutoff, close it.',
+    a: 'Stop running water anywhere in the house: no toilets, sinks, laundry, or dishwasher. Every gallon you send down adds to what comes up. Keep people and pets out of the affected area, since sewage backup is contaminated water, and call us. If it is actively rising and you can safely reach your main shutoff, close it.',
   },
   {
     q: 'Is a sewer backup covered by insurance?',
@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     q: 'Why does snaking the line only fix it for a few weeks?',
-    a: 'Because cabling cuts a channel through the blockage without removing what caused it. If roots, a grease layer, or a sagging section of pipe is the real problem, the line closes back up on the same schedule it did before. That is why we camera the line — so you can decide based on what is actually in there.',
+    a: 'Because cabling cuts a channel through the blockage without removing what caused it. If roots, a grease layer, or a sagging section of pipe is the real problem, the line closes back up on the same schedule it did before. That is why we camera the line, so you can decide based on what is actually in there.',
   },
   {
     q: 'Do you have to dig up my yard?',
@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: 'How much does sewer backup repair cost?',
-    a: 'It ranges enormously — clearing a root blockage is a different job from replacing a collapsed section under a driveway. We will not quote a number over the phone and then change it at the house. You get a written flat-rate price after we have seen the line, and you approve it before any work starts.',
+    a: 'It ranges enormously. Clearing a root blockage is a different job from replacing a collapsed section under a driveway. We will not quote a number over the phone and then change it at the house. You get a written flat-rate price after we have seen the line, and you approve it before any work starts.',
   },
   {
     q: 'Can I clean up the sewage myself?',
@@ -281,7 +281,7 @@ export default function SewerBackupRepairPage() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
               Stop running water, then call. We camera the line, show you what is in it, and price
-              the repair before we start — including telling you when the problem is the city&rsquo;s
+              the repair before we start, including telling you when the problem is the city&rsquo;s
               and not yours.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -303,7 +303,7 @@ export default function SewerBackupRepairPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Sewer backup repair by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We camera, clear, and repair backed-up sewer lines across {site.serviceArea} —{' '}
+              We camera, clear, and repair backed-up sewer lines across {site.serviceArea}:{' '}
               {locations.filter((l) => sewerBackupRepairCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on your area.
             </p>

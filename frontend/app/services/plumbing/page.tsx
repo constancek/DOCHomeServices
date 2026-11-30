@@ -34,8 +34,8 @@ const warningSigns = [
 const faqs = [
   { q: 'What kind of financing options are available for plumbing services?', a: `We know plumbing repairs and installations can be a big investment, so we offer financing with quick approvals and flexible terms. There is no minimum purchase required, which makes it easier to get the plumbing work your home needs across ${site.serviceArea}.` },
   { q: 'What is one of the most common problems with pipes?', a: 'One of the most common is clogged drains. Hair, grease, and other debris build up over time, slowing the flow and eventually causing a full blockage. If you notice a slow drain or gurgling sounds, it is best to call a plumber before it turns into a bigger issue.' },
-  { q: 'What is the life expectancy of plumbing in a house?', a: 'It depends on the material — copper supply lines often last 50 to 80 years, while older galvanized steel lasts far less. Water quality and regular maintenance also affect how long a system lasts. If your home is reaching those age limits, it may be time to consider replacement before problems start.' },
-  { q: 'How do you check if a drain pipe is clogged?', a: 'A quick check is to run water through the pipe and watch how it drains. Slow drainage or gurgling sounds are clear signs of a blockage, and foul odors can point to trapped debris. If more than one fixture is affected, the clog is likely deeper in the line — a good time to call a plumber to clear it.' },
+  { q: 'What is the life expectancy of plumbing in a house?', a: 'It depends on the material. Copper supply lines often last 50 to 80 years, while older galvanized steel lasts far less. Water quality and regular maintenance also affect how long a system lasts. If your home is reaching those age limits, it may be time to consider replacement before problems start.' },
+  { q: 'How do you check if a drain pipe is clogged?', a: 'A quick check is to run water through the pipe and watch how it drains. Slow drainage or gurgling sounds are clear signs of a blockage, and foul odors can point to trapped debris. If more than one fixture is affected, the clog is likely deeper in the line, and that is a good time to call a plumber to clear it.' },
   { q: 'Can a plumber help with low water pressure?', a: 'Yes. Low water pressure can be caused by clogged pipes, sediment buildup in your water heater, a failing pressure regulator, or leaks in your plumbing system. We assess the situation and recommend the right solution to restore proper water flow throughout your home.' },
 ];
 
@@ -72,7 +72,7 @@ export default function PlumbingPage() {
       <PageHero
         eyebrow="Plumbing"
         title={`Plumbing Services in ${site.serviceArea}`}
-        description="From a dripping faucet to a full repipe, our licensed plumbers handle it all — with upfront pricing and same-day service."
+        description="From a dripping faucet to a full repipe, our licensed plumbers handle it all, with upfront pricing and same-day service."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Services', href: '/services' }, { label: 'Plumbing' }]}
       />
 
@@ -105,8 +105,8 @@ export default function PlumbingPage() {
             and quote a flat rate you approve before any work begins.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We handle the full range of residential plumbing — from the small annoyances to the big
-            projects — and we treat your home with respect, cleaning up before we leave. No hourly
+            We handle the full range of residential plumbing, from the small annoyances to the big
+            projects, and we treat your home with respect, cleaning up before we leave. No hourly
             surprises, and no overtime fees on evenings or weekends.
           </p>
 
@@ -172,7 +172,7 @@ export default function PlumbingPage() {
               What to Expect From Our Plumbers
             </h2>
             <p className="mt-3 text-sm text-white/90">
-              A licensed plumber arrives on time and starts by understanding the problem — not just
+              A licensed plumber arrives on time and starts by understanding the problem, not just
               the symptom. We diagnose the real cause, explain what we found, and give you a clear,
               flat-rate price before any work begins.
             </p>
@@ -190,7 +190,7 @@ export default function PlumbingPage() {
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             When it comes to plumbing installation, you want a team you can trust to get it right the
             first time. {site.name} provides professional installation for homeowners across{' '}
-            {site.serviceArea}, handled by licensed plumbers with years of experience — from
+            {site.serviceArea}, handled by licensed plumbers with years of experience, from
             brand-new fixtures and lines to upgrades for an aging system.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">

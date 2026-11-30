@@ -10,7 +10,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Drain Services',
-  description: `Professional drain services across ${site.serviceArea} from ${site.name} — drain cleaning, clog clearing, drain installation, and replacement. Upfront pricing, same-day service.`,
+  description: `Professional drain services across ${site.serviceArea} from ${site.name}: drain cleaning, clog clearing, drain installation, and replacement. Upfront pricing, same-day service.`,
   alternates: { canonical: '/services/drains' },
 });
 
@@ -51,7 +51,7 @@ const installTypes = [
 
 const faqs = [
   { q: 'What causes frequent drain clogs?', a: 'Most recurring clogs come from grease, soap scum, hair, and food debris building up inside the pipe over time. Routine cleaning clears that buildup before it turns into a full blockage.' },
-  { q: 'Is it safe to use chemical drain cleaners?', a: 'We generally advise against them. Harsh chemical cleaners can corrode pipes over time — especially older galvanized or cast-iron lines — and often only punch a hole through the clog rather than clearing it. Professional cleaning is safer and far more thorough.' },
+  { q: 'Is it safe to use chemical drain cleaners?', a: 'We generally advise against them. Harsh chemical cleaners can corrode pipes over time, especially older galvanized or cast-iron lines, and often only punch a hole through the clog rather than clearing it. Professional cleaning is safer and far more thorough.' },
   { q: 'How do I know if I need professional drain cleaning services?', a: 'Watch for slow drains, recurring clogs, bad odors, or gurgling noises. If more than one fixture is affected at once, the problem is likely deeper in the main line and worth a professional look.' },
   { q: 'What is the best way to prevent clogged drains?', a: 'Keep grease and food waste out of the drain, use strainers in sinks and tubs, never flush wipes, and schedule a cleaning about once a year. Those habits prevent most of the clogs we are called out for.' },
   { q: 'What is the difference between hydro jetting and a drain snake?', a: 'A drain snake or auger is great for clearing a single, localized clog. Hydro jetting uses high-pressure water to scour the entire inside of the pipe, which is the better choice for stubborn, recurring, or grease-heavy blockages.' },
@@ -91,7 +91,7 @@ export default function DrainsPage() {
       <PageHero
         eyebrow="Plumbing"
         title={`Drain Services in ${site.serviceArea}`}
-        description="Slow drain, stubborn clog, or a backup? Our licensed plumbers clear it fast and find the real cause — with upfront pricing and same-day service."
+        description="Slow drain, stubborn clog, or a backup? Our licensed plumbers clear it fast and find the real cause, with upfront pricing and same-day service."
         crumbs={[
           { label: 'Home', href: '/' },
           { label: 'Services', href: '/services' },
@@ -113,7 +113,7 @@ export default function DrainsPage() {
             Professional Drain Services
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A store-bought bottle of drain cleaner is a short-term patch — it rarely clears the whole
+            A store-bought bottle of drain cleaner is a short-term patch. It rarely clears the whole
             clog and can damage your pipes. {site.name} provides professional drain services for
             homeowners across {site.serviceArea}, clearing the blockage completely and using a camera
             inspection to find what caused it. The result is a lasting fix, not a clog that comes back
@@ -121,7 +121,7 @@ export default function DrainsPage() {
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             From a single slow sink to a main line that keeps backing up, our licensed plumbers handle
-            it with upfront, flat-rate pricing you approve before we start — and we clean up before we
+            it with upfront, flat-rate pricing you approve before we start, and we clean up before we
             leave.
           </p>
 
@@ -132,7 +132,7 @@ export default function DrainsPage() {
               <li key={b.lead} className="flex items-start gap-2.5 text-[17px] leading-relaxed text-ink/75">
                 <Icon name="check" className="mt-0.5 h-5 w-5 flex-shrink-0 text-lime-500" />
                 <span>
-                  <span className="font-semibold text-brand-800">{b.lead}</span> — {b.text}
+                  <span className="font-semibold text-brand-800">{b.lead}:</span> {b.text}
                 </span>
               </li>
             ))}
@@ -183,15 +183,15 @@ export default function DrainsPage() {
                 <li key={s.lead} className="flex gap-2.5 text-base leading-relaxed text-white/90">
                   <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-white" />
                   <span>
-                    <span className="font-bold text-white">{s.lead}</span> — {s.text}
+                    <span className="font-bold text-white">{s.lead}:</span> {s.text}
                   </span>
                 </li>
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               If you notice any of these signs, it is worth having a professional inspect your
-              plumbing as soon as possible. Our team uses advanced diagnostic tools — including drain
-              cameras and leak detection equipment — to pinpoint exactly where the damage is and
+              plumbing as soon as possible. Our team uses advanced diagnostic tools, including drain
+              cameras and leak detection equipment, to pinpoint exactly where the damage is and
               whether a repair or full replacement is the better option. Do not wait for a complete
               drain failure; a timely inspection can save you from larger plumbing emergencies down
               the line.
@@ -208,7 +208,7 @@ export default function DrainsPage() {
               Drain Installation
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              A drain installation is not a DIY task — especially if you want peak performance from
+              A drain installation is not a DIY task, especially if you want peak performance from
               your plumbing, with no leaks or breakdowns, for years to come. Trust our professional
               plumbers to do the job right the first time; the money you spend is well worth the
               stress and inconvenience you save down the line.
@@ -244,7 +244,7 @@ export default function DrainsPage() {
           <h2 className="section-title text-brand-700">Cost of Drain Replacement</h2>
           <div className="mt-4 space-y-4 text-[17px] leading-relaxed text-ink/75">
             <p>
-              The cost of drain replacement varies depending on a few key factors — the length of
+              The cost of drain replacement varies depending on a few key factors: the length of
               pipe that needs replacing, the materials used, and how accessible the affected area is.
               Replacing a short section of drain under a sink costs far less than installing a new main
               line that runs beneath the foundation.
@@ -257,7 +257,7 @@ export default function DrainsPage() {
             </p>
             <p>
               Our plumbers always start with a detailed inspection to pinpoint the issue, then give
-              you an upfront estimate — no surprises, just honest, transparent pricing. If your drain
+              you an upfront estimate. No surprises, just honest, transparent pricing. If your drain
               system needs full replacement, we explain every step so you know exactly what you are
               paying for and why.
             </p>
@@ -316,7 +316,7 @@ export default function DrainsPage() {
                 Bathroom Drain Installations
               </h2>
               <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-                Bathrooms pack more drains into one space than anywhere else in the house — sinks,
+                Bathrooms pack more drains into one space than anywhere else in the house: sinks,
                 showers, tubs, toilets, and floor drains all tie into the same lines. We install and
                 replace each of them to code, sizing and venting everything correctly so it drains
                 fast and stays clog-free, whether you are updating a single fixture or remodeling the
@@ -328,7 +328,7 @@ export default function DrainsPage() {
                 Kitchen Sink Repairs &amp; Installations
               </h2>
               <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-                Kitchen drains take the most abuse — grease, food scraps, and soap build up faster
+                Kitchen drains take the most abuse. Grease, food scraps, and soap build up faster
                 here than anywhere else. We clear slow and clogged kitchen drains, install new sink
                 and garbage-disposal lines, and handle the plumbing for a remodel or a new appliance,
                 so your kitchen drains cleanly and quietly.

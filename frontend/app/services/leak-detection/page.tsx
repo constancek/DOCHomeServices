@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Leak Detection',
-  description: `Professional leak detection across ${site.serviceArea} from ${site.name} — find hidden water and slab leaks fast with acoustic, thermal, and camera tools, without tearing up your home. Same-day service.`,
+  description: `Professional leak detection across ${site.serviceArea} from ${site.name}. Find hidden water and slab leaks fast with acoustic, thermal, and camera tools, without tearing up your home. Same-day service.`,
   alternates: { canonical: '/services/leak-detection' },
 });
 
@@ -28,7 +28,7 @@ const benefits = [
 const uncover = [
   { lead: 'Unexplained water bills', text: 'a sudden spike without any increase in usage can point to a hidden leak.' },
   { lead: 'Damp or discolored walls', text: 'moisture stains or peeling paint can mean water seeping through the walls.' },
-  { lead: 'Mold or mildew growth', text: 'persistent dampness gives mold a place to grow — and poses a health risk.' },
+  { lead: 'Mold or mildew growth', text: 'persistent dampness gives mold a place to grow and poses a health risk.' },
   { lead: 'Musty odors', text: 'a constant musty smell often signals hidden moisture somewhere nearby.' },
   { lead: 'Sounds of running water', text: 'hearing water when every tap is off can mean a leak inside the system.' },
 ];
@@ -44,17 +44,17 @@ const expectSteps = [
     title: 'Advanced Detection Tools',
     intro: 'Once we understand the situation, we bring in state-of-the-art detection tools, including:',
     bullets: ['Acoustic leak-detection sensors', 'Thermal imaging cameras', 'Moisture meters', 'Tools for locating slab leaks and hidden lines'],
-    outro: 'This pinpoints the exact location with minimal disruption — no extensive demolition and no guessing — whether it is a bathroom leak, a slab leak, or a stubborn kitchen leak. For homes with smart systems, we can also help set up water-leak monitors to catch future problems early.',
+    outro: 'This pinpoints the exact location with minimal disruption (no extensive demolition and no guessing), whether it is a bathroom leak, a slab leak, or a stubborn kitchen leak. For homes with smart systems, we can also help set up water-leak monitors to catch future problems early.',
   },
   {
     title: 'Straight Talk About What We Found',
-    intro: 'After locating the leak, we explain in plain terms what it is — from a leaking water line to a faulty toilet fill valve — and the risk of leaving it alone. We walk through every repair option, from a quick patch to replacing a damaged pipe, so you can make an informed decision fast. That transparency matters most during an emergency, when time is critical.',
+    intro: 'After locating the leak, we explain in plain terms what it is, from a leaking water line to a faulty toilet fill valve, and the risk of leaving it alone. We walk through every repair option, from a quick patch to replacing a damaged pipe, so you can make an informed decision fast. That transparency matters most during an emergency, when time is critical.',
     bullets: [],
     outro: '',
   },
   {
     title: 'Repair Solutions That Fit Your Home',
-    intro: 'Finding the leak is only half the job. For smaller issues — toilet leaks, kitchen leaks, or minor water-line problems — we can often repair them on the same visit. For larger problems like slab or basement leaks, we provide a clear repair plan and schedule the work quickly, so your home gets back to normal with as little water damage and disruption as possible.',
+    intro: 'Finding the leak is only half the job. For smaller issues (toilet leaks, kitchen leaks, or minor water-line problems), we can often repair them on the same visit. For larger problems like slab or basement leaks, we provide a clear repair plan and schedule the work quickly, so your home gets back to normal with as little water damage and disruption as possible.',
     bullets: [],
     outro: '',
   },
@@ -70,9 +70,9 @@ const emergencyScenarios = [
 
 
 const faqs = [
-  { q: 'How does a leak detection service work?', a: 'We use non-invasive tools — acoustic listening devices, thermal imaging, moisture meters, pressure tests, and pipe cameras — to pinpoint a leak’s exact location before opening anything up, so the repair is targeted and the mess is minimal.' },
+  { q: 'How does a leak detection service work?', a: 'We use non-invasive tools (acoustic listening devices, thermal imaging, moisture meters, pressure tests, and pipe cameras) to pinpoint a leak’s exact location before opening anything up, so the repair is targeted and the mess is minimal.' },
   { q: 'What are the signs I might need water leak detection?', a: 'Watch for an unexplained jump in your water bill, stains or discoloration, mold or a musty smell, the sound of running water when nothing is on, low pressure, or warm and damp spots on the floor.' },
-  { q: 'Can small leaks really cause big damage?', a: 'Yes. A slow, hidden leak can rot framing, ruin drywall and flooring, and grow mold over weeks or months — while wasting thousands of gallons of water. Finding it early is far cheaper than the repairs that follow.' },
+  { q: 'Can small leaks really cause big damage?', a: 'Yes. A slow, hidden leak can rot framing, ruin drywall and flooring, and grow mold over weeks or months, while wasting thousands of gallons of water. Finding it early is far cheaper than the repairs that follow.' },
   { q: 'Do you offer emergency leak detection services?', a: 'Yes. We are on call 7 days a week for active leaks, flooding, and suspected slab leaks, and we reach most homes the same day.' },
   { q: 'What areas of my home are most susceptible to leaks?', a: 'The most common spots are under slabs, behind walls, under sinks and toilets, at the water heater, along supply lines, and in outdoor or irrigation lines. We check them all.' },
 ];
@@ -153,7 +153,7 @@ export default function LeakDetectionPage() {
               <li key={b.lead} className="flex items-start gap-2.5 text-[17px] leading-relaxed text-ink/75">
                 <Icon name="check" className="mt-0.5 h-5 w-5 flex-shrink-0 text-lime-500" />
                 <span>
-                  <span className="font-semibold text-brand-800">{b.lead}</span> — {b.text}
+                  <span className="font-semibold text-brand-800">{b.lead}</span>: {b.text}
                 </span>
               </li>
             ))}
@@ -201,14 +201,14 @@ export default function LeakDetectionPage() {
               Water Leak Detection Experts
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Leaks do not just waste water — they eat away at your floors, ruin drywall, and create
+              Leaks do not just waste water. They eat away at your floors, ruin drywall, and create
               the perfect conditions for mold. That is why our team takes water leak detection
               seriously. Every technician is trained to look past the obvious and find the source of
               the issue before it gets worse.
             </p>
             <p className="mt-4 text-base leading-relaxed text-white/90">
               That reputation does not happen by accident. It comes from paying attention to the small
-              stuff, showing up on time, and keeping our word — and homeowners across {site.serviceArea}{' '}
+              stuff, showing up on time, and keeping our word, and homeowners across {site.serviceArea}{' '}
               tell us again and again that the way we care is what sets us apart.
             </p>
           </div>
@@ -244,7 +244,7 @@ export default function LeakDetectionPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">What to Expect During Professional Leak Detection</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Hidden leaks can do serious damage — warped wood, cracked concrete, mold, and higher water
+            Hidden leaks can do serious damage: warped wood, cracked concrete, mold, and higher water
             bills. Whether it is a dripping faucet, a toilet leak, a kitchen leak, or a slab leak,
             finding the source quickly is critical. Our leak detection across {site.serviceArea} is
             built around speed, accuracy, and reliable results, with same-day and emergency service so
@@ -361,7 +361,7 @@ export default function LeakDetectionPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Leak detection by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We find hidden leaks across {site.serviceArea} —{' '}
+              We find hidden leaks across {site.serviceArea}:{' '}
               {locations.filter((l) => leakDetectionCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and plumbing in your area.
             </p>

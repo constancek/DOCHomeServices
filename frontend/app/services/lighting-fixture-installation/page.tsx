@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Light Fixture Installation',
-  description: `Light fixture installation across ${site.serviceArea} from ${site.name} — kitchen, bathroom, dining, pendant, and ceiling fixtures installed and replaced by licensed electricians.`,
+  description: `Light fixture installation across ${site.serviceArea} from ${site.name}: kitchen, bathroom, dining, pendant, and ceiling fixtures installed and replaced by licensed electricians.`,
   alternates: { canonical: '/services/lighting-fixture-installation' },
 });
 
@@ -57,7 +57,7 @@ const faqs = [
   { q: 'Can you replace existing lighting fixtures?', a: 'Yes. Our electricians provide light fixture replacement services for outdated or damaged fixtures.' },
   { q: 'Do you offer energy-efficient lighting options?', a: 'Yes. Many modern lighting fixtures support LED bulbs that provide strong brightness while using less electricity.' },
   { q: 'How long will light fixture installation take?', a: 'Most installations can be completed during a single service visit, depending on the number of fixtures and electrical connections involved.' },
-  { q: 'Should you DIY or hire a professional to install light fixtures?', a: 'Replacing a light for a similar one on an existing box is a reasonable DIY job if you are confident at the panel. Call someone when the box is not rated for the weight — a heavy fixture or anything with a fan needs a fan-rated box, not a standard one — when there is no ground wire in an older ceiling, or when you are adding a fixture where none existed. That last one needs a permit in most jurisdictions here.' },
+  { q: 'Should you DIY or hire a professional to install light fixtures?', a: 'Replacing a light for a similar one on an existing box is a reasonable DIY job if you are confident at the panel. Call someone when the box is not rated for the weight (a heavy fixture or anything with a fan needs a fan-rated box, not a standard one), when there is no ground wire in an older ceiling, or when you are adding a fixture where none existed. That last one needs a permit in most jurisdictions here.' },
 ];
 
 const serviceSchema = {
@@ -179,7 +179,7 @@ export default function LightingFixtureInstallationPage() {
               ))}
             </ul>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Many homeowners combine multiple fixture types in the same room — a kitchen may include
+              Many homeowners combine multiple fixture types in the same room. A kitchen may include
               overhead lighting along with pendant fixtures above the island. This layered approach
               improves visibility and adds visual interest.
             </p>
@@ -367,7 +367,7 @@ export default function LightingFixtureInstallationPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Light fixture installation by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install and replace light fixtures across {site.serviceArea} —{' '}
+              We install and replace light fixtures across {site.serviceArea}:{' '}
               {locations.filter((l) => lightingFixtureCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes in your area.
             </p>

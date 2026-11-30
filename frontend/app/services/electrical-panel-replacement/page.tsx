@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Electrical Panel Replacement',
-  description: `Electrical panel replacement and repair across ${site.serviceArea} from ${site.name} — breaker panel upgrades and fuse-box replacements by licensed electricians, with minimal disruption.`,
+  description: `Electrical panel replacement and repair across ${site.serviceArea} from ${site.name}: breaker panel upgrades and fuse-box replacements by licensed electricians, with minimal disruption.`,
   alternates: { canonical: '/services/electrical-panel-replacement' },
 });
 
@@ -38,7 +38,7 @@ const faqs = [
   { q: 'How long does an electrical panel typically last?', a: 'Most panels last 25–40 years, depending on use and environmental conditions. A panel near or past that range should be evaluated by a licensed electrician, especially if other warning signs are present.' },
   { q: 'Can I replace the electrical panel myself?', a: 'No. Panel replacement involves high-voltage work and must comply with safety codes. It should only be done by a licensed electrician to avoid electrical hazards, code violations, and insurance issues.' },
   { q: 'How much does panel replacement cost?', a: 'Costs vary depending on panel size, amperage, permits, and any required upgrades to the wiring or meter. We provide a clear, upfront quote after assessing your system.' },
-  { q: 'Will a new electrical panel help with insurance or resale value?', a: 'Yes. Many insurers require updated panels to maintain coverage, and a modern panel can be a selling point for buyers — especially when it replaces an outdated or unsafe one.' },
+  { q: 'Will a new electrical panel help with insurance or resale value?', a: 'Yes. Many insurers require updated panels to maintain coverage, and a modern panel can be a selling point for buyers, especially when it replaces an outdated or unsafe one.' },
 ];
 
 const serviceSchema = {
@@ -158,7 +158,7 @@ export default function ElectricalPanelReplacementPage() {
             </p>
             <p className="mt-3 text-base leading-relaxed text-white/90">
               Second, a new panel can increase the value of your home and is a selling point for buyers.
-              When your electrical system is safer, you’ll also experience fewer problems down the line —
+              When your electrical system is safer, you’ll also experience fewer problems down the line,
               saving you time and money on repairs.
             </p>
           </div>
@@ -196,7 +196,7 @@ export default function ElectricalPanelReplacementPage() {
           <h2 className="mt-12 section-title text-brand-700">Electrical Panel Repair</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             If a full replacement isn’t necessary, panel repair may be the right option. Often, smaller
-            issues can be resolved without replacing the entire panel — replacing individual breakers,
+            issues can be resolved without replacing the entire panel. Replacing individual breakers,
             fixing wiring, or addressing a specific fault might be enough to restore your system.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -231,8 +231,8 @@ export default function ElectricalPanelReplacementPage() {
             technology.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            We guide you through the entire process — from the initial consultation to the final
-            installation — making sure everything runs smoothly.
+            We guide you through the entire process, from the initial consultation to the final
+            installation, making sure everything runs smoothly.
           </p>
 
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for Panel Replacement</h2>
@@ -287,7 +287,7 @@ export default function ElectricalPanelReplacementPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Electrical panel replacement by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We replace and upgrade electrical panels across {site.serviceArea} —{' '}
+              We replace and upgrade electrical panels across {site.serviceArea},{' '}
               {locations.filter((l) => panelReplacementCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and electrical loads in your area.
             </p>

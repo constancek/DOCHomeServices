@@ -13,12 +13,12 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Faucet Repair & Replacement',
-  description: `Faucet repair and replacement across ${site.serviceArea} from ${site.name} — stop drips, fix low pressure, and install new kitchen and bathroom faucets. Upfront pricing, same-day service.`,
+  description: `Faucet repair and replacement across ${site.serviceArea} from ${site.name}. Stop drips, fix low pressure, and install new kitchen and bathroom faucets. Upfront pricing, same-day service.`,
   alternates: { canonical: '/services/faucet-repair-replacement' },
 });
 
 const benefits = [
-  { lead: 'Stop wasting water', text: 'a steady drip can waste thousands of gallons a year — and run up your bill — until it is fixed.' },
+  { lead: 'Stop wasting water', text: 'a steady drip can waste thousands of gallons a year, and run up your bill, until it is fixed.' },
   { lead: 'Protect your cabinets and floors', text: 'a slow leak under the sink quietly damages cabinetry and subfloor before you notice it.' },
   { lead: 'Better pressure and flow', text: 'we clear or replace worn parts so your faucet runs the way it should again.' },
   { lead: 'An upgraded look', text: 'a new fixture is one of the easiest, most affordable ways to refresh a kitchen or bath.' },
@@ -48,18 +48,18 @@ const diyTips = [
 ];
 
 const process = [
-  { step: '1', title: 'Assessing Your Needs', text: 'We start by inspecting your existing faucet and understanding your goals — whether you need a kitchen faucet repair, a bathroom faucet installation, or an emergency fix.' },
+  { step: '1', title: 'Assessing Your Needs', text: 'We start by inspecting your existing faucet and understanding your goals, whether you need a kitchen faucet repair, a bathroom faucet installation, or an emergency fix.' },
   { step: '2', title: 'Removing the Old Faucet', text: 'The old fixture is carefully removed and the area is prepped to prevent leaks and water damage and to ensure a clean installation.' },
-  { step: '3', title: 'Installing Your Faucet', text: 'We install your new or repaired faucet to the manufacturer’s specs, test the water flow, and make sure everything works perfectly — from a kitchen install to a bathtub replacement.' },
+  { step: '3', title: 'Installing Your Faucet', text: 'We install your new or repaired faucet to the manufacturer’s specs, test the water flow, and make sure everything works perfectly, from a kitchen install to a bathtub replacement.' },
 ];
 
 
 const faqs = [
   { q: 'How do I know if I need faucet repair in my home?', a: 'If a faucet drips, leaks, has low pressure, or is hard to turn, it likely needs attention. A new washer or cartridge fixes many issues; we will tell you honestly whether a simple repair will hold or a replacement is the better value.' },
   { q: 'What causes a dripping faucet?', a: 'Most drips come from worn-out washers, O-rings, or cartridges inside the faucet, or from corrosion and mineral buildup on the valve seat. These wear out with normal use and are usually a quick fix.' },
-  { q: 'What should I do if my faucet has low water pressure?', a: 'Start by unscrewing the aerator at the tip and clearing any sediment. If pressure is still low, the cause may be a clogged cartridge, a partially closed shutoff, or a larger supply issue — we can diagnose it quickly.' },
-  { q: 'Is faucet replacement a good investment for my home?', a: 'Often, yes. If a faucet is old, corroded, or repeatedly failing, a new fixture stops the repeated repairs, saves water, and refreshes the look of the room — usually for a modest cost.' },
-  { q: 'What types of faucets do you install?', a: 'We install all common types — kitchen faucets with pull-down sprayers, bathroom sink faucets, tub and shower fixtures, and touchless or single-handle models — in just about any finish or brand.' },
+  { q: 'What should I do if my faucet has low water pressure?', a: 'Start by unscrewing the aerator at the tip and clearing any sediment. If pressure is still low, the cause may be a clogged cartridge, a partially closed shutoff, or a larger supply issue. We can diagnose it quickly.' },
+  { q: 'Is faucet replacement a good investment for my home?', a: 'Often, yes. If a faucet is old, corroded, or repeatedly failing, a new fixture stops the repeated repairs, saves water, and refreshes the look of the room, usually for a modest cost.' },
+  { q: 'What types of faucets do you install?', a: 'We install all common types (kitchen faucets with pull-down sprayers, bathroom sink faucets, tub and shower fixtures, and touchless or single-handle models) in just about any finish or brand.' },
 ];
 
 const serviceSchema = {
@@ -128,7 +128,7 @@ export default function FaucetPage() {
               <li key={b.lead} className="flex items-start gap-2.5 text-[17px] leading-relaxed text-ink/75">
                 <Icon name="check" className="mt-0.5 h-5 w-5 flex-shrink-0 text-lime-500" />
                 <span>
-                  <span className="font-semibold text-brand-800">{b.lead}</span> — {b.text}
+                  <span className="font-semibold text-brand-800">{b.lead}:</span> {b.text}
                 </span>
               </li>
             ))}
@@ -150,7 +150,7 @@ export default function FaucetPage() {
               Signs You Need Faucet Replacement
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Sometimes a repair is all it takes — but these signs usually mean a faucet is past its
+              Sometimes a repair is all it takes, but these signs usually mean a faucet is past its
               prime and a replacement will save you money in the long run:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
@@ -181,7 +181,7 @@ export default function FaucetPage() {
             <p className="mt-4 text-base leading-relaxed text-white/90">
               Once the new fixture is in place, all connections are securely tightened and tested for
               leaks. Water flow and operation are checked to confirm proper performance, and the work
-              area is cleaned before the service is complete — protecting your plumbing system and
+              area is cleaned before the service is complete, protecting your plumbing system and
               making sure your faucet is ready for everyday use.
             </p>
           </div>
@@ -328,7 +328,7 @@ export default function FaucetPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Faucet repair & replacement by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repair and replace faucets across {site.serviceArea} —{' '}
+              We repair and replace faucets across {site.serviceArea},{' '}
               {locations.filter((l) => faucetCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the faucet issues common in your area.
             </p>

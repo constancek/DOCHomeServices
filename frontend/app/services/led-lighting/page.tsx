@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'LED Light Installation',
-  description: `LED light installation across ${site.serviceArea} from ${site.name} — recessed, under-cabinet, and strip LED lighting installed by licensed electricians for efficiency and comfort.`,
+  description: `LED light installation across ${site.serviceArea} from ${site.name}: recessed, under-cabinet, and strip LED lighting installed by licensed electricians for efficiency and comfort.`,
   alternates: { canonical: '/services/led-lighting' },
 });
 
@@ -46,11 +46,11 @@ const designOptions = [
 
 
 const faqs = [
-  { q: 'What is LED lighting, and how does it work?', a: 'LED stands for light-emitting diode: current passes through a semiconductor and it emits light directly, rather than heating a filament until it glows. That is the whole reason for the efficiency — an incandescent bulb spent most of its energy as heat and gave you light as a side effect.' },
+  { q: 'What is LED lighting, and how does it work?', a: 'LED stands for light-emitting diode: current passes through a semiconductor and it emits light directly, rather than heating a filament until it glows. That is the whole reason for the efficiency: an incandescent bulb spent most of its energy as heat and gave you light as a side effect.' },
   { q: 'How does LED lighting save energy?', a: 'They convert far more of the electricity into light instead of heat, which is where an incandescent bulb lost most of it. One thing to watch when switching over: an older dimmer built for incandescent loads often buzzes or makes LEDs flicker, because it was designed for a much heavier load. The fix is an LED-compatible dimmer, and it is a small job rather than a mystery fault.' },
   { q: 'Where do you install LED lights?', a: 'LED lighting can be installed in kitchens, living rooms, hallways, basements, garages, and other indoor spaces. They are also commonly used for recessed lighting and under-cabinet lighting.' },
   { q: 'How much do LED lights cost?', a: 'Fixtures themselves are inexpensive now; the cost is in the labour and any wiring involved. Worth saying plainly: swapping bulbs for LED equivalents is something you can do yourself in an afternoon and we would not charge you to watch. Where it becomes our job is recessed housings, under-cabinet runs, new circuits, or dimmers that need changing to work with LED.' },
-  { q: 'How can I customize LED lighting for my home?', a: 'The one that changes how a room feels is colour temperature. Around 2700K is the warm light people expect in living rooms and bedrooms; 3000K suits kitchens and bathrooms; 4000K and above reads cool and belongs in a garage or workshop rather than a lounge. For kitchens also look at colour rendering — a high-CRI lamp is the difference between food looking appetising and looking grey.' },
+  { q: 'How can I customize LED lighting for my home?', a: 'The one that changes how a room feels is colour temperature. Around 2700K is the warm light people expect in living rooms and bedrooms; 3000K suits kitchens and bathrooms; 4000K and above reads cool and belongs in a garage or workshop rather than a lounge. For kitchens also look at colour rendering. A high-CRI lamp is the difference between food looking appetising and looking grey.' },
 ];
 
 const serviceSchema = {
@@ -341,7 +341,7 @@ export default function LedLightingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">LED lighting by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install LED lighting across {site.serviceArea} —{' '}
+              We install LED lighting across {site.serviceArea}:{' '}
               {locations.filter((l) => ledLightingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and rooms in your area.
             </p>

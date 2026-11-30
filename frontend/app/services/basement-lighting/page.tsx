@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Basement Lighting Installation',
-  description: `Basement lighting installation across ${site.serviceArea} from ${site.name} — recessed and LED basement lighting installed by licensed electricians to brighten finished and unfinished spaces.`,
+  description: `Basement lighting installation across ${site.serviceArea} from ${site.name}: recessed and LED basement lighting installed by licensed electricians to brighten finished and unfinished spaces.`,
   alternates: { canonical: '/services/basement-lighting' },
 });
 
@@ -54,7 +54,7 @@ const proBenefits = [
 
 const faqs = [
   { q: 'What types of basement lighting options do you offer?', a: 'We install recessed lighting, LED basement lights, ceiling fixtures, and other lighting solutions designed for basement spaces.' },
-  { q: 'Can I install basement lights myself?', a: 'For a like-for-like fixture swap on an existing circuit, plenty of homeowners manage it, and we are not going to pretend otherwise. Where it stops being a DIY job is adding circuits, cutting into a finished ceiling, or wiring in a damp basement — fixtures there need the right damp rating and the circuit may need GFCI protection. That work wants a permit and an inspection in most jurisdictions here.' },
+  { q: 'Can I install basement lights myself?', a: 'For a like-for-like fixture swap on an existing circuit, plenty of homeowners manage it, and we are not going to pretend otherwise. Where it stops being a DIY job is adding circuits, cutting into a finished ceiling, or wiring in a damp basement. Fixtures there need the right damp rating and the circuit may need GFCI protection. That work wants a permit and an inspection in most jurisdictions here.' },
   { q: 'Will upgrading my basement lighting increase my home’s value?', a: 'Lighting on its own does not move an appraisal much. What it does is make a finished basement read as usable living space rather than storage, and that is what buyers actually respond to. If the basement is unfinished, spend the money on lighting you will enjoy rather than on resale.' },
   { q: 'Do you handle wiring and electrical work as part of the installation?', a: 'Yes. Our electricians complete all required electrical work, including wiring and fixture installation.' },
   { q: 'How long will the installation take?', a: 'Most basement lighting installations are done within a day, depending on the number of fixtures and the layout of the space. An unfinished ceiling is quicker than one we have to work above or open up.' },
@@ -369,7 +369,7 @@ export default function BasementLightingPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Basement lighting by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install basement lighting across {site.serviceArea} —{' '}
+              We install basement lighting across {site.serviceArea},{' '}
               {locations.filter((l) => basementLightingCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on the homes and basements in your area.
             </p>

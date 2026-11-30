@@ -62,9 +62,9 @@ const replaceIf = [
 
 const faqs = [
   { q: 'What shortens the life of a water heater?', a: 'The biggest factors are sediment and scale buildup from hard water, water pressure that is set too high, skipped annual flushes, and corrosion once the anode rod wears out. Routine maintenance addresses most of them.' },
-  { q: 'How long does it take to remove and install a hot water heater?', a: 'A standard tank-for-tank swap usually takes a few hours. Switching to tankless, relocating the unit, or upgrading gas or venting takes longer — we will give you a clear time estimate up front.' },
-  { q: 'What size water heater do I need for my home?', a: 'It depends on your household size and peak demand. As a rough guide, many families do well with a 40–50 gallon tank, but we size it to your actual usage — or recommend a tankless unit for endless hot water.' },
-  { q: 'How often should I flush my water heater?', a: 'About once a year to clear sediment and keep it efficient — more often if you have hard water, which is common across the area.' },
+  { q: 'How long does it take to remove and install a hot water heater?', a: 'A standard tank-for-tank swap usually takes a few hours. Switching to tankless, relocating the unit, or upgrading gas or venting takes longer. We will give you a clear time estimate up front.' },
+  { q: 'What size water heater do I need for my home?', a: 'It depends on your household size and peak demand. As a rough guide, many families do well with a 40–50 gallon tank, but we size it to your actual usage or recommend a tankless unit for endless hot water.' },
+  { q: 'How often should I flush my water heater?', a: 'About once a year to clear sediment and keep it efficient, more often if you have hard water, which is common across the area.' },
   { q: 'Do electric water heaters last longer than gas water heaters?', a: 'Electric units often last a little longer because they have fewer combustion components, but water quality and regular maintenance affect lifespan far more than fuel type.' },
 ];
 
@@ -131,7 +131,7 @@ export default function WaterHeaterInstallationPage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             When your home needs dependable hot water, {site.name} installs and replaces water heaters
-            across {site.serviceArea} — tank or tankless — sized to your household and installed to
+            across {site.serviceArea}, tank or tankless, sized to your household and installed to
             code. We help you choose the right system and manage every step from start to finish.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
@@ -230,7 +230,7 @@ export default function WaterHeaterInstallationPage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Benefits of a New Water Heater</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Installing a new water heater does more than bring hot water back to your home — modern
+            Installing a new water heater does more than bring hot water back to your home. Modern
             systems run more efficiently and more reliably than older units. Benefits of a new
             installation include:
           </p>
@@ -252,7 +252,7 @@ export default function WaterHeaterInstallationPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Replacing an old water heater is often about preventing future problems, not just fixing a
             current one. Over time, internal corrosion, sediment buildup, and worn components reduce
-            reliability — even if the unit still produces hot water.
+            reliability, even if the unit still produces hot water.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             Upgrading to a new system restores confidence in your home’s hot water supply. Homeowners
@@ -296,7 +296,7 @@ export default function WaterHeaterInstallationPage() {
             </div>
           </div>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            The right choice comes down to reliability and risk — continuing to repair an aging system
+            The right choice comes down to reliability and risk. Continuing to repair an aging system
             can mean repeated service calls and higher long-term costs. Our technicians help you weigh
             your immediate needs against future replacement so you can decide with confidence.
           </p>
@@ -306,7 +306,7 @@ export default function WaterHeaterInstallationPage() {
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             A new water heater is an important investment, but it does not have to delay service.{' '}
             {site.name} offers financing options that let homeowners move forward with a replacement
-            or installation without a large upfront cost — so you can restore hot water when timing
+            or installation without a large upfront cost, so you can restore hot water when timing
             matters most.
           </p>
 
@@ -373,7 +373,7 @@ export default function WaterHeaterInstallationPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Water heater installation by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We install and replace water heaters across {site.serviceArea} —{' '}
+              We install and replace water heaters across {site.serviceArea}:{' '}
               {locations.filter((l) => waterHeaterInstallationCopy[l.slug]).length} neighborhoods and counting.
               Find yours below for local detail on sizing, hard water, and the homes in your area.
             </p>

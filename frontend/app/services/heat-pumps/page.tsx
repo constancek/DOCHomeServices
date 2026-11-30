@@ -13,7 +13,7 @@ import { withSocial } from '@/lib/seo';
 
 export const metadata: Metadata = withSocial({
   title: 'Heat Pumps',
-  description: `Heat pump repair, installation, and replacement across ${site.serviceArea} from ${site.name} — year-round heating and cooling, mini-split and traditional systems. Financing available.`,
+  description: `Heat pump repair, installation, and replacement across ${site.serviceArea} from ${site.name}: year-round heating and cooling, mini-split and traditional systems. Financing available.`,
   alternates: { canonical: '/services/heat-pumps' },
 });
 
@@ -28,14 +28,14 @@ const signs = [
 ];
 
 const repairReplace = [
-  { lead: 'Repair', text: 'best for units under 10 years old with minor issues — a thermostat, clogged filters, or small electrical problems.' },
+  { lead: 'Repair', text: 'best for units under 10 years old with minor issues, such as a thermostat, clogged filters, or small electrical problems.' },
   { lead: 'Replace', text: 'worth considering if the system is 10–15 years old, repair costs are high, or comfort and efficiency have dropped.' },
 ];
 
 
 const faqs = [
-  { q: 'What is the difference between a heat pump and a furnace?', a: 'A furnace burns fuel (usually gas) to create heat. A heat pump moves heat instead of making it — and it cools your home in summer too — which makes it very efficient in our milder cold. Many homes pair the two in a dual-fuel setup.' },
-  { q: 'How often should I schedule heat pump maintenance?', a: 'Because a heat pump runs year-round, twice a year is ideal — once before heating season and once before cooling season — though at least one annual tune-up keeps it efficient.' },
+  { q: 'What is the difference between a heat pump and a furnace?', a: 'A furnace burns fuel (usually gas) to create heat. A heat pump moves heat instead of making it, and it cools your home in summer too, which makes it very efficient in our milder cold. Many homes pair the two in a dual-fuel setup.' },
+  { q: 'How often should I schedule heat pump maintenance?', a: 'Because a heat pump runs year-round, twice a year is ideal (once before heating season and once before cooling season), though at least one annual tune-up keeps it efficient.' },
   { q: 'What are SEER2 and HSPF2 ratings, and why do they matter?', a: 'SEER2 measures cooling efficiency and HSPF2 measures heating efficiency, and higher numbers mean less energy for the same work. The 2 matters: since 2023 equipment is tested under a tougher procedure, so a SEER2 number reads lower than the old SEER figure on a comparable unit. Compare like with like rather than a new quote against an old brochure.' },
   { q: 'Why is my heat pump not heating or cooling properly?', a: 'Common causes are low refrigerant, a dirty filter or coils, a stuck reversing valve, a thermostat issue, or an iced-up outdoor unit. Our technicians diagnose the exact cause rather than guessing.' },
   { q: 'What warranty options are available for heat pumps?', a: 'New equipment carries a manufacturer warranty (often 10 years when registered), and our workmanship is guaranteed. We review the specific coverage on your system before installation.' },
@@ -126,7 +126,7 @@ export default function HeatPumpsPage() {
           {/* Heat pump installation */}
           <h2 className="mt-10 section-title text-brand-700">Heat Pump Installation</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Heat pumps are one of the most cost-effective heating and cooling solutions available — a
+            Heat pumps are one of the most cost-effective heating and cooling solutions available: a
             single system that both heats and cools your home, which makes it a smart year-round
             investment across {site.serviceArea}.
           </p>
@@ -135,7 +135,7 @@ export default function HeatPumpsPage() {
             that fit your home’s needs.
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Our team handles everything — sizing, installation, and system testing — so you enjoy
+            Our team handles everything (sizing, installation, and system testing) so you enjoy
             reliable comfort and lower energy bills from day one.
           </p>
         </MainWithSidebar>
@@ -293,7 +293,7 @@ export default function HeatPumpsPage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule a Heat Pump Service Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Repair, maintenance, or a high-efficiency upgrade — one call keeps your home comfortable
+              Repair, maintenance, or a high-efficiency upgrade, one call keeps your home comfortable
               all year. Call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -315,7 +315,7 @@ export default function HeatPumpsPage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Heat pumps by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              We repair and install heat pumps across {site.serviceArea} —{' '}
+              We repair and install heat pumps across {site.serviceArea}:{' '}
               {locations.filter((l) => heatPumpsCopy[l.slug]).length} neighborhoods and counting. For local
               detail on the systems that fit homes in your area, find yours below.
             </p>
