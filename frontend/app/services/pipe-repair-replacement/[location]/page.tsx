@@ -9,6 +9,8 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'pipe-repair-replacement',
   serviceName: 'Pipe Repair & Replacement',
+  localHeadingName: 'Pipe Repair',
+  emergencyHeadingName: 'Pipe Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Pipe Repair & Replacement',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -64,7 +66,7 @@ const config: ServiceLocationConfig = {
     { title: 'Leaky Pipe Repair', body: 'A leak that seeps into walls, ceilings, or floors causes mold, rot, and costly repairs. We trace the source in a {neighborhood} home with leak-detection tools — a worn valve, a hidden joint, a corroded section — and repair or replace just that area without tearing the place apart.' },
     { title: 'Drain Pipe Repair', body: 'Clogged or damaged drain lines in {neighborhood} homes often trace back to tree-root infiltration or old cast-iron corrosion. We camera-inspect to confirm the cause, then patch, replace, or reseal so sewage keeps moving and clogs do not keep coming back.' },
     { title: 'Pipe Replacement and Trenchless', body: 'When a pipe is cracked, collapsed, or corroded beyond use, replacement is the right call. We use trenchless techniques where the layout allows to swap lines under a {neighborhood} lawn, slab, or basement floor with minimal digging and disruption.' },
-    { title: 'Aging Pipes in Older Homes', body: 'Cast iron can last 50 to 100 years and copper longer, but many older {neighborhood} homes are past due for an inspection. We assess what is left of the original plumbing and lay out a clear plan — section repair now, or replacement before the next failure.' },
+    { title: 'Aging Pipes in Older Homes', body: 'Cast iron drains commonly reach 50 to 75 years and copper 50 to 80, but many older {neighborhood} homes are past due for an inspection. We assess what is left of the original plumbing and lay out a clear plan — section repair now, or replacement before the next failure.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
   whyParagraph: 'Our licensed plumbers work out why a {neighborhood} pipe failed before anyone digs. Camera inspection and trenchless methods spare your yard where possible, and we tell you plainly whether repair or replacement costs less. Burst pipes get emergency help.',
@@ -74,9 +76,17 @@ const config: ServiceLocationConfig = {
     { q: 'How do I know if I need drain pipe repair or full pipe replacement?', a: 'Frequent clogs, slow drainage, or standing water may point to a damaged or aging drain line. Minor issues like buildup can be repaired, while broken, sagging, or heavily corroded pipes typically need full replacement. A professional inspection determines the best approach.' },
     { q: 'What is involved in leaky pipe repair?', a: 'We start by locating the leak with specialized detection tools, then either repair the faulty connection, replace a damaged section of pipe, or reseal the area using quality materials built for long-term safety.' },
     { q: 'Can store-bought drain cleaner damage my plumbing?', a: 'Yes. Harsh chemical drain cleaners can eat away at old or weakened pipes, sometimes causing more damage than the original clog. Professional drain cleaning is safer and more effective.' },
-    { q: 'How often should pipes be replaced in an older home?', a: 'Cast iron pipes often last around 50 to 100 years, while copper and PVC can go longer with proper maintenance. Homes that are several decades old should have their plumbing inspected and potentially updated.' },
+    { q: 'How often should pipes be replaced in an older home?', a: 'Cast iron drain lines commonly reach 50 to 75 years and copper supply pipe 50 to 80, while older galvanized steel falls well short of that and PVC can go beyond both. Homes that are several decades old should have their plumbing inspected and potentially updated.' },
     { q: 'Are your services available for emergencies?', a: 'Yes. We provide emergency plumbing for situations like burst pipes and major leaks, responding quickly to get things under control when the problem cannot wait.' },
   ],
+  steps: {
+    heading: 'What to Expect From Pipe Repair in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'Find the Fault First', text: 'We trace the leak or damaged run with leak detection or a camera before any wall is opened or ground is dug.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'A section repair or a replacement, with its written price, agreed before any cutting starts.' },
+      { icon: 'check', title: 'Repaired and Tested', text: 'The pipe repaired or replaced, then tested to confirm it holds before we clean up and leave.' },
+    ],
+  },
   related: [
     { label: 'Pipe Repair & Replacement (overview)', href: '/services/pipe-repair-replacement' },
     { label: 'Leak Detection', href: '/services/leak-detection' },

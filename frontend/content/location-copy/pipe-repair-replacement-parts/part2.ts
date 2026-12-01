@@ -223,22 +223,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       },
     ],
   },
-  'queensgate': {
-    intro:
-      'Queensgate pipe repairs are mostly commercial scale: larger supply mains and long buried drain runs under older warehouses and industrial buildings near the rail yards. Low ground by the Mill Creek cracks old cast-iron and clay sections. We camera the run, then repair or line the section.',
-    relevance: [
-      'Queensgate (ZIP 45203) is the largely commercial and industrial district just west of downtown, near the rail yards and the Mill Creek, with warehouses, offices, and light-industrial buildings. The pipe here is mostly commercial-scale — larger supply mains and long buried drain runs in older industrial buildings, where a burst line or a cracked main can flood a floor before it is caught.',
-      'The low ground near the Mill Creek is the second factor. Saturated soil and flood risk work at the buried drain lines under these industrial buildings, cracking old cast-iron and clay sections and stressing the joints. We camera those long runs to locate the failure precisely, then repair or line the section so a working building keeps running with as little excavation as the route allows.',
-    ],
-    commonIntro:
-      'In Queensgate’s commercial and industrial buildings, the pipe failures we handle most often are burst supply mains and cracked buried drain runs:',
-    localFaqs: [
-      {
-        q: 'Do you handle commercial pipe replacement in Queensgate?',
-        a: 'Yes. Queensgate is mostly commercial and industrial, and our licensed plumbers camera the larger supply and drain runs in those buildings to find the failure, then repair or replace it 7 days a week.',
-      },
-    ],
-  },
   'cuf': {
     intro:
       'Pipe repair across CUF (Clifton Heights, University Heights & Fairview) mostly means old galvanized lines and cast-iron stacks worn by student rentals. One burst can hit several apartments. We camera the stacks to find the failed run and isolate its shutoff while we replace it.',
@@ -348,22 +332,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       {
         q: 'How fast can you reach a cracked pipe in South Cumminsville?',
         a: 'South Cumminsville is within our service area in the Mill Creek valley. Our licensed plumbers camera the line to find the break and repair or replace it, often the same day.',
-      },
-    ],
-  },
-  'english-woods': {
-    intro:
-      'In English Woods, pipe replacement usually covers aging galvanized supply lines and cast-iron drains in older homes on the hilltop above the Mill Creek valley. Sloped lots strain drain laterals during heavy rain and let roots into cracks. We camera the lateral, then repair or trenchlessly replace the failed section.',
-    relevance: [
-      'English Woods (ZIP 45225) is a west-side hilltop neighborhood overlooking the Mill Creek valley, a quiet, largely residential area that has seen redevelopment in recent years. The older homes here run on aging galvanized supply lines and cast-iron drains, both at the point where corrosion closes the supply down and the cast-iron cracks with age.',
-      'The hilltop setting is the second factor for buried pipe. A sloped lot puts steady strain on drain laterals, working the joints of old clay and cast-iron lines loose during heavy rain and opening cracks where roots get in. We camera the lateral to mark the break, then repair or trenchlessly replace the section so the work fits the grade without a long trench down the hill.',
-    ],
-    commonIntro:
-      'In English Woods’ older hilltop homes, the pipe failures we handle most often are corroded supply lines and cracked, grade-stressed laterals:',
-    localFaqs: [
-      {
-        q: 'How fast can you reach a failing pipe in English Woods?',
-        a: 'English Woods is within our west-side service area. Our licensed plumbers camera the line to find the failure on these hilltop lots and repair or replace it, often the same day.',
       },
     ],
   },
