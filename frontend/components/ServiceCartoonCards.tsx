@@ -57,7 +57,7 @@ export default function ServiceCartoonCards() {
         >
           What We Do
         </h2>
-        <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-5 sm:gap-8 lg:grid-cols-4 lg:gap-12">
           {services.map((s, i) => {
             const c = cartoons[s.category];
             return (
@@ -77,7 +77,7 @@ export default function ServiceCartoonCards() {
                   {/* The dog floats gently on this wrapper; the image inside keeps its
                       own hover/tap zoom. Each dog starts later so they don't bob in sync. */}
                   <span
-                    style={{ animationDelay: `${i * 0.6}s` }}
+                    style={{ animationDelay: `${i * 0.9}s` }}
                     className="flex w-full justify-center motion-safe:animate-float-sm"
                   >
                     <img
