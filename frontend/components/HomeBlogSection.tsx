@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Icon from '@/components/Icon';
 import SlideInRight from '@/components/SlideInRight';
 import { posts, type Post } from '@/content/posts';
+import { site } from '@/content/site';
 
 function formatDate(iso: string) {
   // Month and year only, matching the blog index.
@@ -26,8 +27,11 @@ export default function HomeBlogSection() {
   const picks = latestByCategory();
 
   return (
-    <section aria-label="From the blog" className="cv-auto bg-white py-16 sm:py-20">
+    <section aria-labelledby="home-blog-heading" className="cv-auto bg-white py-16 sm:py-20">
       <div className="container-page">
+        <h2 id="home-blog-heading" className="mb-10 section-title text-center text-brand-700">
+          Advice from our Technicians fixing Cincinnati Homes since {site.founded}
+        </h2>
         <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {picks.map((post, i) => (
             <SlideInRight key={post.slug} delay={i * 120} className="flex">

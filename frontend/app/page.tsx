@@ -2,7 +2,6 @@ import Link from 'next/link';
 import CouponExpiry from '@/components/CouponExpiry';
 import Icon from '@/components/Icon';
 import TornEdge from '@/components/TornEdge';
-import SlideInRight from '@/components/SlideInRight';
 import {
   IntroColumns,
   WhyChoose,
@@ -15,10 +14,10 @@ import {
 } from '@/components/PageSections';
 import ReviewsSection from '@/components/ReviewsSection';
 import HomeBlogSection from '@/components/HomeBlogSection';
+import ServiceCartoonCards from '@/components/ServiceCartoonCards';
 import LogoMarquee from '@/components/LogoMarquee';
 import VideoTestimonials from '@/components/VideoTestimonials';
 import { site } from '@/content/site';
-import { services } from '@/content/services';
 import { offers } from '@/content/home';
 
 const localBusinessSchema = {
@@ -60,6 +59,7 @@ export default function HomePage() {
       />
       <PromoBar />
       <Hero />
+      <ServiceCartoonCards />
       <IntroColumns />
       <section className="bg-white pb-4 sm:pb-12">
         <div className="container-page">
@@ -111,12 +111,6 @@ function PromoBar() {
 
 /* ─────────────── Hero ─────────────── */
 function Hero() {
-  const pills = services.map((s) => ({
-    label: s.category,
-    href: `/services/${s.slug}`,
-    icon: s.icon,
-  }));
-
   return (
     <section className="relative overflow-hidden bg-hero-pink">
       {/* Desktop photo with diagonal cut + blue accent edge */}
@@ -172,25 +166,6 @@ function Hero() {
         </div>
       </div>
 
-      {/* Desktop service buttons — inside hero, bottom-right */}
-      <div className="absolute bottom-6 left-[42%] right-4 z-30 hidden gap-3 lg:flex">
-        {pills.map((p, i) => (
-          <SlideInRight key={p.label} delay={i * 120} className="flex-1">
-            <Link
-              href={p.href}
-              className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-pink-500 px-3 py-[18px] shadow-pill transition hover:-translate-y-0.5 hover:bg-pink-600"
-            >
-              <span className="grid h-9 w-9 flex-shrink-0 place-items-center rounded-full bg-white text-pink-500">
-                <Icon name={p.icon} className="h-5 w-5" />
-              </span>
-              <span className="text-sm font-extrabold uppercase tracking-wide text-white">
-                {p.label}
-              </span>
-            </Link>
-          </SlideInRight>
-        ))}
-      </div>
-
       {/* Desktop mascot */}
       <img
         src="/mascot.webp"
@@ -219,23 +194,6 @@ function Hero() {
             height={120}
             className="absolute -bottom-6 right-2 h-24 w-24 object-contain drop-shadow-xl"
           />
-        </div>
-        <div className="mt-8 grid grid-cols-2 gap-3">
-          {pills.map((p, i) => (
-            <SlideInRight key={p.label} delay={i * 120}>
-              <Link
-                href={p.href}
-                className="flex items-center gap-2.5 rounded-xl bg-pink-500 px-3 py-[18px] transition hover:bg-pink-600"
-              >
-                <span className="grid h-9 w-9 flex-shrink-0 place-items-center rounded-full bg-white text-pink-500">
-                  <Icon name={p.icon} className="h-5 w-5" />
-                </span>
-                <span className="text-sm font-extrabold uppercase tracking-wide text-white">
-                  {p.label}
-                </span>
-              </Link>
-            </SlideInRight>
-          ))}
         </div>
       </div>
     </section>
