@@ -223,22 +223,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       },
     ],
   },
-  'queensgate': {
-    intro:
-      'Repiping in Queensgate is usually commercial work on warehouses, offices and light-industrial buildings near the rail yards, where decades-old galvanized has corroded enough to cut pressure and discolor the water. Runs are longer, so we size PEX or copper for the building.',
-    relevance: [
-      'Queensgate (ZIP 45203) is the largely commercial and industrial district just west of downtown, near the rail yards and the Mill Creek, with warehouses, offices, and light-industrial buildings. The supply lines in those older structures are often decades-old galvanized that has corroded enough to cut pressure and discolor the water, the kind of system that keeps springing leaks until it is replaced.',
-      'Repiping in Queensgate is usually commercial work on larger buildings rather than houses, so the runs are longer and the demands higher. We map the supply lines through the structure, replace the failing galvanized with PEX or copper sized for the building, and plan the work to keep water available to as much of the operation as possible while the new lines go in.',
-    ],
-    commonIntro:
-      'In Queensgate’s commercial and industrial buildings, the repipe triggers we see most often are:',
-    localFaqs: [
-      {
-        q: 'Do you repipe commercial buildings in Queensgate?',
-        a: 'Yes. Queensgate is mostly commercial and industrial, and we repipe those buildings with PEX or copper sized for the load, not just homes. Our plumbers are licensed for the work.',
-      },
-    ],
-  },
   'cuf': {
     intro:
       'CUF repiping covers subdivided student rentals in Clifton Heights, University Heights and Fairview, where a century of corrosion in galvanized stacks causes discolored water, low pressure and recurring leaks. One failure can hit several units, so we stage the PEX or copper work.',
@@ -348,22 +332,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       {
         q: 'How fast can you start a repipe in South Cumminsville?',
         a: 'South Cumminsville is within our service area in the Mill Creek valley, so we can usually get out promptly to plan a PEX or copper repipe of the aging galvanized lines. Our plumbers are licensed for the work.',
-      },
-    ],
-  },
-  'english-woods': {
-    intro:
-      'English Woods repiping on this hilltop above the Mill Creek valley mostly involves older homes with aging galvanized supply lines that corrode until water discolors and pressure fades. Patching one run only delays the next leak. New PEX or copper lines reach every fixture.',
-    relevance: [
-      'English Woods (ZIP 45225) is a west-side hilltop neighborhood overlooking the Mill Creek valley, a quiet, largely residential area that has seen redevelopment in recent years. The older homes here run on aging galvanized supply lines, and after decades that pipe corrodes from the inside until the water discolors and the pressure fades.',
-      'On English Woods’ hilltop, the older homes carry the same end-of-life galvanized problem, where patching one run only delays the next leak. We map the supply system across the house, replace it with PEX or copper, and route the new lines to reach every fixture while keeping wall openings to what the job needs.',
-    ],
-    commonIntro:
-      'In English Woods’ older hilltop homes, the repipe triggers we see most often are:',
-    localFaqs: [
-      {
-        q: 'How fast can you start a repipe in English Woods?',
-        a: 'English Woods is within our west-side service area, so we can usually get out promptly to assess the galvanized supply lines and plan a PEX or copper repipe. Our plumbers are licensed for the work.',
       },
     ],
   },

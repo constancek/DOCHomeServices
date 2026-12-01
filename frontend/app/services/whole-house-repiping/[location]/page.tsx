@@ -14,12 +14,12 @@ const config: ServiceLocationConfig = {
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
   businessType: 'Plumber',
   schemaServiceType: 'Whole-House Repiping',
-  ctaLine: 'Tired of leaks and rusty water in your {neighborhood} home? Call today',
+  ctaLine: 'Tired of leaks and rusty water at home in {neighborhood}? Call today',
   heroImage: '/services/repiping-hero.webp',
   introHeading: 'Whole-House Repiping in {neighborhood}',
   introParagraphs: [
-    'Old water pipes do not last forever — over time they corrode, narrow, and start to leak, hurting water quality, pressure, and peace of mind. {brand} repipes homes in {place}, replacing aging galvanized steel and polybutylene supply lines with modern PEX or copper built to last.',
-    'Whether you are dealing with repeat leaks or planning ahead, our licensed plumbers restore reliable water throughout the home — with an upfront estimate after we inspect. Call (513) 586-5107.',
+    'Old water pipes do not last forever. Over time they corrode, narrow, and start to leak, hurting water quality, pressure, and peace of mind. {brand} repipes homes in {place}, replacing aging galvanized steel and polybutylene supply lines with modern PEX or copper built to last.',
+    'Whether you are dealing with repeat leaks or planning ahead, our licensed plumbers restore reliable water throughout the home, with an upfront estimate after we inspect. Call (513) 586-5107.',
   ],
   sidebarSections: [
     {
@@ -61,9 +61,9 @@ const config: ServiceLocationConfig = {
     'We replace the supply lines with PEX or copper, leak-test and inspect the system, and clean up thoroughly, so your {neighborhood} home has clean, steady water at every tap.',
   ],
   proseSections: [
-    { title: 'Replacing Galvanized and Polybutylene', body: 'Galvanized steel corrodes from the inside and polybutylene fails at the fittings — both common in older {neighborhood} homes. We replace the whole supply system with modern PEX or copper so the recurring leaks and rusty water stop for good.' },
+    { title: 'Replacing Galvanized and Polybutylene', body: 'Galvanized steel corrodes from the inside and polybutylene fails at the fittings, and both are common in older {neighborhood} homes. We replace the whole supply system with modern PEX or copper so the recurring leaks and rusty water stop for good.' },
     { title: 'Better Pressure and Water Quality', body: 'Decades of corrosion narrow old pipes and tint the water. A full repipe in a {neighborhood} home restores steady pressure at every fixture and gives you clean, clear water from lines that are not rusting from the inside out.' },
-    { title: 'Organized, Minimally Disruptive Work', body: 'A repipe sounds like a big job, and it is — but we keep it manageable for {neighborhood} homeowners. We work room by room, keep water on where we can, communicate each step, and clean up so the house is livable throughout.' },
+    { title: 'Organized, Minimally Disruptive Work', body: 'A repipe sounds like a big job, and it is, but we keep it manageable for {neighborhood} homeowners. We work room by room, keep water on where we can, communicate each step, and clean up so the house is livable throughout.' },
     { title: 'Repipe vs. Targeted Repair', body: 'If only one run is failing, a targeted pipe repair may be the smarter spend. We inspect the whole system in a {neighborhood} home and tell you honestly whether a full repipe or a focused repair is the better long-term value.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
@@ -73,10 +73,18 @@ const config: ServiceLocationConfig = {
   sharedFaqs: [
     { q: 'How do I know if I need plumbing repiping services?', a: 'Low water pressure, rusty water, frequent leaks, or unusual sounds indicate aging pipes. Galvanized steel and polybutylene systems particularly benefit from repiping.' },
     { q: 'What is residential repiping, and how long does it take?', a: 'It is the complete replacement of old water supply pipes with modern materials like PEX or copper, typically taking a few days to a week depending on home size.' },
-    { q: 'Is whole-home repiping really necessary?', a: 'It becomes worthwhile when pipes leak frequently, show heavy corrosion, or use outdated materials — improving water quality and property value.' },
+    { q: 'Is whole-home repiping really necessary?', a: 'It becomes worthwhile when pipes leak frequently, show heavy corrosion, or use outdated materials, and a repipe improves water quality and property value.' },
     { q: 'How much does it cost to repipe a house?', a: 'Pricing depends on home size, fixture count, and materials. Our specialists provide an upfront estimate during the inspection.' },
     { q: 'Will my water be off the whole time?', a: 'No. We work in stages and keep water on as much as possible, with only short shutoffs while we tie in new lines.' },
   ],
+  steps: {
+    heading: 'What to Expect From Whole-House Repiping in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Inspect the Whole System', text: 'We look at every supply line in the house and plan the new runs around your layout before anything is opened.' },
+      { icon: 'fileDollar', title: 'You Approve the Plan and Price', text: 'PEX or copper, the route the new lines take, and the written price, all agreed before work starts.' },
+      { icon: 'check', title: 'Repiped, Leak-Tested and Cleaned Up', text: 'The new lines tied in and leak-tested, the system inspected, and the work area left tidy.' },
+    ],
+  },
   related: [
     { label: 'Whole-House Repiping (overview)', href: '/services/whole-house-repiping' },
     { label: 'Pipe Repair & Replacement', href: '/services/pipe-repair-replacement' },
@@ -101,7 +109,7 @@ export async function generateMetadata({
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
   return withSocial({
     title: `Whole-House Repiping in ${loc.neighborhood}, ${loc.state}`,
-    description: `Whole-house repiping in ${place} — licensed plumbers replace old, corroded, or failing water pipes with modern PEX or copper. Call ${site.primaryPhone.number}.`,
+    description: `Whole-house repiping in ${place}. Licensed plumbers replace old, corroded, or failing water pipes with modern PEX or copper. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/whole-house-repiping/${loc.slug}` },
     openGraph: {
       title: `Whole-House Repiping in ${place} | ${site.name}`,
