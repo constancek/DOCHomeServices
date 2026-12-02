@@ -55,7 +55,7 @@ export default function ServiceCartoonCards() {
           id="home-services-heading"
           className="mb-6 text-center text-lg font-extrabold uppercase tracking-[0.18em] text-pink-500 sm:mb-8 sm:text-2xl"
         >
-          What We Do
+          Explore Our Services
         </h2>
         <div className="grid grid-cols-2 gap-5 sm:gap-8 lg:grid-cols-4 lg:gap-12">
           {services.map((s, i) => {

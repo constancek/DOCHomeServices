@@ -37,10 +37,17 @@ export default function Footer() {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`${site.name} on ${s.label}`}
-                  className="grid h-10 w-10 place-items-center rounded-full bg-white/10 text-white transition hover:bg-pink-500"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#1877F2] py-2 pl-2.5 pr-5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166FE5] hover:shadow-md"
                 >
-                  <Icon name={s.icon} className="h-5 w-5" />
+                  {/* Facebook's own button style: brand blue with the white mark
+                      (the "f" is cut out, so the blue shows through). */}
+                  <svg viewBox="0 0 24 24" aria-hidden="true" className="h-6 w-6 shrink-0">
+                    <path
+                      fill="#fff"
+                      d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96H15.83c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"
+                    />
+                  </svg>
+                  {site.name} on {s.label}
                 </a>
               ))}
             </div>

@@ -92,17 +92,17 @@ export default function VideoTestimonials() {
         <div className="flex flex-col">
         {/* Thumbnail band: number badges sit on the band's top edge, all in
             one line; thumbnails are spread evenly and the selected one is larger. */}
-        <div className="order-1 mt-12 flex items-center gap-2 rounded-2xl lg:order-none bg-[#1a3aa6] px-2.5 pb-5 sm:gap-6 sm:px-8 sm:pb-7">
+        <div className="order-1 -mx-5 mt-12 flex items-center gap-0.5 bg-[#1a3aa6] px-2 pb-5 sm:mx-0 sm:gap-6 sm:rounded-2xl sm:px-8 sm:pb-7 lg:order-none">
           <button
             type="button"
             onClick={() => scrollStrip(-1)}
             aria-label="Scroll testimonials left"
-            className="mt-3 grid h-8 w-8 flex-shrink-0 place-items-center rounded-full border-2 border-white text-white transition hover:bg-white hover:text-[#1a3aa6] sm:mt-4 sm:h-10 sm:w-10"
+            className="mt-3 grid h-8 w-8 flex-shrink-0 place-items-center text-white transition sm:mt-4 sm:h-10 sm:w-10 sm:rounded-full sm:border-2 sm:border-white sm:hover:bg-white sm:hover:text-[#1a3aa6]"
           >
             <Icon name="chevron" className="h-4 w-4 rotate-180" />
           </button>
 
-          <div className="flex flex-1 items-start justify-around sm:justify-between">
+          <div className="flex flex-1 items-start justify-between">
             {strip.map((idx, k) => {
               const item = ITEMS[idx];
               const isActive = idx === active;
@@ -122,7 +122,7 @@ export default function VideoTestimonials() {
                       moves to the selected one. */}
                   <span className="mt-3 flex items-center p-1 sm:mt-5">
                     <span
-                      className={`block h-[min(18vw,76px)] w-[min(18vw,76px)] overflow-hidden rounded-xl ring-2 ring-offset-2 ring-offset-[#1a3aa6] transition duration-200 ease-out group-hover:scale-105 group-hover:shadow-[0_12px_24px_rgba(0,0,0,0.35)] group-focus-visible:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 sm:h-[100px] sm:w-[100px] sm:rounded-2xl sm:ring-[3px] ${
+                      className={`block h-[min(21vw,96px)] w-[min(21vw,96px)] overflow-hidden rounded-xl ring-2 ring-offset-2 ring-offset-[#1a3aa6] transition duration-200 ease-out group-hover:scale-105 group-hover:shadow-[0_12px_24px_rgba(0,0,0,0.35)] group-focus-visible:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 sm:h-[100px] sm:w-[100px] sm:rounded-2xl sm:ring-[3px] ${
                         isActive ? 'ring-white' : 'ring-transparent'
                       }`}
                     >
@@ -143,7 +143,7 @@ export default function VideoTestimonials() {
             type="button"
             onClick={() => scrollStrip(1)}
             aria-label="Scroll testimonials right"
-            className="mt-3 grid h-8 w-8 flex-shrink-0 place-items-center rounded-full border-2 border-white text-white transition hover:bg-white hover:text-[#1a3aa6] sm:mt-4 sm:h-10 sm:w-10"
+            className="mt-3 grid h-8 w-8 flex-shrink-0 place-items-center text-white transition sm:mt-4 sm:h-10 sm:w-10 sm:rounded-full sm:border-2 sm:border-white sm:hover:bg-white sm:hover:text-[#1a3aa6]"
           >
             <Icon name="chevron" className="h-4 w-4" />
           </button>
