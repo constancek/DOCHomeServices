@@ -53,7 +53,7 @@ export default function ServiceCartoonCards() {
       <div className="container-page">
         <h2
           id="home-services-heading"
-          className="mb-6 text-center text-xs font-extrabold uppercase tracking-[0.18em] text-pink-500 sm:mb-8 sm:text-sm"
+          className="mb-6 text-center text-lg font-extrabold uppercase tracking-[0.18em] text-pink-500 sm:mb-8 sm:text-2xl"
         >
           What We Do
         </h2>
