@@ -211,9 +211,10 @@ export default function VideoTestimonials() {
             <Icon name="chevron" className="h-4 w-4 rotate-180" />
           </button>
 
-          {/* Three tiles show on phones, six on desktop. The negative top
-              margin and padding leave room for the name badges, which sit
-              above the band's edge, inside the scroll area. */}
+          {/* Three tiles show on phones, six on desktop. The scroll area clips
+              whatever sticks out of it, so the negative margins plus padding
+              give it room above (name badges, which sit over the band's edge)
+              and below (the hover lift, zoom and shadow). */}
           <div
             ref={trackRef}
             onPointerDown={onPointerDown}
@@ -222,7 +223,7 @@ export default function VideoTestimonials() {
             onPointerCancel={endDrag}
             onClickCapture={onClickCapture}
             onDragStart={(e) => e.preventDefault()}
-            className="-mt-4 flex min-w-0 flex-1 cursor-grab snap-x snap-mandatory items-start overflow-x-auto overscroll-x-contain pt-4 select-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="-mb-10 -mt-6 flex min-w-0 flex-1 cursor-grab snap-x snap-mandatory items-start overflow-x-auto overscroll-x-contain pb-10 pt-6 select-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {LOOP.map(({ copy, idx }) => {
               const item = ITEMS[idx];
