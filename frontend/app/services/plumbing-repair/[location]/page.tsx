@@ -9,6 +9,8 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'plumbing-repair',
   serviceName: 'Plumbing Repair',
+  localHeadingName: 'Plumbing Repair',
+  emergencyHeadingName: 'Plumbing Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Plumbing Repair',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -77,6 +79,14 @@ const config: ServiceLocationConfig = {
     { q: 'Do plumbing repair services include toilet repair?', a: 'Yes. We fix running, leaking, and clogged toilets, replace worn internal parts, and install new toilets when a repair no longer makes sense.' },
     { q: 'How fast can a plumber respond?', a: 'We staff for demand, so most residential repair calls are handled the same day you reach out — often within hours.' },
   ],
+  steps: {
+    heading: 'What to Expect From Plumbing Repair in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find the Cause', text: 'A licensed plumber works out why the fixture, drain or line failed before anything is taken apart.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what we found and the written price, and nothing starts until you agree to it.' },
+      { icon: 'check', title: 'Fixed and Tested', text: 'Most repairs are finished in one visit, then tested to confirm they hold before we clean up and leave.' },
+    ],
+  },
   related: [
     { label: 'Plumbing Repair (overview)', href: '/services/plumbing-repair' },
     { label: 'Leak Repair', href: '/services/leak-repair' },

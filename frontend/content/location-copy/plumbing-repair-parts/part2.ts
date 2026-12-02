@@ -223,22 +223,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       },
     ],
   },
-  'queensgate': {
-    intro:
-      'Queensgate plumbing repairs are commercial in scale: leaking supply lines, failed shut-off and mixing valves, and worn fixtures in older restrooms, where one failure can take a whole floor offline. Long, hard-used drains clog from buildup. We trace the leak to the line or valve and repair it there.',
-    relevance: [
-      'Queensgate (ZIP 45203) is the largely commercial and industrial district just west of downtown, near the rail yards and Mill Creek, with warehouses, offices, and light-industrial buildings. The repairs here tend to be commercial in scale — burst or leaking supply lines, failed shut-off and mixing valves, and worn fixtures in older restrooms — and a single failure can take a whole floor of fixtures offline. We trace the leak to the line or valve and repair it at the source.',
-      'Many of these are older industrial buildings with long, hard-used supply runs and drains that clog from years of buildup. We clear the blockage and identify whether it is a one-time obstruction or a corroded line, and we replace failing valves and fixtures rather than leaving a slow leak to keep wasting water in a building no one is watching overnight.',
-    ],
-    commonIntro:
-      'In Queensgate’s commercial and industrial buildings, the repairs we handle most often are leaking supply lines, failed valves, and clogged drains:',
-    localFaqs: [
-      {
-        q: 'Do you handle plumbing repairs for commercial buildings in Queensgate?',
-        a: 'Yes. Queensgate is mostly commercial and industrial, and we repair leaking supply lines, failed valves, worn restroom fixtures, and clogged drains in those buildings as well as homes. We aim for same-day service.',
-      },
-    ],
-  },
   'cuf': {
     intro:
       'CUF (Clifton Heights, University Heights & Fairview) plumbing repair is mostly about heavy tenant use on old plumbing: worn faucet cartridges, running toilets with failed fill valves and scaled galvanized lines dropping pressure. We fix the fixture or line so it holds up to the next tenant.',
@@ -348,22 +332,6 @@ export const part2: Record<string, { intro: string; relevance: string[]; commonI
       {
         q: 'How fast can you reach South Cumminsville for a repair?',
         a: 'South Cumminsville is within our service area in the Mill Creek valley, so we aim for same-day arrival. We fix clogged drains, worn fixtures, and leaks at the root cause rather than patching the symptom.',
-      },
-    ],
-  },
-  'english-woods': {
-    intro:
-      'Plumbing repair in English Woods usually means galvanized supply lines that have scaled down and lowered pressure, and faucets and valves worn past their service life. On the hilltop, older branch drains corrode and catch debris, so a slow drain keeps coming back until we sort the actual cause.',
-    relevance: [
-      'English Woods (ZIP 45225) is a west-side hilltop neighborhood overlooking the Mill Creek valley, a quiet, largely residential area that has seen redevelopment in recent years. Older homes here run on aging plumbing — galvanized supply lines that have scaled down and lowered pressure, and faucets and valves worn past their service life — so those are the everyday repairs we handle. We fix the actual cause rather than the symptom.',
-      'On the hilltop, the original branch drains corrode and catch debris, so a slow or backed-up drain tends to recur until it is sorted properly. We clear the line, identify whether it needs cleaning or a section replaced, and rebuild dripping fixtures and failing shut-off valves at the source so an English Woods repair lasts.',
-    ],
-    commonIntro:
-      'In English Woods’ older hilltop homes, the repairs we handle most often are clogged drains, scaled supply lines, and worn fixtures:',
-    localFaqs: [
-      {
-        q: 'How fast can you reach English Woods for a plumbing repair?',
-        a: 'English Woods is within our west-side service area, so we aim for same-day arrival. We fix clogged drains, low pressure, and worn fixtures at the root cause.',
       },
     ],
   },

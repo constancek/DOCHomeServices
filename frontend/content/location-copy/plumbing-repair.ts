@@ -6,6 +6,8 @@ import { part3 } from './plumbing-repair-parts/part3';
 import { part4 } from './plumbing-repair-parts/part4';
 import { part5 } from './plumbing-repair-parts/part5';
 import { part6 } from './plumbing-repair-parts/part6';
+// Fully localized towns (one format), wired in by plumbing-repair-pilot/build-index.mjs.
+import { plumbingRepairPilot } from './plumbing-repair-pilot';
 
 // Per-neighborhood, plumbing-repair-specific copy, drafted from each
 // neighborhood's real local facts in content/locations.ts.
@@ -16,6 +18,7 @@ const all: Record<string, LocationServiceCopy> = {
   ...part4,
   ...part5,
   ...part6,
+  ...plumbingRepairPilot,
 };
 
 // Dev shows all 170; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
