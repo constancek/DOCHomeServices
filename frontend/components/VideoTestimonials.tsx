@@ -11,7 +11,10 @@ import { videoTestimonials } from '@/content/videoTestimonials';
 // Video bytes only download once the video scrolls into view (preload="none").
 const ITEMS = videoTestimonials;
 const N = ITEMS.length;
-const STRIP_COUNT = Math.min(6, N);
+// The strip holds three copies of the list so it can scroll forever: it starts
+// on the middle copy and quietly jumps back by one copy whenever it drifts
+// into the first or last one.
+const LOOP = [0, 1, 2].flatMap((copy) => ITEMS.map((_, i) => ({ copy, idx: i })));
 
 export default function VideoTestimonials() {
   const [active, setActive] = useState(0);
@@ -61,11 +64,108 @@ export default function VideoTestimonials() {
     return () => io.disconnect();
   }, [active]);
 
-  // The strip opens on the first testimonial. The arrows walk it one
-  // tile at a time and wrap at either end; clicking a tile selects it.
-  const [stripStart, setStripStart] = useState(0);
-  const strip = Array.from({ length: STRIP_COUNT }, (_, k) => (stripStart + k) % N);
-  const scrollStrip = (dir: number) => setStripStart((s) => (s + dir + N) % N);
+  // Thumbnail strip: swipe on touch screens, click-and-drag with a mouse, or
+  // use the arrows (one tile per click). It snaps to whole tiles and loops.
+  const trackRef = useRef<HTMLDivElement>(null);
+  const drag = useRef({ down: false, moved: false, startX: 0, startLeft: 0 });
+
+  const slotWidth = () =>
+    (trackRef.current?.firstElementChild as HTMLElement | null)?.offsetWidth ?? 0;
+  const copyWidth = () => slotWidth() * N;
+
+  // Jump back into the middle copy without any visible movement.
+  const recenter = () => {
+    const el = trackRef.current;
+    const w = copyWidth();
+    if (!el || !w || drag.current.down) return;
+    if (el.scrollLeft < w * 0.5) el.scrollLeft += w;
+    else if (el.scrollLeft > w * 1.5) el.scrollLeft -= w;
+  };
+
+  useEffect(() => {
+    const el = trackRef.current;
+    if (!el) return;
+    let timer: ReturnType<typeof setTimeout>;
+    const onScroll = () => {
+      clearTimeout(timer);
+      timer = setTimeout(recenter, 150);
+    };
+    // The section renders lazily (content-visibility), so the strip may have
+    // no width yet. Park it on the middle copy once it does, and keep it on
+    // whole tiles when the screen size changes.
+    let lastSlot = 0;
+    const ro = new ResizeObserver(() => {
+      const slot = slotWidth();
+      if (!slot || slot === lastSlot) return;
+      const tile = lastSlot ? Math.round(el.scrollLeft / lastSlot) % N : 0;
+      lastSlot = slot;
+      el.scrollLeft = (N + tile) * slot;
+    });
+    ro.observe(el);
+    el.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      clearTimeout(timer);
+      ro.disconnect();
+      el.removeEventListener('scroll', onScroll);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const scrollStrip = (dir: number) => {
+    recenter();
+    trackRef.current?.scrollBy({ left: dir * slotWidth(), behavior: 'smooth' });
+  };
+
+  // Mouse drag. Touch and pen use the browser's own swipe scrolling.
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    // Browsers ignore the starting position while the section is offscreen,
+    // so make sure there is room to scroll both ways before any swipe or drag.
+    recenter();
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    const el = trackRef.current;
+    if (!el) return;
+    drag.current = { down: true, moved: false, startX: e.clientX, startLeft: el.scrollLeft };
+    el.style.scrollSnapType = 'none';
+  };
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    const el = trackRef.current;
+    if (!d.down || !el) return;
+    const dx = e.clientX - d.startX;
+    if (!d.moved && Math.abs(dx) > 5) {
+      d.moved = true;
+      el.setPointerCapture(e.pointerId);
+      el.style.cursor = 'grabbing';
+    }
+    if (d.moved) {
+      el.scrollLeft = d.startLeft - dx;
+      // Keep looping mid-drag too.
+      const w = copyWidth();
+      if (el.scrollLeft < w * 0.5) { el.scrollLeft += w; d.startLeft += w; }
+      else if (el.scrollLeft > w * 1.5) { el.scrollLeft -= w; d.startLeft -= w; }
+    }
+  };
+  const endDrag = () => {
+    const d = drag.current;
+    const el = trackRef.current;
+    if (!d.down || !el) return;
+    d.down = false;
+    el.style.cursor = '';
+    const slot = slotWidth();
+    el.scrollTo({ left: Math.round(el.scrollLeft / slot) * slot, behavior: 'smooth' });
+    setTimeout(() => {
+      el.style.scrollSnapType = '';
+      recenter();
+    }, 400);
+  };
+  // A drag that ends on a thumbnail must not count as a click on it.
+  const onClickCapture = (e: React.MouseEvent) => {
+    if (drag.current.moved) {
+      e.preventDefault();
+      e.stopPropagation();
+      drag.current.moved = false;
+    }
+  };
 
   function select(i: number) {
     setActive(i);
@@ -92,28 +192,43 @@ export default function VideoTestimonials() {
         <div className="flex flex-col">
         {/* Thumbnail band: number badges sit on the band's top edge, all in
             one line; thumbnails are spread evenly and the selected one is larger. */}
-        <div className="order-1 -mx-5 mt-12 flex items-center gap-0.5 bg-[#1a3aa6] px-2 pb-5 sm:mx-0 sm:gap-6 sm:rounded-2xl sm:px-8 sm:pb-7 lg:order-none">
+        <div className="order-1 -mx-5 mt-12 flex items-center gap-0.5 bg-[#1a3aa6] px-1 pb-5 sm:mx-0 sm:gap-6 sm:rounded-2xl sm:px-8 sm:pb-7 lg:order-none">
           <button
             type="button"
             onClick={() => scrollStrip(-1)}
             aria-label="Scroll testimonials left"
-            className="mt-3 grid h-8 w-8 flex-shrink-0 place-items-center text-white transition sm:mt-4 sm:h-10 sm:w-10 sm:rounded-full sm:border-2 sm:border-white sm:hover:bg-white sm:hover:text-[#1a3aa6]"
+            className="mt-3 grid h-8 w-7 flex-shrink-0 place-items-center text-white transition sm:mt-4 sm:h-10 sm:w-10 sm:rounded-full sm:border-2 sm:border-white sm:hover:bg-white sm:hover:text-[#1a3aa6]"
           >
             <Icon name="chevron" className="h-4 w-4 rotate-180" />
           </button>
 
-          <div className="flex flex-1 items-start justify-between">
-            {strip.map((idx, k) => {
+          {/* Three tiles show on phones, six on desktop. The negative top
+              margin and padding leave room for the name badges, which sit
+              above the band's edge, inside the scroll area. */}
+          <div
+            ref={trackRef}
+            onPointerDown={onPointerDown}
+            onPointerMove={onPointerMove}
+            onPointerUp={endDrag}
+            onPointerCancel={endDrag}
+            onClickCapture={onClickCapture}
+            onDragStart={(e) => e.preventDefault()}
+            className="-mt-4 flex min-w-0 flex-1 cursor-grab snap-x snap-mandatory items-start overflow-x-auto overscroll-x-contain pt-4 select-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          >
+            {LOOP.map(({ copy, idx }) => {
               const item = ITEMS[idx];
               const isActive = idx === active;
+              const clone = copy !== 1;
               return (
                 <button
-                  key={`${idx}-${k}`}
+                  key={`${copy}-${idx}`}
                   type="button"
                   onClick={() => select(idx)}
                   aria-label={`Show testimonial from ${item.name}`}
                   aria-current={isActive}
-                  className={`group flex-shrink-0 flex-col items-center transition-transform duration-200 ease-out hover:-translate-y-1 focus-visible:-translate-y-1 motion-reduce:transition-none ${k >= 3 ? 'hidden sm:flex' : 'flex'}`}
+                  aria-hidden={clone || undefined}
+                  tabIndex={clone ? -1 : undefined}
+                  className="group flex shrink-0 basis-1/3 snap-start flex-col items-center transition-transform duration-200 ease-out hover:-translate-y-1 focus-visible:-translate-y-1 motion-reduce:transition-none sm:min-w-[116px] sm:basis-1/6"
                 >
                   <span className="-mt-2.5 whitespace-nowrap rounded-full bg-pink-500 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white ring-2 ring-[#1a3aa6] sm:-mt-3.5 sm:px-3 sm:py-1 sm:text-xs">
                     {item.name.split(' ')[0]}
@@ -130,6 +245,7 @@ export default function VideoTestimonials() {
                         src={item.avatar ?? item.poster}
                         alt=""
                         loading="lazy"
+                        draggable={false}
                         className="h-full w-full object-cover"
                       />
                     </span>
@@ -143,7 +259,7 @@ export default function VideoTestimonials() {
             type="button"
             onClick={() => scrollStrip(1)}
             aria-label="Scroll testimonials right"
-            className="mt-3 grid h-8 w-8 flex-shrink-0 place-items-center text-white transition sm:mt-4 sm:h-10 sm:w-10 sm:rounded-full sm:border-2 sm:border-white sm:hover:bg-white sm:hover:text-[#1a3aa6]"
+            className="mt-3 grid h-8 w-7 flex-shrink-0 place-items-center text-white transition sm:mt-4 sm:h-10 sm:w-10 sm:rounded-full sm:border-2 sm:border-white sm:hover:bg-white sm:hover:text-[#1a3aa6]"
           >
             <Icon name="chevron" className="h-4 w-4" />
           </button>
