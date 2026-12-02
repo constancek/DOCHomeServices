@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import Icon from './Icon';
+import TradeBulldog from './TradeBulldog';
 
 type Crumb = { label: string; href?: string };
 
@@ -53,12 +54,7 @@ export default function PageHero({
         </div>
 
         {/* Bulldog mascot — scales with screen, sits beside the text */}
-        <img
-          src="/bulldog.webp"
-          alt=""
-          aria-hidden="true"
-          className="pointer-events-none w-44 shrink-0 self-center object-contain sm:w-56 lg:w-72 lg:self-end xl:w-80"
-        />
+        <TradeBulldog lazy={false} className="pointer-events-none w-44 shrink-0 self-center object-contain sm:w-56 lg:w-72 lg:self-end xl:w-80" />
       </div>
     </section>
   );

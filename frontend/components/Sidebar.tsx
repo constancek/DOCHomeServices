@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import CouponExpiry from './CouponExpiry';
 import ServicesMenu from './ServicesMenu';
 import SlideInRight from './SlideInRight';
+import TradeBulldog from './TradeBulldog';
 import { site } from '@/content/site';
 import { coupons } from '@/content/coupons';
 
@@ -81,16 +82,7 @@ export function Sidebar({
       {extras}
       {mascot && (
         <SlideInRight className="flex justify-center">
-          <img
-            src="/bulldog.webp"
-            alt=""
-            aria-hidden="true"
-            width={768}
-            height={768}
-            loading="lazy"
-            decoding="async"
-            className="h-auto w-44 origin-bottom transition-transform duration-300 ease-out hover:-rotate-3 hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
-          />
+          <TradeBulldog className="h-auto w-44 origin-bottom transition-transform duration-300 ease-out hover:-rotate-3 hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none" />
         </SlideInRight>
       )}
       <CouponWidget title={couponTitle} place={place} />
@@ -133,16 +125,7 @@ export default function MainWithSidebar({
             clear gap between them. */}
         <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-center gap-6 sm:flex-row sm:gap-12">
           {mascot && (
-            <img
-              src="/bulldog.webp"
-              alt=""
-              aria-hidden="true"
-              width={768}
-              height={768}
-              loading="lazy"
-              decoding="async"
-              className="h-auto w-56 sm:w-72 origin-bottom transition-transform duration-300 ease-out hover:-rotate-3 hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
-            />
+            <TradeBulldog className="h-auto w-56 sm:w-72 origin-bottom transition-transform duration-300 ease-out hover:-rotate-3 hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none" />
           )}
           <div className="w-full max-w-[340px]">
             <CouponWidget title={couponTitle} place={place} />
