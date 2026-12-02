@@ -69,8 +69,16 @@ export default function VideoTestimonials() {
   const trackRef = useRef<HTMLDivElement>(null);
   const drag = useRef({ down: false, moved: false, startX: 0, startLeft: 0 });
 
+  // Exact (fractional) tile width: on phones a tile is a third of the strip,
+  // e.g. 102.33px. Rounding it would shift the strip a little on every loop
+  // jump until the outline at the edge got cut off.
   const slotWidth = () =>
-    (trackRef.current?.firstElementChild as HTMLElement | null)?.offsetWidth ?? 0;
+    trackRef.current?.firstElementChild?.getBoundingClientRect().width ?? 0;
+  // Nearest scroll position that lines a tile up with the strip's edge.
+  const aligned = (left: number) => {
+    const slot = slotWidth();
+    return slot ? Math.round(left / slot) * slot : left;
+  };
   const copyWidth = () => slotWidth() * N;
 
   // Jump back into the middle copy without any visible movement.
@@ -78,8 +86,8 @@ export default function VideoTestimonials() {
     const el = trackRef.current;
     const w = copyWidth();
     if (!el || !w || drag.current.down) return;
-    if (el.scrollLeft < w * 0.5) el.scrollLeft += w;
-    else if (el.scrollLeft > w * 1.5) el.scrollLeft -= w;
+    if (el.scrollLeft < w * 0.5) el.scrollLeft = aligned(el.scrollLeft + w);
+    else if (el.scrollLeft > w * 1.5) el.scrollLeft = aligned(el.scrollLeft - w);
   };
 
   useEffect(() => {
@@ -113,7 +121,9 @@ export default function VideoTestimonials() {
 
   const scrollStrip = (dir: number) => {
     recenter();
-    trackRef.current?.scrollBy({ left: dir * slotWidth(), behavior: 'smooth' });
+    const el = trackRef.current;
+    if (!el) return;
+    el.scrollTo({ left: aligned(el.scrollLeft) + dir * slotWidth(), behavior: 'smooth' });
   };
 
   // Mouse drag. Touch and pen use the browser's own swipe scrolling.
@@ -151,8 +161,7 @@ export default function VideoTestimonials() {
     if (!d.down || !el) return;
     d.down = false;
     el.style.cursor = '';
-    const slot = slotWidth();
-    el.scrollTo({ left: Math.round(el.scrollLeft / slot) * slot, behavior: 'smooth' });
+    el.scrollTo({ left: aligned(el.scrollLeft), behavior: 'smooth' });
     setTimeout(() => {
       el.style.scrollSnapType = '';
       recenter();
