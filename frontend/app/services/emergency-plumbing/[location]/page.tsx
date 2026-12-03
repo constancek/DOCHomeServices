@@ -72,7 +72,7 @@ const config: ServiceLocationConfig = {
   steps: {
     heading: 'What to Expect From Emergency Plumbing in {neighborhood}',
     items: [
-      { icon: 'search', title: 'We Stop the Damage First', text: 'A licensed plumber shuts off the water or the backup and makes the area safe before anything else.' },
+      { icon: 'dropletOff', title: 'We Stop the Damage First', text: 'A licensed plumber shuts off the water or the backup and makes the area safe before anything else.' },
       { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what failed and the written price, the same on weekends, before the repair starts.' },
       { icon: 'check', title: 'Repaired and Checked', text: 'The cause is fixed, the system is tested to confirm it holds, and we clean up before we leave.' },
     ],
