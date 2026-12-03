@@ -3,7 +3,8 @@ import { site } from '@/content/site';
 import { services } from '@/content/services';
 import { servicePages } from '@/content/servicePages';
 import { companyPages } from '@/content/companyPages';
-import { locations, DEPLOYED_LOCATION_SLUGS } from '@/content/locations';
+import { locations } from '@/content/locations';
+import { emergencyPlumbingCopy } from '@/content/location-copy/emergency-plumbing';
 import { acRepairCopy } from '@/content/location-copy/ac-repair';
 import { furnaceRepairCopy } from '@/content/location-copy/furnace-repair';
 import { waterHeaterRepairCopy } from '@/content/location-copy/water-heater-repair';
@@ -100,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const locationRoutes = locations
-    .filter((l) => DEPLOYED_LOCATION_SLUGS.includes(l.slug))
+    .filter((l) => emergencyPlumbingCopy[l.slug])
     .map((l) => ({
       url: `${base}/services/emergency-plumbing/${l.slug}/`,
       changeFrequency: 'monthly' as const,

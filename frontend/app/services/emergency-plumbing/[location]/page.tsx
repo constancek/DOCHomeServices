@@ -9,6 +9,7 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'emergency-plumbing',
   serviceName: 'Emergency Plumbing',
+  emergencyHeading: 'Emergency Plumber in {neighborhood}',
   eyebrow: 'Plumbing',
   hubLabel: 'Emergency Plumbing',
   businessType: 'Plumber',
@@ -68,6 +69,14 @@ const config: ServiceLocationConfig = {
     { q: 'What should I do before the plumber arrives?', a: 'Shut off the main water supply to limit flooding, avoid using the affected fixtures, and clear the area so we can work. Then call us and we will talk you through the rest.' },
     { q: 'Do you charge extra for evenings or weekends?', a: 'No. Our flat-rate pricing is the same any day of the week, with no overtime surcharges.' },
   ],
+  steps: {
+    heading: 'What to Expect From Emergency Plumbing in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Stop the Damage First', text: 'A licensed plumber shuts off the water or the backup and makes the area safe before anything else.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what failed and the written price, the same on weekends, before the repair starts.' },
+      { icon: 'check', title: 'Repaired and Checked', text: 'The cause is fixed, the system is tested to confirm it holds, and we clean up before we leave.' },
+    ],
+  },
   related: [
     { label: 'Emergency Plumbing (overview)', href: '/services/emergency-plumbing' },
     { label: 'Leak Repair', href: '/services/leak-repair' },
