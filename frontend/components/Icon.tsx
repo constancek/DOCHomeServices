@@ -49,7 +49,8 @@ export type IconName =
   | 'ceilingFan'
   | 'pencilRuler'
   | 'bulb'
-  | 'dropletOff';
+  | 'dropletOff'
+  | 'faucet';
 
 const paths: Record<IconName, ReactNode> = {
   // breakerPanel: drawn for this site (a panel door with two rows of breakers).
@@ -67,6 +68,10 @@ const paths: Record<IconName, ReactNode> = {
     </g>
   ),
   // virusOff, lungs, wind, leaf, certificate, plugConnected, fileDollar, chargingPile, pencilRuler, bulb and dropletOff: Tabler Icons (MIT), via the Iconify API.
+  // faucet: coolicons (MIT), via the Iconify API.
+  faucet: (
+    <path d="M3 6h16a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1H3zm0-2v8m4-9h6m-3 0v3m11 13a2 2 0 1 1-4 0c0-1 1-2 2-3c1 1 2 2 2 3" />
+  ),
   dropletOff: (
     <path d="M18.963 14.938a6.54 6.54 0 0 0-.899-4.06l-4.89-7.26c-.42-.626-1.287-.804-1.936-.398a1.4 1.4 0 0 0-.41.397l-1.282 1.9M7.921 7.932l-1.986 2.946c-1.695 2.837-1.035 6.44 1.567 8.545s6.395 2.105 8.996 0a6.8 6.8 0 0 0 1.376-1.499M3 3l18 18" />
   ),

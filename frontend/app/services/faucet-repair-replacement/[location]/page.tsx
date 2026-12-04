@@ -83,7 +83,7 @@ const config: ServiceLocationConfig = {
     items: [
       { icon: 'search', title: 'We Find What Failed', text: 'We look inside the faucet and check the shutoffs and connections, then tell you whether a repair will hold or a new faucet is the better buy.' },
       { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the options and the price before the water goes off, and nothing starts without your yes.' },
-      { icon: 'droplet', title: 'Installed and Leak-Tested', text: 'We repair or install the faucet, test every connection under the sink and check the flow before we leave.' },
+      { icon: 'faucet', title: 'Installed and Leak-Tested', text: 'We repair or install the faucet, test every connection under the sink and check the flow before we leave.' },
     ],
   },
   related: [
